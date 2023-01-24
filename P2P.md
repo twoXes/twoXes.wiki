@@ -1,5 +1,6 @@
-------------------
+
 What is P2P? 
+------------------
 
 
 In a p2p network each node typically runs both client and server software. Data is still (commonly) exchanged over TCP/IP, but at the application layer peers are able to communicate directly via logical overlay links - overlays index and peer discover making the p2p independent from the physical network topology. 
