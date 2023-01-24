@@ -43,5 +43,14 @@ try stdout.print("{any}\n", .{text02});
 :> { 102, 105, 103 }
 ```
 
+```zig
+text03[0] = 'f';
+try stdout.print("{any}\n", .{text03});
+
+------------------------------------
+:> <source>:30:6: error: cannot assign to constant
+```
+
+
 
 
