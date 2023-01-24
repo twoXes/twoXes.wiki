@@ -1,5 +1,3 @@
-# Strings 
-
 Examples of a string in Zig being a null-terminated string literal. ([3:0] - the zero is the null termination. 
 
 ```zig
