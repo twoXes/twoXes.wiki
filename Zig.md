@@ -15,6 +15,8 @@ try stdout.print("{any}\n", .{text01});
 :> [3:0]u8@20dae6
 ```
 
+Example of a dereference with .* operator, creates a new copy of the string created as an array. 
+
 ```zig
 var text02 = "zig".*;
 try stdout.print("{any}\n", .{text02});
