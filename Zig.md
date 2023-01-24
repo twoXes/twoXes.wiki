@@ -31,12 +31,14 @@ try stdout.print("{any}\n", .{text03});
 ```
 
 ```zig
+var text01 = "zig";
 text01[0] = 'f';
 --------------------------------------
 :> <source>:33:5: error: cannot assign to constant
 ```
 
 ```zig
+var text02 = "zig".*;
 text02[0] = 'f';
 try stdout.print("{any}\n", .{text02});
 --------------------------------------
@@ -44,6 +46,7 @@ try stdout.print("{any}\n", .{text02});
 ```
 
 ```zig
+const text03 = [_]u8{'z','i','g'};
 text03[0] = 'f';
 try stdout.print("{any}\n", .{text03});
 ------------------------------------
