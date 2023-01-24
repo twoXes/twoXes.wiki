@@ -1,5 +1,5 @@
 The Well-Architected Framework
-----
+---
 
 [Microsoft](https://docs.microsoft.com/en-us/azure/architecture/framework/) and [Amazon](https://aws.amazon.com/architecture/well-architected/?wa-lens-whitepapers.sort-by=item.additionalFields.sortDate&wa-lens-whitepapers.sort-order=desc) have agreed, there is a need for "Well-Architected Frameworks."
 
@@ -12,10 +12,8 @@ Microsoft that...
 
 But what is a workload? What do we mean by "secure", "resilient", "efficent"?
 
-## Well Architected Frameworks...Twins!!!
-
 To understand the totality of the Well-Architected Framework we must understand
-where Amazon and Microsfot diverge in their thinking.
+where Amazon and Microsoft diverge in their thinking.
 
 Both Well-Architected version are based upon "pillars":
 
