@@ -4,7 +4,7 @@
 
 There is a secret operating system [watching you](https://www.zdnet.com/article/minix-intels-hidden-in-chip-operating-system/). 
 
-##### What is Confidential Compute
+#### What is Confidential Compute
 
 > By providing security though the lowest layers of hardware, with a minimum of dependencies, it is possible to remove the operating system and device driver vendors, platform and peripheral vendors, and service providers and their admins, from the list of required trusted parties, thereby reducing exposure to potential compromise at any point in the system lifecycle. [Confidential Computing Consortium](https://confidentialcomputing.io/)
 
@@ -24,7 +24,7 @@ Static trust is measured only once before deployment
 **Dynamic trust** is constantly measured throughout the lifecycle, based on the present state of the running system. 
 
 
-## Trusted Execution Environments
+#### Trusted Execution Environments
 
 > Trusted Execution Environment (TEE) is a tamper resistant processing environment that runs on a separation kernel. It guarantees the authenticity of the executed code, the integrity of the runtime states (e.g. CPU registers, memory and sensitive I/O), and the confidentiality of its code, data and runtime states stored on a persistent memory. In addition, it shall be able to provide remote attestation that proves its trustworthiness for third-parties...Attacks performed by exploiting backdoor security flaws are not possible.
 
@@ -40,10 +40,7 @@ TEE may also provide:
 * authentication 
 * code trusting 
 
-
-# Commercial Confidential Computing
-
-## ARM
+##### ARM
 
 >  Once the capability of delegating computations safely to untrusted third-parties is developed, it no longer really matters, from a privacy point-of-view, where compute happens. (2021, ARM)
 
