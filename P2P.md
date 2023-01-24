@@ -12,7 +12,6 @@ In a p2p network each node typically runs both client and server software. Data 
 [Libp2p](https://libp2p.io/)  
 
 
-----------------------
 TPC
 ----------------------
 
