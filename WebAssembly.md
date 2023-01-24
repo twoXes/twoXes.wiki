@@ -1,5 +1,3 @@
-# What Is WebAssembly
-
 > At its core WebAssembly is a virtual instruction set architecture (virtual ISA).
 
 Web Assembly :spider_web: :building_construction: is a [binary](https://www.computerhope.com/jargon/b/binary.htm) instruction format for a [stack](https://www.geeksforgeeks.org/introduction-to-stack-data-structure-and-algorithm-tutorials/) based :plate_with_cutlery: [virtual machine](https://azure.microsoft.com/en-gb/resources/cloud-computing-dictionary/what-is-a-virtual-machine/). 
