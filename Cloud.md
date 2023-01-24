@@ -4,7 +4,7 @@
 
 There is a secret operating system [watching you](https://www.zdnet.com/article/minix-intels-hidden-in-chip-operating-system/). 
 
-## What is Confidential Compute
+#### What is Confidential Compute
 
 > By providing security though the lowest layers of hardware, with a minimum of dependencies, it is possible to remove the operating system and device driver vendors, platform and peripheral vendors, and service providers and their admins, from the list of required trusted parties, thereby reducing exposure to potential compromise at any point in the system lifecycle. [Confidential Computing Consortium](https://confidentialcomputing.io/)
 
@@ -13,13 +13,13 @@ There is a secret operating system [watching you](https://www.zdnet.com/article/
 Confidential Computing provides end-to-end data protection at-rest, in-transit, and in-use. Data and algorithm are protected in a hardware enclave during processing. 
 
 
-## Trust
+**Trust**
 
 > At the lowest level, in hardware, trust is gained by having reliable root-of-trust flows that guarantee that systems are booted into known and valid states, from trusted read-only images (possibly signed by a known and trusted provider).  Moreover, for isolates, the hardware, in tandem with firmware, must provide services that enable the measurement and cryptographic authentication of their initial contents and state. (2021, ARM)
 
 > In the case of software, trust is enabled by source code which is: i) available and auditable, ii) built into binaries with bit-exact reproducibility, iii) signed by a trusted party, iv) formally verified, v) equipped with verifiable certificates (e.g. in the form of a proof witness). (2021, ARM)
 
-**Static trust** is measured only once before deployment
+Static trust is measured only once before deployment
 
 **Dynamic trust** is constantly measured throughout the lifecycle, based on the present state of the running system. 
 
