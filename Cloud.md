@@ -107,8 +107,7 @@ Full VM/GPU TEE created by:
 
 No CUDA application code changes are required to use the NVIDIA confidential computing technology
 
- 
-##### WebAssembly Confidential Compute 
+#### WebAssembly Confidential Compute 
 
 ARM has collaborated with the Veracruz project which is based in Web Assembly. 
 
@@ -127,7 +126,7 @@ ARM has collaborated with the Veracruz project which is based in Web Assembly.
 * provides a WebAssembly runtime, based on [wasmtime](https://github.com/bytecodealliance/wasmtime)
 * designed to work across silicon architectures transparently to the user
 
-##### Risc V Confidential Compute 
+#### Risc V Confidential Compute 
 
 - [Keystone TEE Open Framework for RISC V](https://keystone-enclave.org/)
 - [Alibaba Risc V Dev Chip Platform w/ GlobalPlatform Standard (TEE) security certification](https://www.computerweekly.com/news/252524139/Alibaba-Cloud-unveils-RISC-V-chip-development-platform)
