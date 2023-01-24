@@ -2,7 +2,7 @@
  
 ## CIS GCP Policy
 
-**IAM** 
+### IAM
 | Recommendation | Policy | 
 |     ---        |   ---  | 
 | Only corporate emails have access to GCP | [Domain Restricited Identities](https://cloud.google.com/resource-manager/docs/organization-policy/restricting-domains) | 
@@ -21,7 +21,7 @@
 |  keys are restricted to only APIs that application needs access | |
 |  keys are rotated every 90 days | |
 
-**Logging & Monitoring** 
+### Logging & Monitoring
 | Recommendation | Policy | 
 |     ---        |   ---  | 
 |  Cloud Audit Logging is configured properly across all services and all users from a project | |
@@ -37,7 +37,7 @@
 | log metric filter and alerts exist for SQL instance configuration changes | | 
 | Cloud DNS logging is enabled for all VPC networks  | |
 
-**Networking** 
+### Networking
 | Recommendation | Policy | 
 |     ---        |   ---  | 
 |  default network does not exist in a project | |
@@ -51,7 +51,7 @@
 | HTTPS or SSL proxy load balancers permit SSL policies with weak cipher suites | | 
 | Firewall Rules for instances behind Identity Aware Proxy (IAP) only allow the traffic from Google Cloud Loadbalancer (GCLB) Health Check and Proxy Addresses | |
 
-**Virtual Machines** 
+### Virtual Machines
 | Recommendation | Policy | 
 |     ---        |   ---  | 
 | instances are not configured to use the default service account | |
