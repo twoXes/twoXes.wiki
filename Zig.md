@@ -55,6 +55,17 @@ try stdout.print("{any}\n", .{text03});
 :> <source>:30:6: error: cannot assign to constant
 ```
 
+```zig
+var ziggy = "ziggy";
+var triggy = ziggy.*;
+
+try stdout.print("{any}\n", .{ziggy});
+try stdout.print("{any}\n", .{triggy});
+------------------------------------
+:> [5:0]u8@20d9d5
+:> {  122, 105, 103, 103, 121 }
+```
+
 
 
 
