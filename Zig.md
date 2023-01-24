@@ -14,7 +14,7 @@ try stdout.print("{any}\n", .{text01});
 ```
 
 ```zig
-var text = "zig".*;
+var text02 = "zig".*;
 try stdout.print("{any}\n", .{text02});
 
 -------------------------------------
