@@ -1,4 +1,3 @@
-# Policy As Code
 
 - [Hashicorp GCP Sentinal Networking Policies](https://github.com/hashicorp/policy-library-gcp-networking-terraform)
 - [Hashicorp GCP Sentinal Compute Policies](https://github.com/hashicorp/policy-library-gcp-compute-terraform)
