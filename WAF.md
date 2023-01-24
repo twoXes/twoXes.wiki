@@ -1,4 +1,4 @@
-The Well-Architected Machine Learning Framework
+The Well-Architected Framework
 ----
 
 [Microsoft](https://docs.microsoft.com/en-us/azure/architecture/framework/) and [Amazon](https://aws.amazon.com/architecture/well-architected/?wa-lens-whitepapers.sort-by=item.additionalFields.sortDate&wa-lens-whitepapers.sort-order=desc) have agreed, there is a need for "Well-Architected Frameworks."
@@ -35,7 +35,8 @@ Both Well-Architected version are based upon "pillars":
 
 Wait a minute...something seems familiar here. 
 
-<div><figure><img src="https://i0.wp.com/farm2.static.flickr.com/1158/1453262748_63937d8361_o.gif?zoom=2"><figcaption>Amzn + MSFT Well-Architected Strolling Down the Street</figcaption></figure></div>
+<div><figure><img src="https://i0.wp.com/farm2.static.flickr.com/1158/1453262748_63937d8361_o.gif?zoom=2"></div>
+Amzn + MSFT Well-Architected Strolling Down the Street
 
 AWS Well-Architected Framework
 ----------------------
@@ -129,13 +130,8 @@ Five Pillars Questions
 * COST 10  How do you evaluate new services?
 
 
-Operational Excellence
+[Operational Excellence](https://d1.awsstatic.com/whitepapers/architecture/AWS-Operational-Excellence-Pillar.pdf)
 ------------------------
-
-[White Paper](https://d1.awsstatic.com/whitepapers/architecture/AWS-Operational-Excellence-Pillar.pdf)
-
-Design Principles:
---------------------------
 
 * **Perform operations as code**
     * define your entire workload (applications, infrastructure, etc.) as code and update
