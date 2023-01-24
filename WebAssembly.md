@@ -70,6 +70,9 @@ The Wasm binary magic which equals the string '\0asm' identifies the file as a W
 
 At module instantiation, a memory object is automatically created if it is not specified (*WebAssembly.Memory*) . Internally the JS engine creates an [ArrayBuffer](https://hacks.mozilla.org/2017/06/a-cartoon-intro-to-arraybuffers-and-sharedarraybuffers/)  
 
+Wasm technique to [speed up matrix mulitiplication 120x](https://jott.live/markdown/mm_wasm)
+
+
 - [WASI](https://wasi.dev/) - The Web Assembly System Interface. Life outside the browser. Standardizes what happens in the import section of the wasm file.  
 - [Web Assembly Binary Toolkit (Wabt)](https://github.com/WebAssembly/wabt)
 - [AssemblyScript](https://www.assemblyscript.org/) | :keyboard: [code](https://github.com/AssemblyScript/assemblyscript) - Typescript like language for Wasm.

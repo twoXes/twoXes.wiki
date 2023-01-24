@@ -6,4 +6,5 @@
 * [Compilers](https://github.com/twoXes/twoXes/wiki/Compilers)
 * [P2P](https://github.com/twoXes/twoXes/wiki/P2P)
 * [Machine Learning](https://github.com/twoXes/twoXes/wiki/Machine-Learning)
+* [Audio](https://github.com/twoXes/twoXes/wiki/Audio)
 * [Zig](https://github.com/twoXes/twoXes/wiki/Zig)
