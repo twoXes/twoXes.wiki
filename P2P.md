@@ -72,7 +72,7 @@ The TCP header follows the internet header. TCP header includes:
 * Options (up to 32 bits in multiples of 8) 
 * Padding (variable dependent on options) ensures TCP header ends and data begins on a 32 bit boundary. Composed of zeros  
 
--------------------
+
 HTTP3
 -------------------
 
@@ -82,7 +82,7 @@ HTTP3 - Based on [QUIC(UDP)](https://datatracker.ietf.org/doc/html/rfc9000) inst
 * Zero RTT for connections already established 
 * Encryption by default 
 
------------------
+
 DHT
 -----------------
 
@@ -92,8 +92,6 @@ A HASH TABLE is a data structure that stores values using a pair of keys and val
 
 [BitTorrent DHT Protocol](http://www.bittorrent.org/beps/bep_0005.html)
 
-
---------------------------
 RFC's
 --------------------------
 
@@ -112,7 +110,6 @@ RFC's
 1981 - [IP](https://www.rfc-editor.org/rfc/rfc791) - RFC 791
 
 
-------------------
 Papers
 ------------------
 
