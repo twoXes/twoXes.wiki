@@ -6,19 +6,27 @@ const std = @import("std");
 pub fn main() !void {
 const stdout = std.io.getStdOut().writer();
 
-var text = "ny giants"; 
+var text = "zig"; 
 try stdout.print("{any}\n", .{text});
 
 -------------------------------------
-:> [9:0]u8@20d815
+:> [3:0]u8@20dae6
 ```
 
 ```zig
-var text1 = "ny giants".*;
-try stdout.print("{any}\n", .{text1});
+var text = "zig".*;
+try stdout.print("{any}\n", .{text});
 
 -------------------------------------
-:> { 110, 121, 32, 103, 105, 97, 110, 116, 115 }
+:>  {122, 105, 103 }
+```
+
+```zig
+const text = [_]u8{'z','i','g'};
+try stdout.print("{any}\n", .{text});
+
+--------------------------------------
+:>  {122, 105, 103 }
 ```
 
 
