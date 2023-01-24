@@ -24,7 +24,7 @@ Static trust is measured only once before deployment
 **Dynamic trust** is constantly measured throughout the lifecycle, based on the present state of the running system. 
 
 
-#### Trusted Execution Environments
+### Trusted Execution Environments
 
 > Trusted Execution Environment (TEE) is a tamper resistant processing environment that runs on a separation kernel. It guarantees the authenticity of the executed code, the integrity of the runtime states (e.g. CPU registers, memory and sensitive I/O), and the confidentiality of its code, data and runtime states stored on a persistent memory. In addition, it shall be able to provide remote attestation that proves its trustworthiness for third-parties...Attacks performed by exploiting backdoor security flaws are not possible.
 
@@ -44,7 +44,7 @@ TEE may also provide:
 * authentication 
 * code trusting 
 
-##### ARM
+#### ARM
 
 >  Once the capability of delegating computations safely to untrusted third-parties is developed, it no longer really matters, from a privacy point-of-view, where compute happens. (2021, ARM)
 
@@ -54,14 +54,14 @@ TEE may also provide:
 
 [Realm Management Extenstion](https://developer.arm.com/documentation/den0126/0100/Overview) -  A Realm is an isolate protected from privileged—and other non-privileged, but unrelated—software surrounding it, including the operating system, hypervisor, and TrustZone firmware. An untrusted operating system manages the memory and CPU resources of a Realm but cannot access nor interfere with its content or state.
 
-##### Intel SGX
+#### Intel SGX
 
 [SGX Step](https://github.com/jovanbulck/sgx-step)
 
 [Intel TDE](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-trust-domain-extensions.html) - Trust Domain Extention 
 
 
-##### [AWS Nitro Enclaves](https://docs.aws.amazon.com/enclaves/latest/user/nitro-enclave.html#nitro-enclave-reqs)
+#### [AWS Nitro Enclaves](https://docs.aws.amazon.com/enclaves/latest/user/nitro-enclave.html#nitro-enclave-reqs)
 
 [Confidential Computing: An AWS Perspective](https://aws.amazon.com/blogs/security/confidential-computing-an-aws-perspective/)
 
@@ -81,7 +81,7 @@ TEE may also provide:
 
 > Using the Nitro Enclaves SDK, an enclave can request a signed attestation document from the Nitro Hypervisor that includes its unique measurements. This document can be attached to requests from the enclave to an external service. The external service can validate the measurements included in the attestation document against the values in the access policy to determine whether to grant the enclave access to the requested operation.
 
-##### [GCP Confidential Computing](https://cloud.google.com/confidential-computing)
+#### [GCP Confidential Computing](https://cloud.google.com/confidential-computing)
 
 [GCP Confidential VM](https://cloud.google.com/compute/confidential-vm/docs/about-cvm)
 
@@ -90,7 +90,7 @@ TEE may also provide:
   * How does AMD Platform Security Processor [AMD Secure Technology(p. 157)](https://www.amd.com/system/files/TechDocs/52740_16h_Models_30h-3Fh_BKDG.pdf) effect real security?   
 * Use [Virtual Trusted Platform Module](https://trustedcomputinggroup.org/resource/trusted-platform-module-tpm-summary/) Attestation. 
 
-##### GPU Trusted Execution Environments 
+#### GPU Trusted Execution Environments 
 
 [NVIDIA H100](https://resources.nvidia.com/en-us-tensor-core)
 
@@ -107,7 +107,7 @@ Full VM/GPU TEE created by:
 
 No CUDA application code changes are required to use the NVIDIA confidential computing technology
 
-#### WebAssembly Confidential Compute 
+### WebAssembly Confidential Compute 
 
 ARM has collaborated with the Veracruz project which is based in Web Assembly. 
 
@@ -126,7 +126,7 @@ ARM has collaborated with the Veracruz project which is based in Web Assembly.
 * provides a WebAssembly runtime, based on [wasmtime](https://github.com/bytecodealliance/wasmtime)
 * designed to work across silicon architectures transparently to the user
 
-#### Risc V Confidential Compute 
+### Risc V Confidential Compute 
 
 - [Keystone TEE Open Framework for RISC V](https://keystone-enclave.org/)
 - [Alibaba Risc V Dev Chip Platform w/ GlobalPlatform Standard (TEE) security certification](https://www.computerweekly.com/news/252524139/Alibaba-Cloud-unveils-RISC-V-chip-development-platform)
