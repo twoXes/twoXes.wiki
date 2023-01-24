@@ -1,4 +1,6 @@
+------------------
 What is P2P? 
+-------------------
 
 In a p2p network each node typically runs both client and server software. Data is still (commonly) exchanged over TCP/IP, but at the application layer peers are able to communicate directly via logical overlay links - overlays index and peer discover making the p2p independent from the physical network topology. 
 
@@ -8,19 +10,17 @@ In a p2p network each node typically runs both client and server software. Data 
 
 [Libp2p](https://libp2p.io/)  
 
-------------
-------------
+
+----------------------
+TPC
+----------------------
+
 
 To understand P2P it is helpful to understand client-server. 
 
 Client-Server has largely been the story of IP -> TCP -> HTTP1.1
 
 With the emergenece of Quic, the story has changed to IP -> UDP -> Quic -> HTTP3
-
-
-----------------------
-TPC
-----------------------
 
 TPC fits in a layered protocol architecture just above basic IP with user or application processes on the other side  
 
