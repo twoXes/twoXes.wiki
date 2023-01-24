@@ -1,4 +1,8 @@
- GCP Security Setup Checklist (from Doint)
+- [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) - terraform scripts for creating a secure cloud foundation. 
+- GCP [Terraform BluePrints](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints)
+- [Google Data Loss Prevention Demo](https://cloud.google.com/dlp/demo/#!/)
+
+GCP Security Setup Checklist (from Doint)
 ---
 
 ## Initial setup
