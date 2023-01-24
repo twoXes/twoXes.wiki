@@ -22,7 +22,7 @@ try stdout.print("{any}\n", .{text02});
 ```
 
 ```zig
-const text = [_]u8{'z','i','g'};
+const text03 = [_]u8{'z','i','g'};
 try stdout.print("{any}\n", .{text03});
 
 --------------------------------------
