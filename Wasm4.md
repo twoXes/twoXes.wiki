@@ -14,4 +14,5 @@
 
 - [ZxZ](https://github.com/drcz/ZxZ) game in C
 - [Lime Volleyball](https://github.com/aduros/lime-volleyball) - in C
+- [AntCopter](https://github.com/edubart/antcopter) - in Lua
 
