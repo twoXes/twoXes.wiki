@@ -11,9 +11,9 @@
 | 6 | BUTTON_UP (64)|
 | 7 | BUTTON_DOWN (128)|
 
-- [One Slime Army](https://github.com/ibillingsley/wasm4-gamejam) - in Zig
-- [ZxZ](https://github.com/drcz/ZxZ)  in C
-- [Lime Volleyball](https://github.com/aduros/lime-volleyball)  in C
-- [AntCopter](https://github.com/edubart/antcopter)  in Lua
-- [Meteroids](https://github.com/jzeiber/wasm4-meteoroids)  in C
+- [One Slime Army](https://github.com/ibillingsley/wasm4-gamejam) - Zig
+- [ZxZ](https://github.com/drcz/ZxZ)  C
+- [Lime Volleyball](https://github.com/aduros/lime-volleyball)   C
+- [AntCopter](https://github.com/edubart/antcopter) Lua
+- [Meteroids](https://github.com/jzeiber/wasm4-meteoroids)  C
 
