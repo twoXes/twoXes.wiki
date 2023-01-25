@@ -12,6 +12,7 @@
 | 7 | BUTTON_DOWN (128)|
 
 - [One Slime Army](https://github.com/ibillingsley/wasm4-gamejam) - Zig
+- [Assemblio](https://github.com/luehmann/assemblio) - Zig
 - [ZxZ](https://github.com/drcz/ZxZ) - C
 - [Lime Volleyball](https://github.com/aduros/lime-volleyball) -  C
 - [AntCopter](https://github.com/edubart/antcopter) - Lua
