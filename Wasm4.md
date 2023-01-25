@@ -14,6 +14,8 @@
 - [One Slime Army](https://github.com/ibillingsley/wasm4-gamejam) - Zig
 - [Assemblio](https://github.com/luehmann/assemblio) - Zig
 - [Rolling Hills](https://github.com/samhattangady/rolling_hills) - Zig
+- [Strikeforce](https://github.com/iszn11/wasm4-jam2) - Zig
+- [ZoopZoop Adventures](https://github.com/Gertkeno/ZoopZoopAdventuresSeven) - Zig
 - [ZxZ](https://github.com/drcz/ZxZ) - C
 - [Lime Volleyball](https://github.com/aduros/lime-volleyball) -  C
 - [AntCopter](https://github.com/edubart/antcopter) - Lua
