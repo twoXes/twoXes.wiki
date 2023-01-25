@@ -1,0 +1,13 @@
+
+
+| Gamepad Bit | Button |
+|-- | -- |
+| 0 | BUTTON_1 (1)| 
+| 1 | BUTTON_2 (2)|
+| 2 | Unused |
+| 3 | Unused |
+| 4 | BUTTON_LEFT (16) | 
+| 5 | BUTTON_RIGHT (32)|
+| 6 | BUTTON_UP (64)|
+| 7 | BUTTON_DOWN (128)|
+
