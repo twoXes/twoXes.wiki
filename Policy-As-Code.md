@@ -2,6 +2,11 @@ Without PaC
 
 ![image](https://user-images.githubusercontent.com/64801585/214695776-1d0b09a4-3612-475a-8952-ce694764d370.png)
 
+With PaC
+
+![image](https://user-images.githubusercontent.com/64801585/214695926-ad1e56f9-6672-4595-b578-6491aef183b7.png)
+
+
 - [Hashicorp GCP Sentinal Networking Policies](https://github.com/hashicorp/policy-library-gcp-networking-terraform)
 - [Hashicorp GCP Sentinal Compute Policies](https://github.com/hashicorp/policy-library-gcp-compute-terraform)
 - [Hashicorp GCP Sentinal Storage Policies](https://github.com/hashicorp/policy-library-gcp-storage-terraform)
