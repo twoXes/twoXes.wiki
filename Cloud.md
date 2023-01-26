@@ -1,5 +1,5 @@
 - [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
-
+- OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
 
 # Confidential Computing Cloud
 
