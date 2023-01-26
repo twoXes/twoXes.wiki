@@ -1,6 +1,7 @@
 - [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) - terraform scripts for creating a secure cloud foundation. 
 - GCP [Terraform BluePrints](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints)
 - [Google Data Loss Prevention Demo](https://cloud.google.com/dlp/demo/#!/)
+---
 
 GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/docs/organization-policy/overview)
 ---
@@ -17,11 +18,19 @@ Tags & Labels
 ---
 
 - [Tags](https://cloud.google.com/resource-manager/docs/tags/tags-overview) provide a way to conditionally allow or deny policies based on whether a resource has a specific tag. Tags are a separate tool that are used to provide fine-grained control over policies.
+
 - Labels can be used as queryable annotations for resources, but can't be used to set conditions on policies. Examples: 
   * **Team or cost center labels** - distinguish resources owned by different teams (team:research and team:analytics)
   * **Component labels** - For example, component:redis, component:frontend
   * **Environment labels** - environment:production
   * **State labels** -  state:active, state: archive
+
+- Label requirements:
+  * key-value pair
+  * up to 64 labels per resource
+  * keys and values can have maximum 63 characters
+  * keys cannot be empty, values can be empty 
+  * keys must start lowercase 
 
 
 GCP Security Setup Checklist (from Doint)
