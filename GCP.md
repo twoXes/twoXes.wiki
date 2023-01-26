@@ -2,7 +2,7 @@
 - GCP [Terraform BluePrints](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints)
 - [Google Data Loss Prevention Demo](https://cloud.google.com/dlp/demo/#!/)
 
-GCP[Organizational Policy Service](https://cloud.google.com/resource-manager/docs/organization-policy/overview)
+GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/docs/organization-policy/overview)
 
 ![image](https://user-images.githubusercontent.com/64801585/214754457-62a01d53-8fcd-414f-ae88-eed61fef8179.png)
 
