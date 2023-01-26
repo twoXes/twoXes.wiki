@@ -12,7 +12,7 @@ GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/do
 - You can set custom organization policy on child nodes, which will overwrite or merge with the inherited policy based on the rules of hierarchy evaluation.
 - Deny values always take precedence during policy reconciliation.
 
-- Tags provide a way to conditionally allow or deny policies based on whether a resource has a specific tag.
+- [Tags](https://cloud.google.com/resource-manager/docs/tags/tags-overview) provide a way to conditionally allow or deny policies based on whether a resource has a specific tag. Tags are a separate tool that are used to provide fine-grained control over policies.
 - Labels can be used as queryable annotations for resources, but can't be used to set conditions on policies.
 
 GCP Security Setup Checklist (from Doint)
