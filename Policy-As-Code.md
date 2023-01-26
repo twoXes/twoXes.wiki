@@ -1,4 +1,4 @@
- **Compliance Modernization** or **Cloud-Native Compliance**
+ **Compliance Modernization** aka **Cloud-Native Compliance** aka **Policy Intelligence Tools**
 
 Without PaC
 ---
