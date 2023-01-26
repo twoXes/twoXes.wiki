@@ -158,6 +158,8 @@ GCP Security Setup Checklist (from Doint)
     - [ ] Define SLO / SLI
     - [ ] Dashboards
     - [ ] Alerts
+
+[GCP Shifting Left on Security](https://cloud.google.com/static/files/shifting-left-on-security.pdf)
 ---
 
 # Links
