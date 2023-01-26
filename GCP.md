@@ -160,9 +160,11 @@ GCP Security Setup Checklist (from Doint)
     - [ ] Alerts
 
 [GCP Shifting Left on Security](https://cloud.google.com/static/files/shifting-left-on-security.pdf)
+
 ---
 
-# Links
+Links
+---
 - [Best practices for enterprise](https://cloud.google.com/docs/enterprise/best-practices-for-enterprise-organizations)
 - [GCP for AWS professionals](https://cloud.google.com/docs/compare/aws)
 - [Identity best practices](https://cloud.google.com/architecture/identity/best-practices-for-planning)
