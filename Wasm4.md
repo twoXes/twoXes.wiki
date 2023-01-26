@@ -1,16 +1,5 @@
 * [Wasm4 Playground](https://grantshandy.github.io/wasm4-playground/)
 
-| Gamepad Bit | Button |
-|-- | -- |
-| 0 | BUTTON_1 (1)| 
-| 1 | BUTTON_2 (2)|
-| 2 | Unused |
-| 3 | Unused |
-| 4 | BUTTON_LEFT (16) | 
-| 5 | BUTTON_RIGHT (32)|
-| 6 | BUTTON_UP (64)|
-| 7 | BUTTON_DOWN (128)|
-
 - [One Slime Army](https://github.com/ibillingsley/wasm4-gamejam) - Zig
 - [Assemblio](https://github.com/luehmann/assemblio) - Zig
 - [Rolling Hills](https://github.com/samhattangady/rolling_hills) - Zig
@@ -21,3 +10,19 @@
 - [AntCopter](https://github.com/edubart/antcopter) - Lua
 - [Meteroids](https://github.com/jzeiber/wasm4-meteoroids) - C
 
+![image](https://user-images.githubusercontent.com/64801585/214732072-5740f963-522c-49a8-80e1-d785f7c2effd.png)
+
+2bpp (literally two bits per pixel), two bitplanes are used to account for the increase in color (as $03 = #04 = %00000011). Essentially, each byte represents a row, and to get the color index, we have to combine the two. 0 and 0 = transparent in the SNES' case, 0 and 1 = green, so on and so forth.
+
+
+
+| Gamepad Bit | Button |
+|-- | -- |
+| 0 | BUTTON_1 (1)| 
+| 1 | BUTTON_2 (2)|
+| 2 | Unused |
+| 3 | Unused |
+| 4 | BUTTON_LEFT (16) | 
+| 5 | BUTTON_RIGHT (32)|
+| 6 | BUTTON_UP (64)|
+| 7 | BUTTON_DOWN (128)|
