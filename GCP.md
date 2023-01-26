@@ -159,7 +159,9 @@ GCP Security Setup Checklist (from Doint)
     - [ ] Dashboards
     - [ ] Alerts
 
-[GCP Shifting Left on Security](https://cloud.google.com/static/files/shifting-left-on-security.pdf)
+- [GCP Shifting Left on Security](https://cloud.google.com/static/files/shifting-left-on-security.pdf)
+- Securing Cloud Run[Terraform Scripts](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run)
+
 
 ---
 
