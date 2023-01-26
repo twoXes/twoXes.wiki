@@ -3,11 +3,14 @@
 - [Google Data Loss Prevention Demo](https://cloud.google.com/dlp/demo/#!/)
 
 GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/docs/organization-policy/overview)
+---
+[Understanding Hierarchal Evaluation](https://cloud.google.com/resource-manager/docs/organization-policy/understanding-hierarchy)
 
 ![image](https://user-images.githubusercontent.com/64801585/214754457-62a01d53-8fcd-414f-ae88-eed61fef8179.png)
 
 - When an organization policy is set on a resource hierarchy node, all descendants of that node inherit the organization policy by default.
 - You can set custom organization policy on child nodes, which will overwrite or merge with the inherited policy based on the rules of hierarchy evaluation.
+- Deny values always take precedence during policy reconciliation.
 
 
 
