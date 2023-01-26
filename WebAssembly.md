@@ -121,3 +121,4 @@ Wasm technique to [speed up matrix mulitiplication 120x](https://jott.live/markd
 - [Crash Course in Assembly](https://hacks.mozilla.org/2017/02/a-crash-course-in-assembly/)
 - [Crash Course in Jit Compilers](https://hacks.mozilla.org/2017/02/a-crash-course-in-just-in-time-jit-compilers/)
 - [Build A WebAssembly Language: Lexing](https://www.courier.com/blog/build-a-webassembly-language-lexing/)
+- [Java + Wasm](https://youtu.be/MFruf7aqcbE)
