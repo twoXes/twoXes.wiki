@@ -11,10 +11,14 @@ GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/do
 - When an organization policy is set on a resource hierarchy node, all descendants of that node inherit the organization policy by default.
 - You can set custom organization policy on child nodes, which will overwrite or merge with the inherited policy based on the rules of hierarchy evaluation.
 - Deny values always take precedence during policy reconciliation.
+---
+
+Tags & Labels
+---
 
 - [Tags](https://cloud.google.com/resource-manager/docs/tags/tags-overview) provide a way to conditionally allow or deny policies based on whether a resource has a specific tag. Tags are a separate tool that are used to provide fine-grained control over policies.
 - Labels can be used as queryable annotations for resources, but can't be used to set conditions on policies. Examples: 
-  * **Team or cost center labels** - distinguish resources owned by different teams (for example, team:research and team:analytics)
+  * **Team or cost center labels** - distinguish resources owned by different teams (team:research and team:analytics)
   * **Component labels** - For example, component:redis, component:frontend
   * **Environment labels** - environment:production
   * **State labels** -  state:active, state: archive
