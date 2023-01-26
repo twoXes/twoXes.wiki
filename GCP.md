@@ -1,6 +1,7 @@
 - [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) - terraform scripts for creating a secure cloud foundation. 
 - GCP [Terraform BluePrints](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints)
 - [Google Data Loss Prevention Demo](https://cloud.google.com/dlp/demo/#!/)
+- [Tink](https://developers.google.com/tink) - cryptographic library by google
 ---
 
 GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/docs/organization-policy/overview)
