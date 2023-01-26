@@ -31,7 +31,7 @@ Tags & Labels
   * keys and values can have maximum 63 characters
   * keys cannot be empty, values can be empty 
   * keys must start lowercase 
-
+---
 
 GCP Security Setup Checklist (from Doint)
 ---
@@ -158,8 +158,9 @@ GCP Security Setup Checklist (from Doint)
     - [ ] Define SLO / SLI
     - [ ] Dashboards
     - [ ] Alerts
+---
 
-# Helpful links
+# Links
 - [Best practices for enterprise](https://cloud.google.com/docs/enterprise/best-practices-for-enterprise-organizations)
 - [GCP for AWS professionals](https://cloud.google.com/docs/compare/aws)
 - [Identity best practices](https://cloud.google.com/architecture/identity/best-practices-for-planning)
