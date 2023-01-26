@@ -1,13 +1,15 @@
-Without PaC
+ **Compliance Modernization** or **Cloud-Native Compliance**
 
+Without PaC
+---
 ![image](https://user-images.githubusercontent.com/64801585/214695776-1d0b09a4-3612-475a-8952-ce694764d370.png)
 
 With PaC
-
+---
 ![image](https://user-images.githubusercontent.com/64801585/214695926-ad1e56f9-6672-4595-b578-6491aef183b7.png)
 
 Example with Open Policy Agent
-
+---
 ![image](https://user-images.githubusercontent.com/64801585/214696202-14eb3776-7432-4692-9d2c-40c818755c13.png)
 
 
