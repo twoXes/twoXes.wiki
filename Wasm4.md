@@ -59,7 +59,7 @@ But then wasm sections [3,4,5] (functions, table and memory) are skipped. Perhap
     uint8_t* memory = w4_wasmInit();
     w4_runtimeInit(memory, &disk);
 ```
-which leads us back to runtime.c which declares:
+which leads us back to [runtime.c](https://github.com/aduros/wasm4/blob/main/runtimes/native/src/runtime.c) which declares:
 ```c
 void w4_runtimeInit (uint8_t* memoryBytes, w4_Disk* diskBytes) {
     memory = (Memory*)memoryBytes;
