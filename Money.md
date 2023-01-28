@@ -1,6 +1,6 @@
 > “An investment operation is one which, upon thorough analysis promises safety of principal and an adequate return. Operations not meeting these requirements are speculative.” - The Intelligent Investor 
 
-Decentralized Finance (DeFi) is a competitive, contestable, composable and non-custodial financial ecosystem built on technology that does not require a central organization to operate and that has no safety net. [bis source](https://www.bis.org/publ/work1066.pdf)
+**Decentralized Finance** (DeFi) is a competitive, contestable, composable and non-custodial financial ecosystem built on technology that does not require a central organization to operate and that has no safety net. [bis source](https://www.bis.org/publ/work1066.pdf)
 
 **Modern Portfolio Theory** = asset class diversification (don't put all your eggs in one basket) 
 
