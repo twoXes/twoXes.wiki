@@ -15,7 +15,7 @@ Links
 - [Bank for International Settlements](https://www.bis.org/)
 - [Bank of Canada](https://www.bankofcanada.ca/research/digital-currencies-and-fintech/projects/) - Contingency [Plan]
 - [R2](https://www.r3.com/) - makers of Corda
-- [Fed](https://www.federalreserve.gov/central-bank-digital-currency.htm)- CBDC 
+- [Fed](https://www.federalreserve.gov/central-bank-digital-currency.htm) - CBDC 
 - [Biden Executive Order For Urgency in Exploring CBDC](https://www.whitehouse.gov/briefing-room/statements-releases/2022/03/09/fact-sheet-president-biden-to-sign-executive-order-on-ensuring-responsible-innovation-in-digital-assets/)
 - [Venezuela Petro](https://www.investopedia.com/terms/p/petro-cryptocurrency.asp)
 - [Venezuela Digital Bolivar](https://decrypt.co/77769/venezuela-will-launch-digital-bolivar-october)
