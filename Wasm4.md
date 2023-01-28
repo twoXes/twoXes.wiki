@@ -1,4 +1,6 @@
-A wasm4 cartridge begins with the usual section 01 - type declarations, with what seems like only two types - i32, i64: 
+Taking Wasm4s demo snake cartridge we can learn about the structure of a wasm4 program.
+
+It begins with the usual section 01 - type declarations, with what seems like only two types - i32, i64: 
 ```assembly
 (module
  (type $i32_i32_=>_none (func (param i32 i32)))
@@ -32,7 +34,72 @@ Then imports (from the runtime.h file????):
  (import "env" "diskw" (func $wasm4/diskw (param i32 i32) (result i32)))
  (import "env" "traceUtf16" (func $wasm4/traceUtf16 (param i32 i32)))
 ```
+But then wasm sections [3,4,5] (functions, table and memory) are skipped. Instead we have section 6 - globals:
 
+```assembly
+(global $wasm4/SCREEN_SIZE i32 (i32.const 160))
+ (global $wasm4/PALETTE i32 (i32.const 4))
+ (global $wasm4/DRAW_COLORS i32 (i32.const 20))
+ (global $wasm4/GAMEPAD1 i32 (i32.const 22))
+ (global $wasm4/GAMEPAD2 i32 (i32.const 23))
+ (global $wasm4/GAMEPAD3 i32 (i32.const 24))
+ (global $wasm4/GAMEPAD4 i32 (i32.const 25))
+ (global $wasm4/MOUSE_X i32 (i32.const 26))
+ (global $wasm4/MOUSE_Y i32 (i32.const 28))
+ (global $wasm4/MOUSE_BUTTONS i32 (i32.const 30))
+ (global $wasm4/SYSTEM_FLAGS i32 (i32.const 31))
+ (global $wasm4/NETPLAY i32 (i32.const 32))
+ (global $wasm4/FRAMEBUFFER i32 (i32.const 160))
+ (global $wasm4/BUTTON_1 i32 (i32.const 1))
+ (global $wasm4/BUTTON_2 i32 (i32.const 2))
+ (global $wasm4/BUTTON_LEFT i32 (i32.const 16))
+ (global $wasm4/BUTTON_RIGHT i32 (i32.const 32))
+ (global $wasm4/BUTTON_UP i32 (i32.const 64))
+ (global $wasm4/BUTTON_DOWN i32 (i32.const 128))
+ (global $wasm4/MOUSE_LEFT i32 (i32.const 1))
+ (global $wasm4/MOUSE_RIGHT i32 (i32.const 2))
+ (global $wasm4/MOUSE_MIDDLE i32 (i32.const 4))
+ (global $wasm4/SYSTEM_PRESERVE_FRAMEBUFFER i32 (i32.const 1))
+ (global $wasm4/SYSTEM_HIDE_GAMEPAD_OVERLAY i32 (i32.const 2))
+ (global $wasm4/BLIT_1BPP i32 (i32.const 0))
+ (global $wasm4/BLIT_2BPP i32 (i32.const 1))
+ (global $wasm4/BLIT_FLIP_X i32 (i32.const 2))
+ (global $wasm4/BLIT_FLIP_Y i32 (i32.const 4))
+ (global $wasm4/BLIT_ROTATE i32 (i32.const 8))
+ (global $wasm4/TONE_PULSE1 i32 (i32.const 0))
+ (global $wasm4/TONE_PULSE2 i32 (i32.const 1))
+ (global $wasm4/TONE_TRIANGLE i32 (i32.const 2))
+ (global $wasm4/TONE_NOISE i32 (i32.const 3))
+ (global $wasm4/TONE_MODE1 i32 (i32.const 0))
+ (global $wasm4/TONE_MODE2 i32 (i32.const 4))
+ (global $wasm4/TONE_MODE3 i32 (i32.const 8))
+ (global $wasm4/TONE_MODE4 i32 (i32.const 12))
+ (global $wasm4/TONE_PAN_LEFT i32 (i32.const 16))
+ (global $wasm4/TONE_PAN_RIGHT i32 (i32.const 32))
+ (global $~lib/rt/itcms/total (mut i32) (i32.const 0))
+ (global $~lib/rt/itcms/threshold (mut i32) (i32.const 0))
+ (global $~lib/rt/itcms/state (mut i32) (i32.const 0))
+ (global $~lib/rt/itcms/visitCount (mut i32) (i32.const 0))
+ (global $~lib/rt/itcms/pinSpace (mut i32) (i32.const 0))
+ (global $~lib/rt/itcms/iter (mut i32) (i32.const 0))
+ (global $~lib/rt/itcms/toSpace (mut i32) (i32.const 0))
+ (global $~lib/rt/itcms/white (mut i32) (i32.const 0))
+ (global $~lib/rt/itcms/fromSpace (mut i32) (i32.const 0))
+ (global $~lib/rt/tlsf/ROOT (mut i32) (i32.const 0))
+ (global $main/Direction.NONE (mut i32) (i32.const 0))
+ (global $~lib/math/random_seeded (mut i32) (i32.const 0))
+ (global $~lib/math/random_state0_64 (mut i64) (i64.const 0))
+ (global $~lib/math/random_state1_64 (mut i64) (i64.const 0))
+ (global $~lib/math/random_state0_32 (mut i32) (i32.const 0))
+ (global $main/game (mut i32) (i32.const 0))
+ (global $main/Direction.RIGHT (mut i32) (i32.const 0))
+ (global $main/Direction.LEFT (mut i32) (i32.const 0))
+ (global $main/Direction.UP (mut i32) (i32.const 0))
+ (global $main/Direction.DOWN (mut i32) (i32.const 0))
+ (global $~lib/memory/__stack_pointer (mut i32) (i32.const 23460))
+```
+
+ 
 * [Wasm4 Playground](https://grantshandy.github.io/wasm4-playground/)
 
 - [One Slime Army](https://github.com/ibillingsley/wasm4-gamejam) - Zig
