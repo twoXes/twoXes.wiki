@@ -10,3 +10,4 @@
 * [Machine Learning](https://github.com/twoXes/twoXes/wiki/Machine-Learning)
 * [Audio](https://github.com/twoXes/twoXes/wiki/Audio)
 * [Zig](https://github.com/twoXes/twoXes/wiki/Zig)
+* [Money](https://github.com/twoXes/twoXes/wiki/Money)
