@@ -1,3 +1,9 @@
+Wasm4 makes 160x160 games as defined in [runtime.c](https://github.com/aduros/wasm4/blob/main/runtimes/native/src/runtime.c):
+```c
+#define WIDTH 160
+#define HEIGHT 160
+```
+
 Taking Wasm4s demo snake cartridge we can learn about the structure of a wasm4 program.
 
 It begins with the usual section 01 - type declarations, with what seems like only two types - i32, i64: 
