@@ -18,7 +18,7 @@ typedef struct {
 } Memory
 ```
 
-Taking Wasm4s demo snake cartridge we can learn about the structure of a wasm4 program.
+Taking Wasm4s demo SNAKE cartridge we can learn about the structure of a wasm4 program.
 
 It begins with the usual section 01 - type declarations, with what seems like only two types - i32, i64: 
 ```assembly
@@ -81,8 +81,9 @@ void w4_runtimeInit (uint8_t* memoryBytes, w4_Disk* diskBytes) {
     w4_framebufferInit(&memory->drawColors, memory->framebuffer);
 }
 ```
+a memory mapping as we have seen in the Memory struct with the inital state declaring the palette and the audio & frameBuffer initialized. 
 
-Instead we have section 6 - globals:
+Instead back in SNAKE we have section 6 - globals:
 
 ```assembly
 (global $wasm4/SCREEN_SIZE i32 (i32.const 160))
