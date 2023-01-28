@@ -59,6 +59,29 @@ But then wasm sections [3,4,5] (functions, table and memory) are skipped. Perhap
     uint8_t* memory = w4_wasmInit();
     w4_runtimeInit(memory, &disk);
 ```
+which leads us back to runtime.c which declares:
+```c
+void w4_runtimeInit (uint8_t* memoryBytes, w4_Disk* diskBytes) {
+    memory = (Memory*)memoryBytes;
+    disk = diskBytes;
+    firstFrame = true;
+
+    // Set memory to initial state
+    memset(memory, 0, 1 << 16);
+    w4_write32LE(&memory->palette[0], 0xe0f8cf);
+    w4_write32LE(&memory->palette[1], 0x86c06c);
+    w4_write32LE(&memory->palette[2], 0x306850);
+    w4_write32LE(&memory->palette[3], 0x071821);
+    memory->drawColors[0] = 0x03;
+    memory->drawColors[1] = 0x12;
+    w4_write16LE(&memory->mouseX, 0x7fff);
+    w4_write16LE(&memory->mouseY, 0x7fff);
+
+    w4_apuInit();
+    w4_framebufferInit(&memory->drawColors, memory->framebuffer);
+}
+```
+
 Instead we have section 6 - globals:
 
 ```assembly
