@@ -1,7 +1,21 @@
-Wasm4 makes 160x160 games as defined in [runtime.c](https://github.com/aduros/wasm4/blob/main/runtimes/native/src/runtime.c):
+Wasm4 makes 160x160 4 color pallette games with a max cart memory of 58976KB as defined in [runtime.c](https://github.com/aduros/wasm4/blob/main/runtimes/native/src/runtime.c):
 ```c
 #define WIDTH 160
 #define HEIGHT 160
+
+typedef struct {
+    uint8_t _padding[4];
+    uint32_t palette[4];
+    uint8_t drawColors[2];
+    uint8_t gamepads[4];
+    int16_t mouseX;
+    int16_t mouseY;
+    uint8_t mouseButtons;
+    uint8_t systemFlags;
+    uint8_t _reserved[128];
+    uint8_t framebuffer[WIDTH*HEIGHT>>2];
+    uint8_t _user[58976];
+} Memory
 ```
 
 Taking Wasm4s demo snake cartridge we can learn about the structure of a wasm4 program.
