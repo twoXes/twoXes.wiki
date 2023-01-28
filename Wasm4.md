@@ -1,3 +1,4 @@
+A wasm4 cartridge begins with the usual section 01 - type declarations, with what seems like only two types - i32, i64: 
 ```assembly
 (module
  (type $i32_i32_=>_none (func (param i32 i32)))
@@ -13,6 +14,23 @@
  (type $none_=>_f64 (func (result f64)))
  (type $i32_i32_i32_i32_i32_i32_=>_none (func (param i32 i32 i32 i32 i32 i32)))
  (type $i32_i32_i32_i32_i32_i32_i32_i32_i32_=>_none (func (param i32 i32 i32 i32 i32 i32 i32 i32 i32)))
+```
+Then imports (from the runtime.h file????):
+
+```assembly
+ (import "env" "memory" (memory $0 1 1))
+ (import "env" "tone" (func $wasm4/tone (param i32 i32 i32 i32)))
+ (import "env" "blit" (func $wasm4/blit (param i32 i32 i32 i32 i32 i32)))
+ (import "env" "textUtf16" (func $wasm4/textUtf16 (param i32 i32 i32 i32)))
+ (import "env" "rect" (func $wasm4/rect (param i32 i32 i32 i32)))
+ (import "env" "blitSub" (func $wasm4/blitSub (param i32 i32 i32 i32 i32 i32 i32 i32 i32)))
+ (import "env" "line" (func $wasm4/line (param i32 i32 i32 i32)))
+ (import "env" "hline" (func $wasm4/hline (param i32 i32 i32)))
+ (import "env" "vline" (func $wasm4/vline (param i32 i32 i32)))
+ (import "env" "oval" (func $wasm4/oval (param i32 i32 i32 i32)))
+ (import "env" "diskr" (func $wasm4/diskr (param i32 i32) (result i32)))
+ (import "env" "diskw" (func $wasm4/diskw (param i32 i32) (result i32)))
+ (import "env" "traceUtf16" (func $wasm4/traceUtf16 (param i32 i32)))
 ```
 
 * [Wasm4 Playground](https://grantshandy.github.io/wasm4-playground/)
