@@ -1,5 +1,4 @@
-```web assembly
-
+```assembly
 (module
  (type $i32_i32_=>_none (func (param i32 i32)))
  (type $i32_=>_none (func (param i32)))
