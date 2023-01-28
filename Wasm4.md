@@ -34,7 +34,12 @@ Then imports (from the runtime.h file????):
  (import "env" "diskw" (func $wasm4/diskw (param i32 i32) (result i32)))
  (import "env" "traceUtf16" (func $wasm4/traceUtf16 (param i32 i32)))
 ```
-But then wasm sections [3,4,5] (functions, table and memory) are skipped. Instead we have section 6 - globals:
+But then wasm sections [3,4,5] (functions, table and memory) are skipped. Perhaps memory is skipped because in `main.c` we have: 
+```c
+    uint8_t* memory = w4_wasmInit();
+    w4_runtimeInit(memory, &disk);
+```
+Instead we have section 6 - globals:
 
 ```assembly
 (global $wasm4/SCREEN_SIZE i32 (i32.const 160))
