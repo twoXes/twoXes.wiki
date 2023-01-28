@@ -5,4 +5,5 @@ Decentralized Finance (DeFi) is a competitive, contestable, composable and non-c
 
 ![image](https://imgur.com/6bG08cs)
 
+
 [Bank of International Settlements](https://www.bis.org/)
