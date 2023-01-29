@@ -6,8 +6,28 @@ Wasm executes at [near native speed](https://evilmartians.com/chronicles/hands-o
 
 The intention is [portability](https://github.com/WebAssembly/design/blob/main/Portability.md) for many Isa, OS, and web/non-web targets :dart: .  
 
-[Binary](https://webassembly.github.io/spec/core/binary/index.html) format is paired with a delightful [text](https://webassembly.github.io/spec/core/text/index.html) :open_book: format to encompass the Wasm souffle :custard: .  
+[Binary](https://webassembly.github.io/spec/core/binary/index.html) format is paired with a delightful [text](https://webassembly.github.io/spec/core/text/index.html) :open_book: format to encompass the Wasm souffle :custard: .
 
+Wat uses S expressions in the lisp tradition, so a web assembly module is represented as one big tree of S-expressions. 
+Functions are declared with typed parameters, typed local variables and a body. 
+```assembly
+(func (param i32) (param f32) (local f64)
+```
+
+In Wat parameters and local variables can be named by putting the name before the type: 
+
+```assembly
+ (func (param $p1 i32) (param $p2 f32) (local $loc f64) …)
+```
+```assembly
+  (func $add (param $number1 i32) (param $number2 i32) (result i32)
+    local.get $number1
+    local.get $number2
+    i32.add
+)
+```
+
+and for convienence the function itself can also be named 
 - [Web Assembly Website](http://webassembly.org/) | :keyboard: [code](https://github.com/webassembly)
 - [WebAssembly MDN](https://developer.mozilla.org/en-US/docs/WebAssembly)
 - [Web AssemblyScript 1.0 Specification](https://www.w3.org/TR/wasm-core-1/)
