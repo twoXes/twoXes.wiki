@@ -19,6 +19,8 @@ In Wat parameters and local variables can be named by putting the name before th
 ```assembly
  (func (param $p1 i32) (param $p2 f32) (local $loc f64) …)
 ```
+and for convienence the function itself can also be named 
+
 ```assembly
   (func $add (param $number1 i32) (param $number2 i32) (result i32)
     local.get $number1
@@ -27,7 +29,7 @@ In Wat parameters and local variables can be named by putting the name before th
 )
 ```
 
-and for convienence the function itself can also be named 
+
 - [Web Assembly Website](http://webassembly.org/) | :keyboard: [code](https://github.com/webassembly)
 - [WebAssembly MDN](https://developer.mozilla.org/en-US/docs/WebAssembly)
 - [Web AssemblyScript 1.0 Specification](https://www.w3.org/TR/wasm-core-1/)
