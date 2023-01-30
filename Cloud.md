@@ -25,7 +25,7 @@ AWS tenet isolation principles:
 Silo Isolation
 --- 
 
-Pros
+**Pros**
 * **Supporting challenging compliance models** - dedicated model fits regulated industries 
 *  **No noisy neighbor concerns** - no customers with potential of having their workloads impacted by the activity
 of other tenants using the system
@@ -33,7 +33,7 @@ of other tenants using the system
 and associate infrastructure costs with each tenant.
 * **Limited blast radius** –  any failures that occur within a given tenant’s environment will likely be constrained to that environment.
 
-Cons
+**Cons**
 * **Scaling issues** 
 * **Costs** - with every tenant running in its own environment, we’re missing much of
 the cost efficiency that is traditionally associated with SaaS solutions
@@ -63,13 +63,13 @@ access and, as such, it represents an area that requires you to be especially di
 about ensuring that resources are isolated.
 
 
-Pros
+**Pros**
 * Agility 
 * Cost efficiency 
 * Simplified management and operations 
 * Innovation 
 
-Cons 
+**Cons** 
 * Noisy neighbor
 * Tenant cost tracking 
 * Blast radius 
