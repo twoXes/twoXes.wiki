@@ -239,7 +239,7 @@ Links
 ---
 
 - [GCP Shifting Left on Security](https://cloud.google.com/static/files/shifting-left-on-security.pdf)
-- [Securing Cloud Run[Terraform Scripts](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run)
+- [Securing Cloud Run Terraform Scripts](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run)
 - [Google Data Loss Prevention Demo](https://cloud.google.com/dlp/demo/#!/)
 - [Tink](https://developers.google.com/tink) - cryptographic library by google
 - [Best practices for enterprise](https://cloud.google.com/docs/enterprise/best-practices-for-enterprise-organizations)
