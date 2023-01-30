@@ -1,6 +1,14 @@
+Cloud SaaS Products
+---
 
+Multi-tenant Cloud SaaS products require a deep strategy for: 
+* onboarding
+* tenant isolation
+* data partitioning
+* tenant deployment pipeline
+* observability
 
- [Tenant Isolation](https://d1.awsstatic.com/whitepapers/saas-tenant-isolation-strategies.pdf)
+[Tenant Isolation](https://d1.awsstatic.com/whitepapers/saas-tenant-isolation-strategies.pdf)
 ---
 
  enables SaaS providers to reassure customers that—even in a multitenant environment—their resources cannot be accessed by other tenants
