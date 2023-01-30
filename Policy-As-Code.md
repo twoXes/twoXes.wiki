@@ -12,7 +12,8 @@ Example with Open Policy Agent
 ---
 ![image](https://user-images.githubusercontent.com/64801585/214696202-14eb3776-7432-4692-9d2c-40c818755c13.png)
 
-[Open Policy Agent](https://github.com/open-policy-agent/gatekeeper)
+[Open Policy Agent Gatekeeper](https://github.com/open-policy-agent/gatekeeper)
+
 ---
  
  CIS GCP Policy
