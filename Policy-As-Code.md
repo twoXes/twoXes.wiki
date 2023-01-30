@@ -13,13 +13,15 @@ Example with Open Policy Agent
 ![image](https://user-images.githubusercontent.com/64801585/214696202-14eb3776-7432-4692-9d2c-40c818755c13.png)
 
 [Open Policy Agent](https://github.com/open-policy-agent/gatekeeper)
-
-- [Hashicorp GCP Sentinal Networking Policies](https://github.com/hashicorp/policy-library-gcp-networking-terraform)
-- [Hashicorp GCP Sentinal Compute Policies](https://github.com/hashicorp/policy-library-gcp-compute-terraform)
-- [Hashicorp GCP Sentinal Storage Policies](https://github.com/hashicorp/policy-library-gcp-storage-terraform)
-- [Hashicorp GCP Seintianl Databases Policies](https://github.com/hashicorp/policy-library-gcp-databases-terraform)
+---
  
-## CIS GCP Policy
+ CIS GCP Policy
+---
+
+- [Hashicorp GCP Sentinal CIS Networking Policies](https://github.com/hashicorp/policy-library-gcp-networking-terraform)
+- [Hashicorp GCP Sentinal CIS Compute Policies](https://github.com/hashicorp/policy-library-gcp-compute-terraform)
+- [Hashicorp GCP Sentinal CIS Storage Policies](https://github.com/hashicorp/policy-library-gcp-storage-terraform)
+- [Hashicorp GCP Seintianl CIS Databases Policies](https://github.com/hashicorp/policy-library-gcp-databases-terraform)
 
 ### IAM
 | Recommendation | Policy | 
