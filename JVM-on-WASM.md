@@ -1,0 +1,1 @@
+> Unfortunately, Java runtimes and packages are typically larger than other languages, thereby incurring higher cold start latencies which might be sub-optimal for user facing code.
