@@ -1,8 +1,7 @@
-- [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) - terraform scripts for creating a secure cloud foundation. 
-- GCP [Terraform BluePrints](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints)
+Much of life on GCP begins with the Security Foundations [Blueprint](https://cloud.google.com/architecture/security-foundations) which comes with an example organizational [foundation](https://cloud.google.com/architecture/security-foundations/using-example-terraform).
+
+Buried within 1000s of github repos is the important [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) which are further expounded terraform scripts for creating a secure cloud foundation. This includes [Terraform BluePrints] (https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints)
 - GCP [Terraform Example Foundation](https://github.com/terraform-google-modules/terraform-example-foundation)
-- [Google Data Loss Prevention Demo](https://cloud.google.com/dlp/demo/#!/)
-- [Tink](https://developers.google.com/tink) - cryptographic library by google
 - [GCP Shifting Left on Security](https://cloud.google.com/static/files/shifting-left-on-security.pdf)
 - Securing Cloud Run[Terraform Scripts](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run)
 
@@ -241,6 +240,9 @@ CIS GCP Policy Checklist
 
 Links
 ---
+
+- [Google Data Loss Prevention Demo](https://cloud.google.com/dlp/demo/#!/)
+- [Tink](https://developers.google.com/tink) - cryptographic library by google
 - [Best practices for enterprise](https://cloud.google.com/docs/enterprise/best-practices-for-enterprise-organizations)
 - [GCP for AWS professionals](https://cloud.google.com/docs/compare/aws)
 - [Identity best practices](https://cloud.google.com/architecture/identity/best-practices-for-planning)
