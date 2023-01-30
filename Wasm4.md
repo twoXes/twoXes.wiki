@@ -165,8 +165,6 @@ Instead back in SNAKE we have section 6 - globals:
 
 2bpp (literally two bits per pixel), two bitplanes are used to account for the increase in color (as $03 = #04 = %00000011). Essentially, each byte represents a row, and to get the color index, we have to combine the two. 0 and 0 = transparent in the SNES' case, 0 and 1 = green, so on and so forth.
 
-
-
 | Gamepad Bit | Button |
 |-- | -- |
 | 0 | BUTTON_1 (1)| 
@@ -177,3 +175,126 @@ Instead back in SNAKE we have section 6 - globals:
 | 5 | BUTTON_RIGHT (32)|
 | 6 | BUTTON_UP (64)|
 | 7 | BUTTON_DOWN (128)|
+
+NES 6502
+---
+
+Wasm4 has many similarities to NES programming so we can learn from both: 
+
+NES 6502 Memory Mapping 
+
+|  From |   To  | 	Contains | 
+| ----- | ----- | --------  | 
+| $0000 | $07FF | NES 2k RAM |
+| $0800 |	$1FFF |	Copy of above RAM |
+| $2000 |	$2007 |	PPU Registers | 
+| $2008 | $3FFF | Copy of PPU |
+| $4000 |	$4017 |	APU and I/O Ports |
+| $4018 |	$4020 |	Unused |
+| $4020 |	$5FFF |	Cartridge Ram/Rom |
+| $6000 |	$7FFF |	Battery backed up RAM
+| $8000 |	$FFF9 |	ROM |
+| $FFFA |	$FFFB |	NMI interrupt (Vblank) |
+| $FFFC |	$FFFD |	Reset Vector |
+| $FFFE |	$FFFF |	IRQ/BRK vector | 
+
+	PPU Registers 
+
+|   Name   | Address |   Bits     |     Note | 
+| -------- | ------- | ---------  | ------------ |
+| PPUCTRL  | $2000   | VPHB SINN  | NMI enable (V), PPU master/slave (P), sprite height (H), background tile select (B), sprite tile select (S), increment mode (I), nametable select (NN) |
+| PPUMask  | $2001   | BGTs bMmG  | color emphasis (BGR), sprite enable (s),background enable (b), sprite left column enable (M), background left column enable (m), greyscale (G) |
+| PPStatus | $2002   | VS0- ----  |   vblank (V), sprite 0 hit (S), sprite overflow (O); read resets write pair for $2005/$2006 |         
+| OAMADDR  | $2003   | aaaa aaaa  | OAM read/write address | 
+| OAMDATA  | $2004   | dddd dddd  | OAM data read/write | 
+| PPScroll | $2005   | xxxx xxxx  | scroll position - two writes: x scroll, y scroll | 
+| PPUADDR  | $2006   | aaaa aaaa  | PPU read/write address (two writes: most significant bite, least significant bite) | 
+| PPUDATA  | $2007   | dddd dddd  | PPU data read/write |
+| OAMDMA   | $4014   | aaaa aaaa  | OAM DMA high address | 
+
+	VRAM Registers
+
+| From  | To    | Contains |
+| ----- | ----- | -------------- |
+| $0000 |	$0FFF |	Pattern Table 0 |
+| $1000 |	$1FFF |	Pattern Table 1 |
+| $2000 |	$23BF |	NameTable 0 (32x30) |
+| $23C0 |	$23FF |	Attribute Table 0 |
+| $2400 |	$27BF |	NameTable 1 (32x30) |
+| $27C0 |	$27FF | Attribute Table 1 |
+| $2800 | $2BBF |	NameTable 2 (32x30) (Extra Ram Only) |
+| $2BC0 |	$2BFF | Attribute Table 2 (Extra Ram Only) |
+| $2C00 |	$2FBF |	NameTable 3 (32x30) (Extra Ram Only) |
+| $2FC0 |	$2FFF |	Attribute Table 3 (Extra Ram Only) |
+| $3000 |	$3EFF |	Copy of $2000-$2EFF |
+| $3F00 | $3F1F | Palette definitions |
+| $3F20 |	$3FFF |	Copies of $3F00-$3F1F | 
+
+A nametable is a 1024 byte area of memory used by the PPU to lay out
+backgrounds.
+  * Each nametable byte controls one 8x8 pixel cell.
+  * Each nametable has 30 rows of 32 tiles for 960 bytes ($3C0)  
+
+ZeroPage = first 255 bites (FF)
+
+## NES BoilerPlate for each cartridge 
+
+```
+;---------NES HEADER ----------------
+
+  .inesprg 1 ; ines program code 1 bank of 16kb 
+  .ineschr 1 ; ines character mode 1 x 8kb character bank
+  .inesmap 0 ; ines map - mappers are the config of cartridge
+  .inesmir 1 ; background mirroring
+    * 0 = horizontal (1942)
+    * 1 = vertical (Super Mario Bros) 
+    * 2 = Single screen - no scrolling (Tetris)
+    * 3 = Four Screen - Games that use all 4 nametable screens  
+
+;-------------------------------------
+;-------------------------------------
+;---------Bank 0---------------------
+
+    * Bank Switching allows swapping cartridge memory map into NES address
+
+.bank 0
+.org $C000 ; one of the standard start of rom address | also $8000
+
+RESET SUBROUTINE:
+  SEI ; SEI (set interupt) disables interupt requests (IRQ) - CLI (clear interupt) enables interupts 
+  CLD ; disable 6502 decimal mode - not used in NES (clear decimal)  
+  LDX #$40  ; load the number 64 into X
+  STX $4017 ; store $40 in r  register $4017 - disable sound? (why 64?)  
+  LDX #$FF ; load 255 into x accumulator
+  TXS ; transfer x to the stack pointer - sets up the stack 
+  INX ; now x = 0; because INcrementX from #FF(255) is not #$100(256) but $00 
+  STX $2000 ; store x  in address $2000 - the PPU is big-endian= disable NMI
+  STX $2001 ; store x in address $2001
+  STX $4010 ; store in in $4010 which is the DMC (audio sampling?) interupt
+
+vblankwait01: ; two vblank waiting periods to make sure memory is cleared for ppu
+  BIT $2002 ; bigend of $2002 is vblank of  ppu - BLT acts as & which skips
+  BPL vblankwait01 ; branch on plus 
+
+clearmemory:
+  LDA #$00
+  STA $0000, x
+  STA $0100, x
+  STA $0200, x 
+  STA $0400, x
+  STA $0500, x
+  STA $0600, x
+  STA $0700, x
+  LDA #$FE
+  STA $0300, x
+  INX
+  BNE clearmemory ; branch on not equal 
+
+vblankwait02: ; second wait for vblank (two cycles for ppu ready) 
+  BIT $2002
+  BPL vblankwait02
+
+ForeverLoop:
+  JMP ForeverLoop ; loop for screen refresh 60fps by NMI 
+
+```  
