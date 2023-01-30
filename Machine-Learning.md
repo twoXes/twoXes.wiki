@@ -1,8 +1,17 @@
-> "What I am doing is something that concerns philosophy, that is to say, the politics of truth, for I do not see many other definitions of the word "philosophy" apart from this. So, insofar as what is involved in this analyis of mechanisms of power is the politics of truth, and not sociology, history or economics, I see its role as that of showing the knowledge of effects produced by the struggles, confrontations, and battles that take place within our society, and by the tactics of power that are the elements of this struggle." 
-Michele Foucault
-
 > "If a machine is expected to be infallible, it cannot also be intelligent.” 
 Alan Turing
+
+In 1950 [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) asked the question: ["Can Machines Think?"](https://academic.oup.com/mind/article/LIX/236/433/986238)
+
+His answer, *the imitation game*, is the coming online of a state of being denied agency since at least [Aristotle](http://classics.mit.edu/Browse/browse-Aristotle.html). 
+
+The imitation game is a three actor contest in which an Interrogator asks questions from a room set apart from the two other agents. Each participant has a different object in the game: 
+
+* The **Interrogators (C) object** is to determine which of the other two (A,B) is the man and which is the woman. The interregator knows them by labels X and Y, and at the end of the game, the interregator says either ‘X is A and Y is B’ or ‘X is B and Y is A’. 
+* **A’s object** of the game to try and cause to make the wrong identification.
+* **B's object** of the game is to help the interrogator make the right decision.
+
+Turings believed - if a Machine were to take the place of A, and win the game - the answer to the question "Can Machines Think?" had been answered.
 
 The concepts of "Machine Intelligence" [Turing](https://academic.oup.com/mind/article/LIX/236/433/986238) and "Ai" were invtented almost simultaneously. 
 
