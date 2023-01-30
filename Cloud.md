@@ -9,7 +9,6 @@ Multi-tenant Cloud SaaS products require a deep strategy for:
 * observability
 
 # [Tenant Isolation](https://d1.awsstatic.com/whitepapers/saas-tenant-isolation-strategies.pdf)
----
 
  enables SaaS providers to reassure customers that—even in a multitenant environment—their resources cannot be accessed by other tenants
 
