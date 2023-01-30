@@ -1,5 +1,6 @@
 * [Home](https://github.com/twoXes/twoXes/wiki)
 * [Cloud](https://github.com/twoXes/twoXes/wiki/Cloud)
+  * [Security](https://github.com/twoXes/twoXes/wiki/Security)
   * [Policy as Code](https://github.com/twoXes/twoXes/wiki/Policy-As-Code)
   * [WAF](https://github.com/twoXes/twoXes/wiki/WAF)
   * [GCP](https://github.com/twoXes/twoXes/wiki/GCP)
