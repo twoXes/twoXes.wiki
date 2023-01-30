@@ -5,7 +5,7 @@ Tools
 ---
 
 - [Open Policy Agent](https://www.openpolicyagent.org/)
-- [Forsetti](https://github.com/forseti-security/forseti-security) - became google command center 
+- [Forsetti](https://github.com/forseti-security/forseti-security) - became google [security command center](https://cloud.google.com/security-command-center) 
 - [Checkov](https://github.com/bridgecrewio/checkov) - static code analysis for IaC
 - [CloudFox](https://github.com/BishopFox/cloudfox)
 - [TerraScan](https://github.com/tenable/terrascan) - terraform scanning 
