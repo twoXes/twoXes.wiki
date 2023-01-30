@@ -5,6 +5,7 @@
   * [GCP](https://github.com/twoXes/twoXes/wiki/GCP)
 * [Web Assembly](https://github.com/twoXes/twoXes/wiki/WebAssembly)
   * [Wasm4](https://github.com/twoXes/twoXes/wiki/Wasm4)
+  * [JVM Wasm](https://github.com/twoXes/twoXes/wiki/JVM-on-WASM)
 * [Compilers](https://github.com/twoXes/twoXes/wiki/Compilers)
 * [P2P](https://github.com/twoXes/twoXes/wiki/P2P)
 * [Machine Learning](https://github.com/twoXes/twoXes/wiki/Machine-Learning)
