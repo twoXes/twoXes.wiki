@@ -1,6 +1,6 @@
  **Compliance Modernization** aka **Cloud-Native Compliance** aka **Policy Intelligence Tools**
 
-[Open Policy Agent](https://www.openpolicyagent.org/) seems to be the only open source player of significance. Though their website claims all the many "policy based controls for cloud native environments" - the documentation is heavily focused on K8's and envoy based service mesh. 
+[Open Policy Agent](https://www.openpolicyagent.org/) seems to be the only open source player of significance. Though their website claims all the many "policy based controls for cloud native environments" - the documentation is heavily focused on K8's - such as  [Open Policy Agent Gatekeeper](https://github.com/open-policy-agent/gatekeeper)
 
 
 
@@ -16,7 +16,7 @@ Example with Open Policy Agent
 ---
 ![image](https://user-images.githubusercontent.com/64801585/214696202-14eb3776-7432-4692-9d2c-40c818755c13.png)
 
-[Open Policy Agent Gatekeeper](https://github.com/open-policy-agent/gatekeeper)
+
 
 ---
  
