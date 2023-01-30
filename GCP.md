@@ -2,7 +2,7 @@ Much of life on GCP begins with the Security Foundations [Blueprint](https://clo
 
 Buried within 1000s of github repos is the important [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) which are further expounded terraform scripts for creating a secure cloud foundation. This includes [Terraform BluePrints](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints) and further [Terraform Example Foundations](https://github.com/terraform-google-modules/terraform-example-foundation). There are only 3000 sometimes conflicting ways to do things so there is no way to be confused. 
 
-After clawing your way through the mountains of foundation documentation you finally arrive at the [Resource Manager Api](https://cloud.google.com/resource-manager/reference/rest/) which is different than the [Organizational Policy Api](https://cloud.google.com/resource-manager/docs/reference/orgpolicy/rest)
+After clawing your way through the mountains of foundation documentation you finally arrive at the [Resource Manager Api](https://cloud.google.com/resource-manager/reference/rest/) which is different than the [Organizational Policy Api](https://cloud.google.com/resource-manager/docs/reference/orgpolicy/rest).
 
 ---
 
