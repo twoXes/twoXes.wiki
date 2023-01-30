@@ -3,6 +3,9 @@
 - GCP [Terraform Example Foundation](https://github.com/terraform-google-modules/terraform-example-foundation)
 - [Google Data Loss Prevention Demo](https://cloud.google.com/dlp/demo/#!/)
 - [Tink](https://developers.google.com/tink) - cryptographic library by google
+- [GCP Shifting Left on Security](https://cloud.google.com/static/files/shifting-left-on-security.pdf)
+- Securing Cloud Run[Terraform Scripts](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run)
+
 ---
 
 GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/docs/organization-policy/overview)
@@ -167,9 +170,72 @@ GCP Security Setup Checklist (from Doint)
     - [ ] Dashboards
     - [ ] Alerts
 
-- [GCP Shifting Left on Security](https://cloud.google.com/static/files/shifting-left-on-security.pdf)
-- Securing Cloud Run[Terraform Scripts](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run)
+CIS GCP Policy Checklist
+---
 
+### IAM
+| Recommendation | Policy | 
+|     ---        |   ---  | 
+| Only corporate emails have access to GCP | [Domain Restricited Identities](https://cloud.google.com/resource-manager/docs/organization-policy/restricting-domains) | 
+| MFA Everywhere | [2 Step Verification](https://support.google.com/accounts/answer/185839?hl=en&ref_topic=71891950) |
+| Security Key Enforcement is enabled for all admin accounts | |
+| there are only GCP-managed service account keys for each service account | | 
+|  Service Account has no Admin privileges | | 
+| IAM users are not assigned the Service Account User or Service Account Token Creator roles at project level | |
+| user-managed/external keys for service accounts are rotated every 90 days or less | | 
+|  Separation of duties is enforced while assigning service account related roles to users ||
+|  Cloud KMS cryptokeys are not anonymously or publicly accessible ||
+|  encryption keys are rotated within a period of 90 days ||
+|  Separation of duties is enforced while assigning KMS related roles to user || 
+|  keys are not created for a project | |
+|  keys are restricted to use by only specified Hosts and Apps | |
+|  keys are restricted to only APIs that application needs access | |
+|  keys are rotated every 90 days | |
+
+### Logging & Monitoring
+| Recommendation | Policy | 
+|     ---        |   ---  | 
+|  Cloud Audit Logging is configured properly across all services and all users from a project | |
+|  sinks are configured for all log entries | |
+|  retention policies on log buckets are configured using Bucket Lock | |
+|  log metric filter and alerts exist for project ownership assignments/changes | |
+| log metric filter and alerts exist for Audit Configuration changes | | 
+|  log metric filter and alerts exist for Custom Role changes  | |
+|  log metric filter and alerts exist for VPC Network Firewall rule changes  | |
+| log metric filter and alerts exist for VPC network route change | | 
+| log metric filter and alerts exist for VPC network changes | | 
+| log metric filter and alerts exist for Cloud Storage IAM permission changes | |
+| log metric filter and alerts exist for SQL instance configuration changes | | 
+| Cloud DNS logging is enabled for all VPC networks  | |
+
+### Networking
+| Recommendation | Policy | 
+|     ---        |   ---  | 
+|  default network does not exist in a project | |
+| legacy networks do not exist for a project | |
+|  DNSSEC is enabled for Cloud DNS | | 
+| RSASHA1 is not used for the key-signing key in Cloud DNS DNSSEC | |
+| RSASHA1 is not used for the zone-signing key in Cloud DNS DNSSEC  | |
+| SSH access is restricted from the internet | |
+| DP access is restricted from the Internet | |
+| VPC Flow Logs is enabled for every subnet in a VPC Network | |
+| HTTPS or SSL proxy load balancers permit SSL policies with weak cipher suites | | 
+| Firewall Rules for instances behind Identity Aware Proxy (IAP) only allow the traffic from Google Cloud Loadbalancer (GCLB) Health Check and Proxy Addresses | |
+
+### Virtual Machines
+| Recommendation | Policy | 
+|     ---        |   ---  | 
+| instances are not configured to use the default service account | |
+| instances are not configured to use the default service account with full access to all Cloud APIs | | 
+| "Block Project-wide SSH keys" is enabled for VM instances | | 
+| oslogin is enabled for a Project | |
+| 'Enable connecting to serial ports' is not enabled for VM Instance | |
+| IP forwarding is not enabled on Instances | |
+| VM disks for critical VMs are encrypted with Customer-Supplied Encryption Keys (CSEK)  | |
+| Compute instances are launched with Shielded VM enabled | |
+| Compute instances do not have public IP addresses | | 
+| App Engine applications enforce HTTPS connections | | 
+| Compute instances have Confidential Computing enabled  | |
 
 ---
 
