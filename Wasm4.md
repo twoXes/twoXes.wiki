@@ -147,7 +147,25 @@ Instead back in SNAKE we have section 6 - globals:
  (global $main/Direction.DOWN (mut i32) (i32.const 0))
  (global $~lib/memory/__stack_pointer (mut i32) (i32.const 23460))
 ```
+The control pad in Wasm4 is represented in a single bit. 
 
+| Gamepad Bit | Button |
+|-- | -- |
+| 0 | BUTTON_1 (1)| 
+| 1 | BUTTON_2 (2)|
+| 2 | Unused |
+| 3 | Unused |
+| 4 | BUTTON_LEFT (16) | 
+| 5 | BUTTON_RIGHT (32)|
+| 6 | BUTTON_UP (64)|
+| 7 | BUTTON_DOWN (128)|
+
+```0x00000000```
+Thus: 
+* left button  = 0x10 or 00010000 (16)
+* right button = 0x20 or 00100000 (32) 
+* up button    = 0x40 or 01000000 (64) 
+* down button  = 0x80 or 10000000 (128) 
  
 * [Wasm4 Playground](https://grantshandy.github.io/wasm4-playground/)
 
@@ -165,16 +183,6 @@ Instead back in SNAKE we have section 6 - globals:
 
 2bpp (literally two bits per pixel), two bitplanes are used to account for the increase in color (as $03 = #04 = %00000011). Essentially, each byte represents a row, and to get the color index, we have to combine the two. 0 and 0 = transparent in the SNES' case, 0 and 1 = green, so on and so forth.
 
-| Gamepad Bit | Button |
-|-- | -- |
-| 0 | BUTTON_1 (1)| 
-| 1 | BUTTON_2 (2)|
-| 2 | Unused |
-| 3 | Unused |
-| 4 | BUTTON_LEFT (16) | 
-| 5 | BUTTON_RIGHT (32)|
-| 6 | BUTTON_UP (64)|
-| 7 | BUTTON_DOWN (128)|
 
 NES 6502
 ---
