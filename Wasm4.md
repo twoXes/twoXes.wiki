@@ -160,12 +160,12 @@ The control pad in Wasm4 is represented in a single bit.
 | 6 | BUTTON_UP (64)|
 | 7 | BUTTON_DOWN (128)|
 
-```0x00000000```
-Thus: 
-* left button  = 0x10 or 00010000 (16)
-* right button = 0x20 or 00100000 (32) 
-* up button    = 0x40 or 01000000 (64) 
-* down button  = 0x80 or 10000000 (128) 
+| Direction | Hex | Binary | Number |
+|   ---     | --- |   ---  |   ---  |
+|   left    | 0x10 | 00010000 | 16 |
+|right button | 0x20 | 00100000 | 32 |  
+| up        | 0x40 | 01000000 | 64 |
+| down      | 0x80 | 10000000 | 128 | 
  
 * [Wasm4 Playground](https://grantshandy.github.io/wasm4-playground/)
 
