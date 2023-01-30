@@ -1,1 +1,3 @@
 > Unfortunately, Java runtimes and packages are typically larger than other languages, thereby incurring higher cold start latencies which might be sub-optimal for user facing code.
+
+> I've found that the total size of your deployment can make a big difference in the Java Cold Start execution time. Going from a 50mb deployment zip to a 15mb zip can make a big difference. [source](https://www.petefreitag.com/item/930.cfm)
