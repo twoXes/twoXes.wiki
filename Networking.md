@@ -35,12 +35,6 @@ Bandwidth delay product (BDP)(bits) = Bandwidth(bits/second) * RTT(seconds)
 
 RTT = round-trip time 
 
-HTTPS
-----
-TCP
----
-IP
-
 
 Sockets 
 ---
