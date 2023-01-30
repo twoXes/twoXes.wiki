@@ -1,4 +1,9 @@
-# Tensor Compilers 
+> The end of Dennard scaling and Moore's Law and the deceleration of performance gains for standard microprocessors are not problems that must be solved but facts that, recognized, offer breathtaking opportunities. High-level, domain-specific languages and architectures, freeing architects from the chains of proprietary instruction sets, along with demand from the public for improved security, will usher in a new golden age for computer architects. Aided by open source ecosystems, agilely developed chips will convincingly demonstrate advances and thereby accelerate commercial adoption. The ISA philosophy of the general-purpose processors in these chips will likely be RISC, which has stood the test of time. Expect the same rapid improvement as in the last golden age, but this time in terms of cost, energy, and security, as well as in performance.
+
+> The next decade will see a Cambrian explosion of novel computer architectures, meaning exciting times for computer architects in academia and in industry. [a new golden age for computer science](https://cacm.acm.org/magazines/2019/2/234352-a-new-golden-age-for-computer-architecture/abstract)
+
+Tensor Compilers 
+---
 
 - [TVM: An End to End Machine Learning Compiler Framework](https://tvm.apache.org/)
 - [MLIR: Multi-Level Intermediate Representation](https://mlir.llvm.org/)
