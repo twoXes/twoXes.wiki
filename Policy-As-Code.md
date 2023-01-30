@@ -2,7 +2,7 @@
 
 [Open Policy Agent](https://www.openpolicyagent.org/) seems to be the only open source player of significance.
 
-Though their website claims all the many "policy based controls for cloud native environments" - the documentation is heavily focused on K8's - such as  [Open Policy Agent Gatekeeper](https://github.com/open-policy-agent/gatekeeper)
+Though their website claims all the many "policy based controls for cloud native environments" - the documentation is heavily focused on K8's - such as  [Open Policy Agent Gatekeeper](https://github.com/open-policy-agent/gatekeeper).
 
 
 
