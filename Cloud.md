@@ -1,5 +1,4 @@
-- [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
-- OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
+
 
  [Tenant Isolation](https://d1.awsstatic.com/whitepapers/saas-tenant-isolation-strategies.pdf)
 ---
