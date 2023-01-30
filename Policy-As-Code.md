@@ -21,6 +21,11 @@ Example with Open Policy Agent
 
 
 ---
+
+GCP
+---
+
+[Resource Manager](https://cloud.google.com/resource-manager)
  
  CIS GCP Policy
 ---
