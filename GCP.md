@@ -4,6 +4,8 @@ Buried within 1000s of github repos is the important [Cloud Foundation Fabric](h
 
 After clawing your way through the mountains of foundation documentation you finally arrive at the [Resource Manager Api](https://cloud.google.com/resource-manager/reference/rest/) which is different than the [Organizational Policy Api](https://cloud.google.com/resource-manager/docs/reference/orgpolicy/rest).
 
+Google eventually donated [Knative](https://knative.dev/docs/) to the community perhaps because they use it to power their [GDC Virtual](https://cloud.google.com/blog/topics/anthos/anthos-on-prem-and-bare-metal-are-now-gdc-virtual) (formerly Anthos-On-Prem) offering? 
+
 ---
 
 GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/docs/organization-policy/overview)
