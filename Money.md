@@ -55,7 +55,37 @@ Designated Stock Exchanges
 
 **Modern Portfolio Theory** = asset class diversification (don't put all your eggs in one basket) 
 
+Bail-In
 ---
+- [Bail In Regulation](https://laws.justice.gc.ca/eng/regulations/SOR-2018-57/page-1.html)
+- [D-SIBs](https://www.cdic.ca/what-happens-in-a-failure/resolution-of-large-banks/large-banks-d-sibs/) - Domestically Systematically Important Bank (Canada) 
+* BMO
+* Bank of Nova Scotia 
+* CIBC
+* NBC
+* RBC
+* TD 
+- [GSIBs](http://www.osfi-bsif.gc.ca/Eng/osfi-bsif/med/Pages/nr_20191122_ig.aspx) - Global Systematically Important Banks
+
+CDIC has three resolution tools for D-SIBs in a catastrophic financial event:
+* [Enhanced Financial Institution Restructuring Powers (E-FIRP)](https://www.cdic.ca/what-happens-in-a-failure/resolution-of-large-banks/resolution-tools-for-d-sibs/d-sib-restructuring-powers-e-firp/) -  When a D-SIB is determined to be non-viable in the opinion of the [Superintendent of Financial Institutions](http://www.osfi-bsif.gc.ca/eng/Pages/default.aspx) and is then recommended by the CDIC Board to the Minister of Finance and activated by an order of the Governor in Council (GiC) to take control of the bank and: 
+  * vest the shares and subordinated debt of a failing bank in CDIC
+  * appoint a new Board of Directors which, in turn, would appoint new individuals to key senior management positions, which could include a new Chief Executive Officer and Chief Financial Officer of the D-SIB
+  * appoint CDIC as receiver of the member’s assets and undertaking
+  * CDIC has a year—extendable in one-year increments to five years—to restructure a D-SIB in resolution. 
+  * require the Minister to incorporate a bridge bank
+* Bail-In
+* Bridge Bank - meant to “bridge” the gap between when an institution fails and when a buyer or private-sector solution can be found
+  * temporarily owned by the CDIC 
+  * ensured deposits are protected 
+  * CDIC must transfer all insured deposits and can transfer other assets and liabilities of the failing institution to the bridge bank to contribute to the bridge bank’s viability or preserve financial stability
+  * Other assets and liabilities, including “bad” assets that are not critical and certain liabilities such as subordinated debt, can be left behind in the failed institution for liquidation.
+  * specially suited for member institutions that deteriorate rapidly with little notice and where a potential buyer does not emerge and there are financial stability concerns.
+  * the letters patent incorporating the bridge bank would be made on a Friday night after the close of the Large Value Transfer System clearing cycle.
+  * The bridge bank, which would be a new legal entity wholly owned by CDIC, would be authorized by the Superintendent to commence and carry on business immediately on Friday.
+  * A bridge bank can be in existence for up to two years with the possibility of extensions by the GIC, which can grant up to three extensions of one-year each.
+
+CDIC has a year—extendable in one-year increments to five years—to restructure a D-SIB in resolution. 
 
 Crypto
 ---
