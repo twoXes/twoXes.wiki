@@ -52,7 +52,7 @@ GCP Security was originally based on [Foresetti](https://forsetisecurity.org/) -
 
 [Security Command Center (SCC](https://cloud.google.com/security-command-center) seems to have taken in Forsetti as a managed service and will now add Mandiant into its tooling for enterprise customers. 
 
-![image](https://user-images.githubusercontent.com/64801585/215857633-a7b1db94-d3bd-4f82-af1e-fe06db69843b.png)
+![image](https://user-images.githubusercontent.com/64801585/215857811-33dc9262-2f8c-48f3-86c7-32573cf4f0a1.png)
 
 
 GCP Security Checklist
