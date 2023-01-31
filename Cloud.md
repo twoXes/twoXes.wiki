@@ -86,3 +86,25 @@ would refer to as a bridge model of isolation
 your view of silo and pool will be much more granular for environments that are decomposed into a
 collection of services that have varying isolation requirements.
 
+Disaster Recovery (DR) 
+---
+
+* Recovery Time Objective (RTO) - acceptable delay between interuption and restoration
+* Recovery Point Objective (RPO) - acceptable amount of time since last data recovery point (acceptable loss of data)
+
+Disaster [recovery strategies](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html), ranging from lost cost and low complexity to high cost and high complexity.
+* Backup and Restore
+  *  mitigate against regional disaster by replicating data to another region
+  * mitigate lack of redundency for workloads deployed to a single AZ. 
+  * use IaC to restore workload in recovery region to meet RTO.
+* Pilot Light
+  * you replicate your data from one Region to another and provision a copy of your core workload infrastructure. 
+  * Resources required to support data replication and backup, such as databases and object storage, are always on. 
+  * Other elements, such as application servers, are loaded with application code and configurations, but are "switched off" and are only used during testing or when disaster recovery failover is invoked
+* Warm Standby
+  * ensuring that there is a scaled down, but fully functional, copy of your production environment in another Region. 
+  * This approach extends the pilot light concept and decreases the time to recovery because your workload is always-on in another Region.
+* Multi-site Active/Active  
+  * You can run your workload simultaneously in multiple Regions as part of a multi-site active/active or hot standby active/passive strategy. 
+  * Multi-site active/active serves traffic from all regions to which it is deployed, whereas hot standby serves traffic only from a single region, and the other Region(s) are only used for disaster recovery. 
+  * With a multi-site active/active approach, users are able to access your workload in any of the Regions in which it is deployed.
