@@ -62,9 +62,36 @@ Crypto
 
 [Ethereum White Paper](https://ethereum.org/en/whitepaper/)
 
+Money History
+---
+
+* 1532 - Machiavelli "The Prince"
+* 1609 - The Amsterdam Exchange Bank - central bank in a multiple currency world 
+* 1634 - Dutch [Tulip Bubble](https://www.investopedia.com/terms/d/dutch_tulip_bulb_market_bubble.asp)
+* 1656 - [Swedish Riksbank](https://www.riksbank.se/en-gb/) lent amounts in excess of its metallic reserve; first central bank 
+* 1694 - [Bank of England](https://www.bankofengland.co.uk/) - specially favored bank created to assist the government (originally with war financing)
+* 1803 - Thomas Malthus "The Principle of Population"
+* 1913 - U.S. federal reserve established 
+* 1925 - Florida [Land Boom](http://floridahistory.org/landboom.htm)
+* 1929 - Great Stock Market Crash
+* 1930 - Establishment of Bank of International Settlements
+* 1931 - Britain drops gold standard 
+* 1933 - U.S. goes off of gold standard; all Americans required to deliver all gold owned by them to Federal Reserve for set price of $20.67. Illegal for Americn citizens to own gold. 
+* 1944 - Bretton Woods
+  * US Dollar on gold standard
+  * Gold exchanged for dollars at $35 an ounce, dollar becomes the world reserve currency.   
+* 1971 - US off the gold standard
+* 1972 - Club of Rome, "The Limits of Growth"
+* 1974 - Americans allowed to own gold again. 
+* 1974 - Establishment of the Basel Committee on Banking Supervision (BCBS)
+* 1988 - Basel I (BCBS)
+* 2004 - Basel II (BCBS)
+* 2010 - Basel III (BCBS)
+
 Links
 ---
-- [Net Zero Banking Alliance](https://www.unepfi.org/net-zero-banking/) - U.N. 
+- [Net Zero Banking Alliance](https://www.unepfi.org/net-zero-banking/) - U.N.
+- [Financial Action Task Force](https://www.fatf-gafi.org/) 
 - [BitCoin Paper](https://bitcoin.org/bitcoin.pdf)
 - [Ethereum White Paper](https://ethereum.org/en/whitepaper/)
 - [CBDC Tracker](https://www.atlanticcouncil.org/cbdctracker/) - Atlantic Council 
