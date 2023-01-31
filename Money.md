@@ -59,12 +59,12 @@ Bail-In
 ---
 - [Bail In Regulation](https://laws.justice.gc.ca/eng/regulations/SOR-2018-57/page-1.html)
 - [D-SIBs](https://www.cdic.ca/what-happens-in-a-failure/resolution-of-large-banks/large-banks-d-sibs/) - Domestically Systematically Important Bank (Canada) 
-* BMO
-* Bank of Nova Scotia 
-* CIBC
-* NBC
-* RBC
-* TD 
+  * BMO
+  * Bank of Nova Scotia 
+  * CIBC
+  * NBC
+  * RBC
+  * TD 
 - [GSIBs](http://www.osfi-bsif.gc.ca/Eng/osfi-bsif/med/Pages/nr_20191122_ig.aspx) - Global Systematically Important Banks
 
 CDIC has three resolution tools for D-SIBs in a catastrophic financial event:
