@@ -45,7 +45,14 @@ Tags & Labels
 
 ---
 
-GCP Security Setup Checklist (from Doint)
+GCP Security
+---
+
+GCP Security was originally based on [Foresetti](https://forsetisecurity.org/) - however development has stalled "Forseti Security team does not plan to add any new custom scanners or expand the existing custom scanners." - timed with google puchase of Mandiant. 
+
+[Security Command Center (SCC](https://cloud.google.com/security-command-center) seems to have taken in Forsetti as a managed service and will now add Mandiant into its tooling for enterprise customers. 
+
+GCP Security Checklist
 ---
 
 ## Initial setup
