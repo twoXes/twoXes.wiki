@@ -1,5 +1,7 @@
 > At its core WebAssembly is a virtual instruction set architecture (virtual ISA).
 
+Among the many important uses of Wasm, is the move from VM -> container -> Wasi runtime. By solving the coldstart (terrible startup times) problem (Wasm now executing code in milliseconds from zero). Wasm in general has a huge place in the future of serverless & containerized microservice application development.  
+
 Web Assembly :spider_web: :building_construction: is a [binary](https://www.computerhope.com/jargon/b/binary.htm) instruction format for a [stack](https://www.geeksforgeeks.org/introduction-to-stack-data-structure-and-algorithm-tutorials/) based :plate_with_cutlery: [virtual machine](https://azure.microsoft.com/en-gb/resources/cloud-computing-dictionary/what-is-a-virtual-machine/). 
 
 Wasm executes at [near native speed](https://evilmartians.com/chronicles/hands-on-webassembly-try-the-basics) in a memory safe [sandbox](https://en.wikipedia.org/wiki/Sandbox_(computer_security)) compiled in single pass [Jit](https://en.wikipedia.org/wiki/Just-in-time_compilation) or [AOT](https://en.wikipedia.org/wiki/Ahead-of-time_compilation). 
