@@ -50,7 +50,7 @@ GCP Security
 
 GCP Security was originally based on [Foresetti](https://forsetisecurity.org/) - however development has stalled "Forseti Security team does not plan to add any new custom scanners or expand the existing custom scanners." - timed with google puchase of Mandiant. 
 
-[Security Command Center (SCC)](https://cloud.google.com/security-command-center) seems to have taken in Forsetti as a managed service and will now add Mandiant into its tooling for enterprise customers. 
+[Security Command Center (SCC)](https://cloud.google.com/security-command-center) seems to have taken in Forsetti as a managed service and will now add Mandiant into its tooling for enterprise customers. Threat detection for applications on App Engine, GKE, and Compute Engine.
 
 ![image](https://user-images.githubusercontent.com/64801585/215857811-33dc9262-2f8c-48f3-86c7-32573cf4f0a1.png)
 
