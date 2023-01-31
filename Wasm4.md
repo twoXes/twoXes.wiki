@@ -178,6 +178,7 @@ The control pad in Wasm4 is represented in a single bit.
 - [Lime Volleyball](https://github.com/aduros/lime-volleyball) -  C
 - [AntCopter](https://github.com/edubart/antcopter) - Lua
 - [Meteroids](https://github.com/jzeiber/wasm4-meteoroids) - C
+- [Good example of Wat in tic tac toe game](https://github.com/alexdovzhanyn/WebAssembly_TicTacToe/tree/master/priv/wat)
 
 ![image](https://user-images.githubusercontent.com/64801585/214732072-5740f963-522c-49a8-80e1-d785f7c2effd.png)
 
