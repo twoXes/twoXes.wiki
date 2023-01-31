@@ -1,6 +1,11 @@
 - [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
 - OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
 
+PenTesting (GCP)
+---
+
+> If you plan to evaluate the security of your Cloud Platform infrastructure with penetration testing, you are not required to contact us. You will have to abide by the Cloud Platform[ Acceptable Use Policy](https://cloud.google.com/terms/aup) and[ Terms of Service](https://cloud.google.com/terms/) and ensure that your tests only affect your projects (and not other customers’ applications).
+
 Tools
 ---
 
