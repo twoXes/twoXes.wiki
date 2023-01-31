@@ -57,6 +57,11 @@ Designated Stock Exchanges
 
 ---
 
+Crypto
+---
+
+[Ethereum White Paper](https://ethereum.org/en/whitepaper/)
+
 Links
 ---
 - [Net Zero Banking Alliance](https://www.unepfi.org/net-zero-banking/) - U.N. 
