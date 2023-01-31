@@ -1,5 +1,10 @@
 > “An investment operation is one which, upon thorough analysis promises safety of principal and an adequate return. Operations not meeting these requirements are speculative.” - The Intelligent Investor 
 
+> Only with the confidence created by a strong decision-making process can investors sell mania-induced excess and buy despair-driven value. - The Intelligent Investor 
+
+> The stock market is but a mirror which...provides an image of the underlying or fundamental economic situation. Cause and effect run from the economy to the stock market, never the reverse. (The Great Crash 1929)
+
+
 Designated Stock Exchanges
 ---
 
