@@ -1,14 +1,15 @@
-- [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
-- OWASP [Cloud Native Application Security Top 10](https://owasp.org/www-project-cloud-native-application-security-top-10/)
-- OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
-
 - **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
-  * Blue teaming - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
-  * Red teaming - red teams, which are independent groups of professionals who challenge an organization to improve its effectiveness by assuming the role of adversary (attacker). Red teams use the same tools and techniques that real, malicious hackers use.
+  * *Blue teaming* - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
+  * *Red teaming* - red teams, which are independent groups of professionals who challenge an organization to improve its effectiveness by assuming the role of adversary (attacker). Red teams use the same tools and techniques that real, malicious hackers use.
   * In purple teaming, a team of experts takes on the role of both the red team and the blue team with the intention of anticipating attacks
 and addressing vulnerabilities and weaknesses before they can be exploited by malicious third parties. They know what a company’s digital
 assets (the true value of every organization) are, where they are stored, and how to protect them by building better networks and systems.
+  * Often when you only have a blue team, the final report will be not entirely enacted upon due to - not having the people skills, not having the time, engaging in finger-pointing for weakness discoveries. External security reports are often viewed as a threat to perceived job competency so blue teams become defensive but in the wrong ways. 
 - **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
+
+- [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
+- OWASP [Cloud Native Application Security Top 10](https://owasp.org/www-project-cloud-native-application-security-top-10/)
+- OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
 
 PenTesting (GCP)
 ---
