@@ -5,6 +5,7 @@
 and addressing vulnerabilities and weaknesses before they can be exploited by malicious third parties. They know what a company’s digital
 assets (the true value of every organization) are, where they are stored, and how to protect them by building better networks and systems.
   * Often when you only have a blue team, the final report will be not entirely enacted upon due to - not having the people skills, not having the time, engaging in finger-pointing for weakness discoveries. External security reports are often viewed as a threat to perceived job competency so blue teams become defensive but in the wrong ways. 
+ * With a purple team in place, there is no longer any need to pay external consultants to run a prolonged penetration exercise against a company’s infrastructure, which could cost tens to hundreds of thousands of dollars.
 - **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
 
 - [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
