@@ -36,6 +36,11 @@ Tools
 - [Security Monkey](https://github.com/Netflix/security_monkey) - archived by netflix and not-maintained 
 
 
+Links
+---
+
+- [Exploit Database](https://www.exploit-db.com/)
+
 # Confidential Computing Cloud
 
 There is a secret operating system [watching you](https://www.zdnet.com/article/minix-intels-hidden-in-chip-operating-system/). 
