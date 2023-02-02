@@ -1,4 +1,5 @@
 - [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
+- OWASP [Cloud Native Application Security Top 10](https://owasp.org/www-project-cloud-native-application-security-top-10/)
 - OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
 
 PenTesting (GCP)
