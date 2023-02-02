@@ -19,12 +19,18 @@ GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/do
 - Deny values always take precedence during policy reconciliation.
 ---
 
-Tags & Labels
+Tags
 ---
 
 - [Tags](https://cloud.google.com/resource-manager/docs/tags/tags-overview) provide a way to conditionally allow or deny policies based on whether a resource has a specific tag. Tags are a separate tool that are used to provide fine-grained control over policies.
   * Administrators can control the usage of tags by restricting who can create, update, delete, and attach tags to resources.
   * After you create a tag, you can apply it to resources. You can then create policies that are conditional based on whether a tag is attached to a resource. The policy will take effect based on the presence or absence of the tags attached to resources.
+  * Maximum of 1000 tags in an organization 
+
+Labels
+---
+
+Labels have become outdated now that tags can be attached to billing. GCP recommends using tags when possible. 
 
 - Labels can be used as queryable annotations for resources, but can't be used to set conditions on policies. Examples: 
   * **Team or cost center labels** - distinguish resources owned by different teams (team:research and team:analytics)
