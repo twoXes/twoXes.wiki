@@ -41,6 +41,7 @@ Links
 ---
 
 - [Exploit Database](https://www.exploit-db.com/)
+- [OSV Dev](https://osv.dev/) - distributed vulnerability database
 
 # Confidential Computing Cloud
 
