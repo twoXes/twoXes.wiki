@@ -28,7 +28,7 @@ Tags
 - Tags are a separate tool that are used to provide fine-grained control over policies.
   * Administrators can control the usage of tags by restricting who can create, update, delete, and attach tags to resources.
   * After you create a tag, you can apply it to resources. You can then create policies that are conditional based on whether a tag is attached to a resource. The policy will take effect based on the presence or absence of the tags attached to resources.
-  * Maximum of 1000 tags in an organization 
+  * Maximum of 1000 tags in an organization, though this is a soft limit.  
 
 ![image](https://user-images.githubusercontent.com/64801585/215375068-761015d7-d069-46bd-a1ff-790b12075896.png)
 
