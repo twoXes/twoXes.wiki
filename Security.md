@@ -54,6 +54,8 @@ APTs
 - Can be on a network for years without getting caught
 - Will def be utilizing chatGPT family of models for attack support
 
+* APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) 
+
 Other Terms
 ---
 
