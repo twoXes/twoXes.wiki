@@ -2,11 +2,11 @@
 principle of least privilege.... right-sizing permission policies
 can be achieved with zero cost and performance hit. [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
 
-> Most known cloud security incidents start with a misconfigured IAM or leaked credential (e.g., publicly exposed storage buckets and hardcoded credentials).
+> Most known cloud security incidents start with a misconfigured IAM or leaked credential (e.g., publicly exposed storage buckets and hardcoded credentials). [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
 
-> A leaked credential with excessive permissions could give attackers a key to the kingdom
+> A leaked credential with excessive permissions could give attackers a key to the kingdom [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
 
-> Cloud security programs for organizations globally are still in their infancy when it comes to automating security controls...rapid cloud scale and complexity without automated security controls embedded across the entire development pipeline are a toxic combination.
+> Cloud security programs for organizations globally are still in their infancy when it comes to automating security controls...rapid cloud scale and complexity without automated security controls embedded across the entire development pipeline are a toxic combination. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
 
 - **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
