@@ -43,8 +43,10 @@ assets (the true value of every organization) are, where they are stored, and ho
 
 Blue Team
 ---
-*  **Right-sizing permission policies** - achieved with zero cost and performance hit.
-* **Alter default CSP Iam policies** -there are two times more unused or excessive permissions within builtin CSP policies than in customer-created policies.
+
+* **Automate Entitlement Audits** 
+  *  **Right-sizing permission policies** - achieved with zero cost and performance hit.
+  * **Alter default CSP Iam policies** -there are two times more unused or excessive permissions within builtin CSP policies than in customer-created policies.
 
 APTs
 ---
