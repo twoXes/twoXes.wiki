@@ -71,6 +71,7 @@ Tools
 ---
 
 - [Open Policy Agent](https://www.openpolicyagent.org/)
+- [Terraform Compliance](https://github.com/terraform-compliance/cli)
 - [Forsetti](https://github.com/forseti-security/forseti-security) - became google [security command center](https://cloud.google.com/security-command-center) 
 - [Checkov](https://github.com/bridgecrewio/checkov) - static code analysis for IaC
 - [CloudFox](https://github.com/BishopFox/cloudfox)
