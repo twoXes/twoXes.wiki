@@ -22,13 +22,13 @@ can be achieved with zero cost and performance hit. [source](https://www.paloalt
 
 >  58% of organizations worldwide exposed port 22. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
-> 53% of cloud accounts allow weak password usage 
+> 53% of cloud accounts allow weak password usage [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
-> 44% of cloud accounts allow password reuse.
+> 44% of cloud accounts allow password reuse. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
 > 28% of global cloud environments have a database receiving direct traffic from the internet. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
-
+> (2022) platform as a service (PaaS)and serverless approaches rose 20%, while containerized cloud stayed stable. 
 
 
 - **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
