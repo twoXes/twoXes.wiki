@@ -60,6 +60,8 @@ GCP Security was originally based on [Foresetti](https://forsetisecurity.org/) -
 
 ![image](https://user-images.githubusercontent.com/64801585/215857811-33dc9262-2f8c-48f3-86c7-32573cf4f0a1.png)
 
+Some container types in GCP automatically [comply with CIS Level 1](https://cloud.google.com/container-optimized-os/docs/how-to/cis-compliance) however Arm instances do not. 
+
 
 GCP Security Checklist
 ---
