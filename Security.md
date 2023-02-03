@@ -11,7 +11,7 @@ can be achieved with zero cost and performance hit. [source](https://www.paloalt
 >  infrastructure as code (IaC) offers DevOps and security teams a predictable way to enforce security standards, this powerful
 capability continues to go unharnessed. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
-![image](https://ibb.co/tL1JmLP)
+[![Screen-Shot-2023-02-02-at-20-12-09.png](https://i.postimg.cc/gk504dRZ/Screen-Shot-2023-02-02-at-20-12-09.png)](https://postimg.cc/Yh6kq5dr)
 
 
 - **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
