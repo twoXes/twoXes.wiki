@@ -8,6 +8,9 @@ can be achieved with zero cost and performance hit. [source](https://www.paloalt
 
 > Cloud security programs for organizations globally are still in their infancy when it comes to automating security controls...rapid cloud scale and complexity without automated security controls embedded across the entire development pipeline are a toxic combination. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
+>  infrastructure as code (IaC) offers DevOps and security teams a predictable way to enforce security standards, this powerful
+capability continues to go unharnessed. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
+
 
 - **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
   * *Blue teaming* - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
