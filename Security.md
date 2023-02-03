@@ -18,6 +18,13 @@ Largest Increase by Cloud Security Incident Type Since 2021
 > What's getting DevOps and security teams in trouble is the lack of automated security reviews. Just like application code,
 IaC templates must be scanned for security issues every time they are created or updated. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
+> 60% of organizations worldwide allowed all network traffic into their cloud platforms
+
+>  58% of organizations worldwide exposed port 22.
+
+> 28% of global cloud environments have a database receiving direct traffic from the internet. 
+
+
 
 
 - **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
