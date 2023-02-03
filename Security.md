@@ -51,6 +51,7 @@ APTs
 
 - Often nation-state backed 
 - Can be on a network for years without getting caught
+- Will def be utilizing chatGPT family of models for attack support
 
 PenTesting (GCP)
 ---
