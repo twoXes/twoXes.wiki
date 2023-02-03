@@ -15,6 +15,10 @@ help secure cloud infrastructure from development through production. [source](h
 [![Screen-Shot-2023-02-02-at-20-12-09.png](https://i.postimg.cc/gk504dRZ/Screen-Shot-2023-02-02-at-20-12-09.png)](https://postimg.cc/Yh6kq5dr)
 Largest Increase by Cloud Security Incident Type Since 2021
 
+> What's getting DevOps and security teams in trouble is the lack of automated security reviews. Just like application code,
+IaC templates must be scanned for security issues every time they are created or updated. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
+
+
 
 - **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
   * *Blue teaming* - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
