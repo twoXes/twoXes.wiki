@@ -6,6 +6,8 @@ can be achieved with zero cost and performance hit. [source](https://www.paloalt
 
 > A leaked credential with excessive permissions could give attackers a key to the kingdom
 
+> Cloud security programs for organizations globally are still in their infancy when it comes to automating security controls...rapid cloud scale and complexity without automated security controls embedded across the entire development pipeline are a toxic combination.
+
 
 - **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
   * *Blue teaming* - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
