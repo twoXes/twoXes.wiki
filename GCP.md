@@ -22,7 +22,7 @@ GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/do
 Tags
 ---
 
-**Labels have become outdated now that tags can be attached to billing. GCP recommends using tags when possible and deprecating labels**
+**Labels have been deprecated now that tags can be attached to billing. GCP recommends using tags in all cases.**
 
 - [Tags](https://cloud.google.com/resource-manager/docs/tags/tags-overview) provide a way to conditionally allow or deny policies based on whether a resource has a specific tag. Tags are a separate tool that are used to provide fine-grained control over policies.
   * Administrators can control the usage of tags by restricting who can create, update, delete, and attach tags to resources.
