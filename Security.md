@@ -1,7 +1,3 @@
-> 99% of the cloud users, roles, services, and resources (are) granted excessive permissions. If compromised, adversaries may leverage these...permissions to move laterally or vertically and expand the attack radius...There is a big gap between reality and the
-principle of least privilege.... right-sizing permission policies
-can be achieved with zero cost and performance hit. [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
-
 > Most known cloud security incidents start with a misconfigured IAM or leaked credential (e.g., publicly exposed storage buckets and hardcoded credentials). [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
 
 > A leaked credential with excessive permissions could give attackers a key to the kingdom [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
@@ -17,6 +13,10 @@ Largest Increase by Cloud Security Incident Type Since 2021
 
 > What's getting DevOps and security teams in trouble is the lack of automated security reviews. Just like application code,
 IaC templates must be scanned for security issues every time they are created or updated. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
+
+> 99% of the cloud users, roles, services, and resources (are) granted excessive permissions. If compromised, adversaries may leverage these...permissions to move laterally or vertically and expand the attack radius...There is a big gap between reality and the
+principle of least privilege.... right-sizing permission policies
+can be achieved with zero cost and performance hit. [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
 
 > 60% of organizations worldwide allowed all network traffic into their cloud platforms [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
