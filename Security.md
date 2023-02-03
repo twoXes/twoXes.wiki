@@ -79,6 +79,7 @@ Tools
 - [Security Monkey](https://github.com/Netflix/security_monkey) - archived by netflix and not-maintained 
 - [Recon-ng](https://github.com/lanmaster53/recon-ng/wiki/Getting-Started) - reconaissance framework included in Kali Linux
 - [Cortex Xsoar Scripts](https://github.com/demisto/content)
+- [AirIam](https://www.paloaltonetworks.com/prisma/cloud/cloud-infrastructure-entitlement-mgmt) - scans AWS IAM activity and creates a new template that gives every user or process the exact set of permissions it uses.
 
 - [Prisma Cloud Cloud Infrastructure Entitlement Management](https://www.paloaltonetworks.com/prisma/cloud/cloud-infrastructure-entitlement-mgmt)
 
