@@ -17,10 +17,6 @@ Blue Team
 ---
 *  **Right-sizing permission policies** - achieved with zero cost and performance hit.
 
-- [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
-- OWASP [Cloud Native Application Security Top 10](https://owasp.org/www-project-cloud-native-application-security-top-10/)
-- OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
-
 PenTesting (GCP)
 ---
 
@@ -51,6 +47,9 @@ Links
 
 - [Exploit Database](https://www.exploit-db.com/)
 - [OSV Dev](https://osv.dev/) - distributed vulnerability database
+- [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
+- OWASP [Cloud Native Application Security Top 10](https://owasp.org/www-project-cloud-native-application-security-top-10/)
+- OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
 
 # Confidential Computing Cloud
 
