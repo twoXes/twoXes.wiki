@@ -34,7 +34,7 @@ can be achieved with zero cost and performance hit. [source](https://www.paloalt
 - **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
     * *Blue teaming* - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
     * *Red teaming* - red teams, which are independent groups of professionals who challenge an organization to improve its effectiveness by assuming the role of adversary (attacker). Red teams use the same tools and techniques that real, malicious hackers use.
-    * The red team should be conducting objectives-based assessments that mimic known and quantifiable threat actors. As part of this process, the threat actor’s Tactics, Techniques and Procedures (TTPs) should be known
+      * The red team should be conducting objectives-based assessments that mimic known and quantifiable threat actors. As part of this process, the threat actor’s Tactics, Techniques and Procedures (TTPs) should be known
   * In purple teaming, a team of experts takes on the role of both the red team and the blue team with the intention of anticipating attacks
 and addressing vulnerabilities and weaknesses before they can be exploited by malicious third parties. They know what a company’s digital
 assets (the true value of every organization) are, where they are stored, and how to protect them by building better networks and systems.
