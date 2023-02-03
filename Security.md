@@ -40,15 +40,6 @@ assets (the true value of every organization) are, where they are stored, and ho
   * Often when you only have a blue team, the final report will be not entirely enacted upon due to - not having the people skills, not having the time, engaging in finger-pointing for weakness discoveries. External security reports are often viewed as a threat to perceived job competency so blue teams become defensive but in the wrong ways. 
   * With a purple team in place, there is no longer any need to pay external consultants to run a prolonged penetration exercise against a company’s infrastructure, which could cost tens to hundreds of thousands of dollars.
 
-
-Other Terms
----
-
-- **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
-- **Security posture** is how organizations rate the effectiveness of their cloud security efforts.
-- **Security friction** is the degree to which organizations believe cloud security supports or limits their
-operations.
-
 Blue Team
 ---
 
@@ -62,6 +53,14 @@ APTs
 - Often nation-state backed 
 - Can be on a network for years without getting caught
 - Will def be utilizing chatGPT family of models for attack support
+
+Other Terms
+---
+
+- **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
+- **Security posture** is how organizations rate the effectiveness of their cloud security efforts.
+- **Security friction** is the degree to which organizations believe cloud security supports or limits their
+operations.
 
 PenTesting (GCP)
 ---
