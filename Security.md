@@ -1,4 +1,4 @@
-99% of the cloud users, roles, services, and resources (are) granted excessive permissions. If compromised, adversaries may leverage these...permissions to move laterally or vertically and expand the attack radius...There is a big gap between reality and the
+> 99% of the cloud users, roles, services, and resources (are) granted excessive permissions. If compromised, adversaries may leverage these...permissions to move laterally or vertically and expand the attack radius...There is a big gap between reality and the
 principle of least privilege. [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
 
 
