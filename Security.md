@@ -22,6 +22,10 @@ IaC templates must be scanned for security issues every time they are created or
 
 >  58% of organizations worldwide exposed port 22. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
+> 53% of cloud accounts allow weak password usage 
+
+> 44% of cloud accounts allow password reuse.
+
 > 28% of global cloud environments have a database receiving direct traffic from the internet. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
 
