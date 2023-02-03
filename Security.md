@@ -78,6 +78,7 @@ Tools
 - [CloudList](https://github.com/projectdiscovery/cloudlist) - list assets from multiple CSP
 - [Security Monkey](https://github.com/Netflix/security_monkey) - archived by netflix and not-maintained 
 - [Recon-ng](https://github.com/lanmaster53/recon-ng/wiki/Getting-Started) - reconaissance framework included in Kali Linux
+- [Cortex Xsoar Scripts](https://github.com/demisto/content)
 
 
 Links
