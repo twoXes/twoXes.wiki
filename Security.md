@@ -31,16 +31,19 @@ can be achieved with zero cost and performance hit. [source](https://www.paloalt
 > (2022) platform as a service (PaaS)and serverless approaches rose 20%, while containerized cloud stayed stable. 
 
 
-- **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
-    * *Blue teaming* - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
-    * *Red teaming* - red teams, which are independent groups of professionals who challenge an organization to improve its effectiveness by assuming the role of adversary (attacker). Red teams use the same tools and techniques that real, malicious hackers use.
-      * The red team should be conducting objectives-based assessments that mimic known and quantifiable threat actors. As part of this process, the threat actor’s Tactics, Techniques and Procedures (TTPs) should be known
+* **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
   * In purple teaming, a team of experts takes on the role of both the red team and the blue team with the intention of anticipating attacks
 and addressing vulnerabilities and weaknesses before they can be exploited by malicious third parties. They know what a company’s digital
 assets (the true value of every organization) are, where they are stored, and how to protect them by building better networks and systems.
-  * Often when you only have a blue team, the final report will be not entirely enacted upon due to - not having the people skills, not having the time, engaging in finger-pointing for weakness discoveries. External security reports are often viewed as a threat to perceived job competency so blue teams become defensive but in the wrong ways. 
-  * With a purple team in place, there is no longer any need to pay external consultants to run a prolonged penetration exercise against a company’s infrastructure, which could cost tens to hundreds of thousands of dollars.
-  * It might be regarded more as a process (that engages red and blue together), as opposed to a unique team in its own right. 
+  *  * With a purple team in place, there is no longer any need to pay external consultants to run a prolonged penetration exercise against a company’s infrastructure, which could cost tens to hundreds of thousands of dollars.
+  * It might be regarded more as a process (that engages red and blue together), as opposed to a unique team in its own right.
+    * *Blue teaming* - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
+        * Often when you only have a blue team, the final report will be not entirely enacted upon due to - not having the people skills, not having the time, engaging in finger-pointing for weakness discoveries. External security reports are often viewed as a threat to perceived job competency so blue teams become defensive but in the wrong ways. 
+    * *Red teaming* - red teams, which are independent groups of professionals who challenge an organization to improve its effectiveness by assuming the role of adversary (attacker). Red teams use the same tools and techniques that real, malicious hackers use.
+      * The red team should be conducting objectives-based assessments that mimic known and quantifiable threat actors. As part of this process, the threat actor’s Tactics, Techniques and Procedures (TTPs) should be known
+
+
+ 
 
 
 Blue Team
