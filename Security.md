@@ -61,7 +61,7 @@ Other Terms
 - **Security posture** is how organizations rate the effectiveness of their cloud security efforts.
 - **Security friction** is the degree to which organizations believe cloud security supports or limits their
 operations.
-- Tactics, Techniques and Procedures (TTP) - The behavior of an actor. A tactic is the highest-level description of this behavior, while techniques give a more detailed description of behavior in the context of a tactic, and procedures an even lower-level, highly detailed description in the context of a technique. [NIST source](https://csrc.nist.gov/glossary/term/tactics_techniques_and_procedures)
+- **Tactics, Techniques and Procedures (TTP)** - The behavior of an actor. A tactic is the highest-level description of this behavior, while techniques give a more detailed description of behavior in the context of a tactic, and procedures an even lower-level, highly detailed description in the context of a technique. [NIST source](https://csrc.nist.gov/glossary/term/tactics_techniques_and_procedures)
 
 PenTesting (GCP)
 ---
