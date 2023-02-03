@@ -80,6 +80,8 @@ Tools
 - [Recon-ng](https://github.com/lanmaster53/recon-ng/wiki/Getting-Started) - reconaissance framework included in Kali Linux
 - [Cortex Xsoar Scripts](https://github.com/demisto/content)
 
+- [Prisma Cloud Cloud Infrastructure Entitlement Management](https://www.paloaltonetworks.com/prisma/cloud/cloud-infrastructure-entitlement-mgmt)
+
 
 Links
 ---
