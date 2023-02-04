@@ -49,10 +49,6 @@ assets (the true value of every organization) are, where they are stored, and ho
   * **Red teaming** - red teams, which are independent groups of professionals who challenge an organization to improve its effectiveness by assuming the role of adversary (attacker). Red teams use the same tools and techniques that real, malicious hackers use.
     * The red team should be conducting objectives-based assessments that mimic known and quantifiable threat actors. As part of this process, the threat actor’s Tactics, Techniques and Procedures (TTPs) should be known
 
-
- 
-
-
 Blue Team
 ---
 
@@ -60,9 +56,10 @@ Blue Team
   *  **Right-sizing permission policies** - achieved with zero cost and performance hit.
   * **Alter default CSP Iam policies** -there are two times more unused or excessive permissions within builtin CSP policies than in customer-created policies.
 
-APTs
+Threat Actors
 ---
 
+**Advanced Persistent Threats**
 - Often nation-state backed 
 - Can be on a network for years without getting caught
 - Will def be utilizing chatGPT family of models for attack support
@@ -126,6 +123,7 @@ Products
 Links
 ---
 
+- [Crowdstrike Adversary Universe](https://adversary.crowdstrike.com/en-US/) 
 - [Exploit Database](https://www.exploit-db.com/)
 - [OSV Dev](https://osv.dev/) - distributed vulnerability database
 - [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
