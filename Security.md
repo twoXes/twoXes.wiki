@@ -75,7 +75,8 @@ Threat Actors
 **Hactivists** 
 
 Threat Actor Naming Conventions
-| Actor | CrowdStrike Name | 
+| Actor | CrowdStrike Name |
+| ---   | ---              | 
 | China | Panda | 
 | Russia | Bear | 
 | Iran | Kitten | 
