@@ -112,7 +112,11 @@ Tools
 - [Cortex Xsoar Scripts](https://github.com/demisto/content)
 - [AirIam](https://www.paloaltonetworks.com/prisma/cloud/cloud-infrastructure-entitlement-mgmt) - scans AWS IAM activity and creates a new template that gives every user or process the exact set of permissions it uses.
 
-- [Prisma Cloud Cloud Infrastructure Entitlement Management](https://www.paloaltonetworks.com/prisma/cloud/cloud-infrastructure-entitlement-mgmt)
+Products 
+---
+
+**Cloud Infrastructure Entitlement Management (CIEM)**
+- [Prisma Cloud CIEM](https://www.paloaltonetworks.com/prisma/cloud/cloud-infrastructure-entitlement-mgmt)
 
 
 Links
