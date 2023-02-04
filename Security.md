@@ -69,10 +69,12 @@ Other Terms
 ---
 
 - **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
+- **Risk** - the likelihood/probability of a threat exploiting a vulnerability in an asset -
 - **Security posture** is how organizations rate the effectiveness of their cloud security efforts.
 - **Security friction** is the degree to which organizations believe cloud security supports or limits their
 operations.
 - **Tactics, Techniques and Procedures (TTP)** - The behavior of an actor. A tactic is the highest-level description of this behavior, while techniques give a more detailed description of behavior in the context of a tactic, and procedures an even lower-level, highly detailed description in the context of a technique. [NIST source](https://csrc.nist.gov/glossary/term/tactics_techniques_and_procedures)
+* **Threat** - an agent or event that could exploit a weakness (vulnerability), where successful exploitation will result in an impact on an asset.
 - **Zero Day** - a highly sensitive vulnerability unknown to the product developer and exploited before any available patch has been issued.
 
 Excerpt From
