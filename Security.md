@@ -80,6 +80,7 @@ PenTesting (GCP)
 Tools
 ---
 
+- [Vectr](https://vectr.io/) | [code](https://github.com/SecurityRiskAdvisors/VECTR)
 - [Open Policy Agent](https://www.openpolicyagent.org/)
 - [Terraform Compliance](https://github.com/terraform-compliance/cli)
 - [Forsetti](https://github.com/forseti-security/forseti-security) - became google [security command center](https://cloud.google.com/security-command-center) 
