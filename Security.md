@@ -24,6 +24,8 @@ IaC templates must be scanned for security issues every time they are created or
 principle of least privilege.... right-sizing permission policies
 can be achieved with zero cost and performance hit. [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
 
+> 62% Of all detections indexed by the CrowdStrike Security Cloud in the fourth quarter of 2021,  were malware-free - "living-off-the-land" with real hacked credentials.
+
 > 60% of organizations worldwide allowed all network traffic into their cloud platforms [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
 
 >  58% of organizations worldwide exposed port 22. [source](https://federalnewsnetwork.com/wp-content/uploads/2021/05/1H21-CTR-full.pdf)
