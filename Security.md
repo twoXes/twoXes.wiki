@@ -1,5 +1,7 @@
 > (Today) An active defense approach is mandatory...[source](https://github.com/PacktPublishing/Purple-Team-Strategies)
 
+> Attackers think in graphs, defenders think in lists
+
 > Most known cloud security incidents start with a misconfigured IAM or leaked credential (e.g., publicly exposed storage buckets and hardcoded credentials). [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
 
 > A leaked credential with excessive permissions could give attackers a key to the kingdom [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
@@ -70,7 +72,9 @@ APTs
 Other Terms
 ---
 
+- **Identify First Security** - 
 - **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
+- **Principle of Least Privilege** - 
 - **Risk** - the likelihood/probability of a threat exploiting a vulnerability in an asset -
 - **Security posture** is how organizations rate the effectiveness of their cloud security efforts.
 - **Security friction** is the degree to which organizations believe cloud security supports or limits their
