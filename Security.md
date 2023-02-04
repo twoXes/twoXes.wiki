@@ -77,12 +77,12 @@ Threat Actors
 **Hactivists** 
 
 Threat Actor Naming Conventions
-| Actor | CrowdStrike Name |
-| ---   | ---              | 
-| China | Panda | 
-| Russia | Bear | 
-| Iran | Kitten | 
-| Korea | Crane |
+| Common Actor Name | CrowdStrike Name | Type | Notes | 
+| ---               | ---              |  --- | ---   |
+| Wizard Spider | Wizard Spider | RansomWare  | Conti Ransomware via VMWare ESXi | 
+| Russia | Bear | | | 
+| Iran | Kitten | | |
+| Korea | Crane | | |
 
 Other Terms
 ---
