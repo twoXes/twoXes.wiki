@@ -39,6 +39,7 @@ assets (the true value of every organization) are, where they are stored, and ho
   * It might be regarded more as a process (that engages red and blue together), as opposed to a unique team in its own right.
   * **Blue teaming** - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
       * Often when you only have a blue team, the final report will be not entirely enacted upon due to - not having the people skills, not having the time, engaging in finger-pointing for weakness discoveries. External security reports are often viewed as a threat to perceived job competency so blue teams become defensive but in the wrong ways. 
+      * The blue team must educate themselves around these TTPs, and build and configure their detection and response capability in-line with these known approaches. 
   * **Red teaming** - red teams, which are independent groups of professionals who challenge an organization to improve its effectiveness by assuming the role of adversary (attacker). Red teams use the same tools and techniques that real, malicious hackers use.
     * The red team should be conducting objectives-based assessments that mimic known and quantifiable threat actors. As part of this process, the threat actor’s Tactics, Techniques and Procedures (TTPs) should be known
 
