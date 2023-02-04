@@ -86,6 +86,8 @@ PenTesting (GCP)
 
 > If you plan to evaluate the security of your Cloud Platform infrastructure with penetration testing, you are not required to contact us. You will have to abide by the Cloud Platform[ Acceptable Use Policy](https://cloud.google.com/terms/aup) and[ Terms of Service](https://cloud.google.com/terms/) and ensure that your tests only affect your projects (and not other customers’ applications).
 
+[GCP Privilege Escalation Tutorial](https://about.gitlab.com/blog/2020/02/12/plundering-gcp-escalating-privileges-in-google-cloud-platform/)
+
 Tools
 ---
 
