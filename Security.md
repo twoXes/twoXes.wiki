@@ -69,6 +69,17 @@ Threat Actors
 * APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) 
 
 **Private Sector Offensive Actors(PSOAs)**
+- "hackers for hire"
+- supplementing government capabilities 
+
+**Hactivists** 
+
+Threat Actor Naming Conventions
+| Actor | CrowdStrike Name | 
+| China | Panda | 
+| Russia | Bear | 
+| Iran | Kitten | 
+| Korea | Crane |
 
 Other Terms
 ---
