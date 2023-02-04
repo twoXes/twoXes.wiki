@@ -1,3 +1,5 @@
+> Enterprise risk is coalescing around three critical areas: endpoints and cloud workloads, identity and data. - 2022 CrowdStrike Global Threat Report
+
 > (Today) An active defense approach is mandatory...[source](https://github.com/PacktPublishing/Purple-Team-Strategies)
 
 > Attackers think in graphs, defenders think in lists
