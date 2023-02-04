@@ -68,6 +68,8 @@ Threat Actors
 
 * APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) 
 
+**Private Sector Offensive Actors(PSOAs)**
+
 Other Terms
 ---
 
