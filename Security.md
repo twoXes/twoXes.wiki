@@ -1,3 +1,5 @@
+> (Today) An active defense approach is mandatory...[source](https://github.com/PacktPublishing/Purple-Team-Strategies)
+
 > Most known cloud security incidents start with a misconfigured IAM or leaked credential (e.g., publicly exposed storage buckets and hardcoded credentials). [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
 
 > A leaked credential with excessive permissions could give attackers a key to the kingdom [source](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/research/executive-summary-unit-42-cloud-threat-report-volume-6)
@@ -77,10 +79,7 @@ operations.
 * **Threat** - an agent or event that could exploit a weakness (vulnerability), where successful exploitation will result in an impact on an asset.
 - **Zero Day** - a highly sensitive vulnerability unknown to the product developer and exploited before any available patch has been issued.
 
-Excerpt From
-Purple Team Strategies
-David Routin, Simon Thoores, and Samuel Rossier
-This material may be protected by copyright.
+
 
 PenTesting (GCP)
 ---
