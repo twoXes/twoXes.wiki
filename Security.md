@@ -87,7 +87,9 @@ Threat Actor Naming Conventions
 Other Terms
 ---
 
-- **Identify First Security** - Identity has replaced the network as the new perimeter. The legacy network perimeter model of security posited
+- **Identify First Security**
+
+Identity has replaced the network as the new perimeter. The legacy network perimeter model of security posited
 that everyone inside the network should be trusted by right of them being inside the perimeter. 
 
 This lead **Zero Trust** - where we assume that the bad guys are already inside the network perimeter and put in place controls to limit their ability to do damage while continuously working to detect them. But... in the cloud, organizations are no longer in control of the network. 
