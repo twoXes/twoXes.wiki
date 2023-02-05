@@ -96,7 +96,6 @@ same principles that set forth for Zero Trust, but now focused on identity inste
 4. Identify your crown jewels 
 5. Periodic access reviews 
 6. Restrict external asset exposure
-7. 
 - **Shift-Left** - 
 - **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
 - **Principle of Least Privilege** - 
