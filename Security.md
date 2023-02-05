@@ -87,7 +87,7 @@ Threat Actor Naming Conventions
 Other Terms
 ---
 
-- **Identify First Security** - 
+- **Identify First Security** - Identity has replaced the network as the new perimeter
 - **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
 - **Principle of Least Privilege** - 
 - **Risk** - the likelihood/probability of a threat exploiting a vulnerability in an asset -
