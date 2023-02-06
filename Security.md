@@ -109,6 +109,12 @@ same principles that set forth for Zero Trust, but now focused on identity inste
 5. Periodic access reviews 
 6. Restrict external asset exposure
 
+Identity First Security has led to **Cloud Infrastructure Entitlement Management** which offers:
+* **Accounts and Entitlement Discovery** 
+  * Continuous, event-based discovery, identification and tracking of all identity types
+  * Analyzing all access policies
+  * Discovery of any federated and native cloud identities, including those from CSP accounts, identity providers, and traditional directories, e.g., Active Directory
+
 - **Shift-Left Security** 
 
 ![image](https://user-images.githubusercontent.com/64801585/216858792-fcc7025c-f4d2-4c07-b6e9-097a23319b5a.png)
