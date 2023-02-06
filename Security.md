@@ -90,10 +90,8 @@ Breeches
 ---
 - [Okta](https://www.channelfutures.com/security/okta-confirms-another-breach-this-time-source-code-stolen#:~:text=Okta%20has%20acknowledged%20a%20breach,code%20repositories%2C%E2%80%9D%20it%20said.) - [3x breeched](https://www.spiceworks.com/it-security/data-security/news/okta-source-code-breach/) in 2022 once via Github.
 
-Other Terms
+Identify First Security
 ---
-
-- **Identify First Security**
 
 Identity has replaced the network as the new perimeter. The legacy network perimeter model of security posited
 that everyone inside the network should be trusted by right of them being inside the perimeter. 
@@ -121,7 +119,8 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 * ** Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
 * **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
-- **Shift-Left Security** 
+Shift-Left Security 
+---
 
 ![image](https://user-images.githubusercontent.com/64801585/216858792-fcc7025c-f4d2-4c07-b6e9-097a23319b5a.png)
 
