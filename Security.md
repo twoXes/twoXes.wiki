@@ -117,7 +117,17 @@ operations.
 - **Tactics, Techniques and Procedures (TTP)** - The behavior of an actor. A tactic is the highest-level description of this behavior, while techniques give a more detailed description of behavior in the context of a tactic, and procedures an even lower-level, highly detailed description in the context of a technique. [NIST source](https://csrc.nist.gov/glossary/term/tactics_techniques_and_procedures)
 * **Threat** - an agent or event that could exploit a weakness (vulnerability), where successful exploitation will result in an impact on an asset.
 - **Zero Day** - a highly sensitive vulnerability unknown to the product developer and exploited before any available patch has been issued.
+- **Zero Trust** 
 
+Zero trust security models assume that an attacker is present in the environment and that an enterprise-owned environment is no
+different—or no more trustworthy—than any nonenterprise-owned environment.
+
+Zero trust requires continual analysis, evaluation of risk to assets/business-functions and mitigation. 
+
+These protections usually involve minimizing access to resources (such as data and compute resources and applications/services) to only those subjects and assets identified as needing access as well as continually authenticating and authorizing the identity and security
+posture of each access request.
+
+A zero-trust architecture is designed to prevent data breaches and limit internal lateral movement.
 
 
 PenTesting (GCP)
