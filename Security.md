@@ -114,6 +114,12 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
   * Continuous, event-based discovery, identification and tracking of all identity types
   * Analyzing all access policies
   * Discovery of any federated and native cloud identities, including those from CSP accounts, identity providers, and traditional directories, e.g., Active Directory
+* **Cross-cloud Entitlements Correlation** - towards a unified access model 
+* **Entitlements Visualization** 
+* **Entitlements Optimization** 
+* **Entitlements Protection** - detect changes within all managed cloud infrastructure environments and to remediate changes made outside of policy
+* ** Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
+* **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
 - **Shift-Left Security** 
 
