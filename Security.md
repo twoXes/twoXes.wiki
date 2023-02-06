@@ -86,7 +86,7 @@ Threat Actor Naming Conventions
 
 Breeches
 ---
-- [Okta](https://www.channelfutures.com/security/okta-confirms-another-breach-this-time-source-code-stolen#:~:text=Okta%20has%20acknowledged%20a%20breach,code%20repositories%2C%E2%80%9D%20it%20said.) - 2x breeched in 2022 once via Github.
+- [Okta](https://www.channelfutures.com/security/okta-confirms-another-breach-this-time-source-code-stolen#:~:text=Okta%20has%20acknowledged%20a%20breach,code%20repositories%2C%E2%80%9D%20it%20said.) - [3x breeched](https://www.spiceworks.com/it-security/data-security/news/okta-source-code-breach/) in 2022 once via Github.
 
 Other Terms
 ---
