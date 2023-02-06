@@ -141,7 +141,7 @@ posture of each access request.
 
 A zero-trust architecture is designed to prevent data breaches and limit internal lateral movement.
 
-Zero Trust Principles 
+**Zero Trust Principles** 
 1. All data sources and computing services are considered resources.
 2. All communication is secured regardless of network location.
 3. Access to individual enterprise resources is granted on a per-session basis.
@@ -150,7 +150,7 @@ Zero Trust Principles
 6. All resource authentication and authorization are dynamic and strictly enforced before access is allowed.
 7. The enterprise collects as much information as possible about the current state of assets, network infrastructure and communications and uses it to improve its security posture.
 
-Zero Trust Network Assumptions
+**Zero Trust Network Assumptions**
 1. The entire enterprise private network is not considered an implicit trust zone.
 2. Devices on the network may not be owned or configurable by the enterprise.
 3. No resource is inherently trusted.
