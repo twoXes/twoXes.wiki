@@ -116,7 +116,7 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 * **Entitlements Visualization** 
 * **Entitlements Optimization** 
 * **Entitlements Protection** - detect changes within all managed cloud infrastructure environments and to remediate changes made outside of policy
-* ** Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
+* **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
 * **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
 Shift-Left Security 
