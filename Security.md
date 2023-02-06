@@ -92,7 +92,7 @@ Other Terms
 Identity has replaced the network as the new perimeter. The legacy network perimeter model of security posited
 that everyone inside the network should be trusted by right of them being inside the perimeter. 
 
-This lead to **Zero Trust** - where we assume that the bad guys are already inside the network perimeter and put in place controls to limit their ability to do damage while continuously working to detect them. But... in the cloud, organizations are no longer in control of the network. 
+This lead to [**Zero Trust**](https://csrc.nist.gov/publications/detail/sp/800-207/final) - where we assume that the bad guys are already inside the network perimeter and put in place controls to limit their ability to do damage while continuously working to detect them. But... in the cloud, organizations are no longer in control of the network. 
 
 Now that the network’s role in controlling access has been replaced by identity, we need to think about how we utilize those identities in the securest way possible — implementing the
 same principles that set forth for Zero Trust, but now focused on identity instead of the network. Initial steps to Identity First Security:
