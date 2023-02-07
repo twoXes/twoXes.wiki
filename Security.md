@@ -100,7 +100,7 @@ Threat Actors
 - Can be on a network for years without getting caught
 - Will def be utilizing chatGPT family of models for attack support
 
-* APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) 
+* APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) | [APT1 NYT Hack](https://youtu.be/88o-uifbJSE)
 
 **Private Sector Offensive Actors(PSOAs)**
 - "hackers for hire"
