@@ -126,6 +126,11 @@ SAML
 
 **Service Provider** — Trusts the identity provider and authorizes the given user to access the requested resource.
 
+![image](https://user-images.githubusercontent.com/64801585/217286878-9423ce1c-dd9c-43ae-b0b8-5df76fdc862e.png)
+
+- [Auth0](https://auth0.com/) - [acquired](https://auth0.com/blog/okta-acquisition-announcement/) by Okta. 
+* Can act as both identity and service provider
+
 Shift-Left Security 
 ---
 
