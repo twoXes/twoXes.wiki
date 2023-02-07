@@ -119,19 +119,23 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 * **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
 * **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
-SAML
+Authentication Protocols 
 ---
 
-**Identity Provider** — Performs authentication and passes the user’s identity and authorization level to the service provider.
-
-**Service Provider** — Trusts the identity provider and authorizes the given user to access the requested resource.
-
-SAML provides a single point of authentication, which happens at a secure IdP. Avoiding credentials replication (shadow accounts) and synchronization, SAML reduces the points of attack for identity theft.
+**SAML**
+* **Identity Provider** — Performs authentication and passes the user’s identity and authorization level to the service provider.
+* **Service Provider** — Trusts the identity provider and authorizes the given user to access the requested resource.
+* SAML provides a single point of authentication, which happens at a secure IdP. Avoiding credentials replication (shadow accounts) and synchronization, SAML reduces the points of attack for identity theft.
 
 ![image](https://user-images.githubusercontent.com/64801585/217286878-9423ce1c-dd9c-43ae-b0b8-5df76fdc862e.png)
 
+**OpenID Connect/OAuth**
+
+
+**LDAP**
+
+
 - [Auth0](https://auth0.com/) - [acquired](https://auth0.com/blog/okta-acquisition-announcement/) by Okta. 
-* Can act as both identity and service provider
 
 Shift-Left Security 
 ---
