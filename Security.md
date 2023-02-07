@@ -62,36 +62,6 @@ Blue Team
   *  **Right-sizing permission policies** - achieved with zero cost and performance hit.
   * **Alter default CSP Iam policies** -there are two times more unused or excessive permissions within builtin CSP policies than in customer-created policies.
 
-Attack Taxonomy (Gao 2013)
----
-
-- Attack impact: 
-  - confidentiality
-  - integrity
-  - availability
-  - authentication
-  - authorization
-  - auditing
-- Attack vector: 
-  - DoS human
-  - behavioral attack
-  - information gathering
-  - malformed input
-  - malicious code
-  - network attack
-  - password attack
-  - physical attack
-- Attack target
-  - hardware 
-  - software 
-  - human 
-- Vulnerability
-  - location
-  -  motivation
-  -  resource-specific weaknesses
-  - weaknesses introduced during design
-  -  weaknesses introduced during implementation
-
 Threat Actors
 ---
 
@@ -100,7 +70,7 @@ Threat Actors
 - Can be on a network for years without getting caught
 - Will def be utilizing chatGPT family of models for attack support
 
-* APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) | [APT1 NYT Hack](https://youtu.be/88o-uifbJSE)
+* APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) | [APT1 NYT Hack](https://youtu.be/88o-uifbJSE) - have a focus on private sector targets
 
 **Private Sector Offensive Actors(PSOAs)**
 - "hackers for hire"
