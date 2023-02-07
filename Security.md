@@ -68,16 +68,29 @@ Attack Taxonomy (Gao 2013)
 - Attack impact: 
   - confidentiality
   - integrity
-  - availability, authentication, authorization,
-auditing
-• Attack vector: DoS, human behavioral attack, information gathering, malformed
-input, malicious code, network attack, password attack, physical attack
-• Attack target: hardware (computer, network equipment, peripheral device), software (application, network, operating system), human (receiver, sender)
-• Vulnerability: location, motivation, resource-specific weaknesses, weaknesses
-introduced during design, weaknesses introduced during implementation, weaknesses in OWASP15 top ten
-• Defense: security network communication, security hardware, standard, emissions
-security, technology mistakenly used as countermeasure, backup, encryption, cryptography, message digest checksum, memory protection, trust management, access
-control, vulnerability scanner, source code scanner, login system, monitoring, honeypot, sanitizer, key management
+  - availability
+  - authentication
+  - authorization
+  - auditing
+- Attack vector: 
+  - DoS human
+  - behavioral attack
+  - information gathering
+  - malformed input
+  - malicious code
+  - network attack
+  - password attack
+  - physical attack
+- Attack target
+  - hardware 
+  - software 
+  - human 
+- Vulnerability
+  - location
+  -  motivation
+  -  resource-specific weaknesses
+  - weaknesses introduced during design
+  -  weaknesses introduced during implementation
 
 Threat Actors
 ---
