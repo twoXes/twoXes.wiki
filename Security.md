@@ -119,6 +119,13 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 * **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
 * **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
+SAML
+---
+
+**Identity Provider** — Performs authentication and passes the user’s identity and authorization level to the service provider.
+
+**Service Provider** — Trusts the identity provider and authorizes the given user to access the requested resource.
+
 Shift-Left Security 
 ---
 
