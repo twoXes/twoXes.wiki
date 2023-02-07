@@ -72,7 +72,8 @@ Threat Actors
 
 * APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) | [APT1 NYT Hack](https://youtu.be/88o-uifbJSE) - have a focus on private sector targets
 
-![image](https://user-images.githubusercontent.com/64801585/217351763-b60d68e3-31af-4952-8c0f-c7e534983889.png)
+![image](https://user-images.githubusercontent.com/64801585/217351957-1c97f48d-daa1-4d71-857a-b2a599c1523f.png)
+
 
 
 **Private Sector Offensive Actors(PSOAs)**
