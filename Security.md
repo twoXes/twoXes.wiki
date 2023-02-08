@@ -192,9 +192,6 @@ A zero-trust architecture is designed to prevent data breaches and limit interna
 5. Remote enterprise subjects and assets cannot fully trust their local network connection.
 6. Assets and workflows moving between enterprise and nonenterprise infrastructure should have a consistent security policy and posture.
 
-![image](https://user-images.githubusercontent.com/64801585/216874531-cfb247dc-c202-470a-8f7d-8f1457d8d90a.png)
-
-
 PenTesting (GCP)
 ---
 
