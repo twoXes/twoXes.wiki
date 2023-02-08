@@ -187,6 +187,7 @@ Default GCP Policies (2023)
 * Policy for Restrict which KMS CryptoKey types may be created.
 * **Policy for Restrict VPN Peer IPs** - This list constraint defines the set of valid IP-v4 addresses that can be configured as VPN peer IPs. By default, any IP can be a VPN peer IP for a VPC network. Allowing this default to be open in insanity and not a [best practice](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.)
 * **Policy for Restrict VPC peering usage** - This list constraint defines the set of VPC networks that are allowed to be peered with the VPC networks belonging to this project, folder, or organization. By default, a Network Admin for one network can peer with any other network.
+- **Policy for Restrict VM IP Forwarding** - *By default, any virtual machine instance can enable IP forwarding in any VPC network. When IP forwarding is enabled on a virtual machine`s network interface (NIC), it allows the VM to act as a router and receive traffic addressed to other destinations. Because IP forwarding is rarely required, except when the virtual machine (VM) is used as a network virtual appliance, the feature must be enabled only on those VM instances that requires it. With "Restrict VM IP Forwarding" constraint policy, you can define the set of virtual machine instances that can enable IP forwarding within your GCP organization.*
  
 CIS GCP Policy Checklist
 ---
