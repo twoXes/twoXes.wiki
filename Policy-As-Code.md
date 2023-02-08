@@ -7,12 +7,14 @@
 [Open Policy Agent](https://www.openpolicyagent.org/)
 ---
 
-![image](https://docs.aws.amazon.com/images/prescriptive-guidance/latest/saas-multitenant-api-access-authorization/images/opa.png)
-
 OPA has a set of APIs:
 * **bundle service api** - searches for new version of policy and pulls/applies not
 * **status service api** - determines current status of service including active policy version 
 * **decision log service api** - logs for policy decisions. log batches sent to for Auditing 
+
+Policy Decision Model 
+![image](https://docs.aws.amazon.com/images/prescriptive-guidance/latest/saas-multitenant-api-access-authorization/images/opa.png)
+
 
 ```rego 
 # Allow cylon leaders to view all cylon model numbers 
