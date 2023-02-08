@@ -7,7 +7,7 @@
 [Open Policy Agent](https://www.openpolicyagent.org/)
 ---
 
-![image](https://user-images.githubusercontent.com/64801585/217636844-4d52d11f-54ca-413f-9820-64db9ca3d260.png)
+![image](https://docs.aws.amazon.com/images/prescriptive-guidance/latest/saas-multitenant-api-access-authorization/images/opa.png)
 
 OPA has a set of APIs:
 * bundle service api - searches for new version of policy and pulls/applies not
