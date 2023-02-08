@@ -1,13 +1,13 @@
  **Compliance Modernization** aka **Cloud-Native Compliance** aka **Policy Intelligence Tools**
 
- THe goal of PaC is to prevent policy violations rather than just detect them. The entire future of computing is policy because the workload should run anywhere - but how can you defend it given this age of Advanced Persistent threats? 
+ The goal of PaC is to prevent policy violations rather than just detect them. The entire future of computing is policy because the workload should run anywhere - but how can you defend it given this age of Advanced Persistent threats? 
 
  Where IaC is focused on the infrastructure that enables workloads to run anywhere, PaC is focused on the all the other layers that make it happen (such as security, compliance, data policy enforcement).
 
 [Open Policy Agent](https://www.openpolicyagent.org/)
 ---
 
-Though their website claims all the many "policy based controls for cloud native environments" - the documentation is heavily focused on K8's - such as  [Open Policy Agent Gatekeeper](https://github.com/open-policy-agent/gatekeeper) via K8's custom resource definition(crd's).
+![image](https://user-images.githubusercontent.com/64801585/217636844-4d52d11f-54ca-413f-9820-64db9ca3d260.png)
 
 OPA has a set of APIs:
 * bundle service api - searches for new version of policy and pulls/applies not
@@ -30,6 +30,8 @@ allow = true {
     
 }
 ```
+
+Though their website claims all the many "policy based controls for cloud native environments" - the documentation is heavily focused on K8's - such as  [Open Policy Agent Gatekeeper](https://github.com/open-policy-agent/gatekeeper) via K8's custom resource definition(crd's).
 
 Without PaC
 ---
