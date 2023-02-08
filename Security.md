@@ -244,6 +244,9 @@ Links
 - OWASP [Cloud Native Application Security Top 10](https://owasp.org/www-project-cloud-native-application-security-top-10/)
 - OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
 
+![image](https://user-images.githubusercontent.com/64801585/217550958-af98a561-4593-4c3b-a0fc-c35ac7816780.png)
+
+
 # Confidential Computing Cloud
 
 There is a secret operating system [watching you](https://www.zdnet.com/article/minix-intels-hidden-in-chip-operating-system/). 
