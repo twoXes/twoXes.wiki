@@ -126,6 +126,19 @@ Shift-Left(Security as Code)
 
 ![image](https://www.mckinsey.com/~/media/mckinsey/business%20functions/mckinsey%20digital/our%20insights/security%20as%20code%20the%20best%20path%20to%20securing%20cloud%20applications%20and%20systems/svg-security-as-code-exhibit-3.svgz)
 
+Application Authentication 
+---
+
+**SAML**
+* **Identity Provider** — Performs authentication and passes the user’s identity and authorization level to the service provider.
+* **Service Provider** — Trusts the identity provider and authorizes the given user to access the requested resource.
+* SAML provides a single point of authentication, which happens at a secure IdP. Avoiding credentials replication (shadow accounts) and synchronization, SAML reduces the points of attack for identity theft.
+
+**OpenID Connect/OAuth**
+
+**LDAP**
+
+![image](https://user-images.githubusercontent.com/64801585/217286878-9423ce1c-dd9c-43ae-b0b8-5df76fdc862e.png)
 
 
 
