@@ -182,6 +182,10 @@ Default GCP Policies (2023)
 * Policy for Shared Reservations Owner Projects
 * Policy for Sets the internal DNS setting for new projects to Zonal DNS Only
 * Policy for Retention policy duration in seconds - By default, if no organization policy is specified, a Cloud Storage bucket can have a retention policy of any duration. Any insert, update, or patch operation on a bucket in the organization resource must have a retention policy duration that matches the constraint. Enforcement of this constraint is not retroactive. When a new organization policy is applied, the retention policy of existing buckets remains unchanged and valid.
+* Policy for Restrict which services may create resources without CMEK - This list constraint defines which services require Customer-Managed Encryption Keys (CMEK). Setting this constraint to Deny (i.e. deny resource creation without CMEK) requires that, for the specified services, newly created resources must be protected by a CMEK key.
+* Policy for Restrict which projects may supply KMS CryptoKeys for CMEK - Setting this constraint to Allow (i.e. only allow CMEK keys from these projects) ensures that CMEK keys from other projects cannot be used to protect newly created resources.
+* Policy for Restrict which KMS CryptoKey types may be created.
+* **Policy for Restrict VPN Peer IPs** - This list constraint defines the set of valid IP-v4 addresses that can be configured as VPN peer IPs. By default, any IP can be a VPN peer IP for a VPC network. Allowing this default to be open in insanity and not a [best practice](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.)
 
 CIS GCP Policy Checklist
 ---
