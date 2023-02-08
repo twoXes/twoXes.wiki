@@ -120,7 +120,7 @@ Shift-Left(Security as Code)
 
 ![image](https://user-images.githubusercontent.com/64801585/216858792-fcc7025c-f4d2-4c07-b6e9-097a23319b5a.png)
 
-![image](https://user-images.githubusercontent.com/64801585/217547415-bfa46e2b-b761-4def-adc1-1ac71ca6c473.png)
+![image](https://www.mckinsey.com/~/media/mckinsey/business%20functions/mckinsey%20digital/our%20insights/security%20as%20code%20the%20best%20path%20to%20securing%20cloud%20applications%20and%20systems/svg-security-as-code-exhibit-3.svgz)
 
 ![image](https://user-images.githubusercontent.com/64801585/217547582-33c0e06f-f882-4755-95a1-3739f173e096.png)
 
