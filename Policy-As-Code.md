@@ -15,6 +15,7 @@ OPA has a set of APIs:
 Policy Decision Model 
 ![image](https://docs.aws.amazon.com/images/prescriptive-guidance/latest/saas-multitenant-api-access-authorization/images/opa.png)
 
+There are many flexible ways to implement OPA including [Web Assembly](https://www.openpolicyagent.org/docs/latest/wasm/)
 ![image](https://5401795.fs1.hubspotusercontent-na1.net/hubfs/5401795/Screen%20Shot%202022-01-26%20at%203.58.55%20PM.png?width=1200&name=Screen%20Shot%202022-01-26%20at%203.58.55%20PM.png)
 
 
