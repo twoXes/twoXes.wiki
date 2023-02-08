@@ -186,7 +186,8 @@ Default GCP Policies (2023)
 * Policy for Restrict which projects may supply KMS CryptoKeys for CMEK - Setting this constraint to Allow (i.e. only allow CMEK keys from these projects) ensures that CMEK keys from other projects cannot be used to protect newly created resources.
 * Policy for Restrict which KMS CryptoKey types may be created.
 * **Policy for Restrict VPN Peer IPs** - This list constraint defines the set of valid IP-v4 addresses that can be configured as VPN peer IPs. By default, any IP can be a VPN peer IP for a VPC network. Allowing this default to be open in insanity and not a [best practice](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.)
-
+* **Policy for Restrict VPC peering usage** - This list constraint defines the set of VPC networks that are allowed to be peered with the VPC networks belonging to this project, folder, or organization. By default, a Network Admin for one network can peer with any other network.
+ 
 CIS GCP Policy Checklist
 ---
 
