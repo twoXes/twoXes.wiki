@@ -1,10 +1,35 @@
  **Compliance Modernization** aka **Cloud-Native Compliance** aka **Policy Intelligence Tools**
 
-[Open Policy Agent](https://www.openpolicyagent.org/) seems to be the only open source player of significance.
+ THe goal of PaC is to prevent policy violations rather than just detect them. The entire future of computing is policy because the workload should run anywhere - but how can you defend it given this age of Advanced Persistent threats? 
+
+ Where IaC is focused on the infrastructure that enables workloads to run anywhere, PaC is focused on the all the other layers that make it happen (such as security, compliance, data policy enforcement).
+
+[Open Policy Agent](https://www.openpolicyagent.org/)
+---
 
 Though their website claims all the many "policy based controls for cloud native environments" - the documentation is heavily focused on K8's - such as  [Open Policy Agent Gatekeeper](https://github.com/open-policy-agent/gatekeeper) via K8's custom resource definition(crd's).
 
+OPA has a set of APIs:
+* bundle service api - searches for new version of policy and pulls/applies not
+* status service api - determines currrent status of service including active policy version 
+* decision log service api - logs for policy decisions. log batches sent to for Auditing 
 
+```rego 
+# Allow cylon leaders to view all cylon model numbers 
+# Allow request if method is GET, the path is: 
+# /model_number/cylon_id
+# and user is one of the finalFive 
+
+default allow = false 
+allow = true {
+    input.method = "GET"                    # this only works for GET, not Post...
+    input.path = ["model_number", cylon_id] # cylon_id is a variable here so not quoted 
+    final_five[input.user]
+
+    final_five = {"Sam Anders", "Tory Foster", "Ellen Tigh", "Saul Tigh", "Galen Tyrol", "Six"}
+    
+}
+```
 
 Without PaC
 ---
