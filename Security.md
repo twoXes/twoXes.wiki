@@ -115,10 +115,15 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 * **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
 * **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
-Shift-Left Security (Security as Code) 
+Shift-Left(Security as Code) 
 ---
 
 ![image](https://user-images.githubusercontent.com/64801585/216858792-fcc7025c-f4d2-4c07-b6e9-097a23319b5a.png)
+
+![image](https://user-images.githubusercontent.com/64801585/217547415-bfa46e2b-b761-4def-adc1-1ac71ca6c473.png)
+
+![image](https://user-images.githubusercontent.com/64801585/217547582-33c0e06f-f882-4755-95a1-3739f173e096.png)
+
 
 
 - **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
