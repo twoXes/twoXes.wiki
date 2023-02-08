@@ -115,7 +115,7 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 * **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
 * **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
-Shift-Left Security 
+Shift-Left Security (Security as Code) 
 ---
 
 ![image](https://user-images.githubusercontent.com/64801585/216858792-fcc7025c-f4d2-4c07-b6e9-097a23319b5a.png)
