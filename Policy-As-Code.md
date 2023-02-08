@@ -10,9 +10,9 @@
 ![image](https://docs.aws.amazon.com/images/prescriptive-guidance/latest/saas-multitenant-api-access-authorization/images/opa.png)
 
 OPA has a set of APIs:
-* bundle service api - searches for new version of policy and pulls/applies not
-* status service api - determines currrent status of service including active policy version 
-* decision log service api - logs for policy decisions. log batches sent to for Auditing 
+* **bundle service api** - searches for new version of policy and pulls/applies not
+* **status service api** - determines current status of service including active policy version 
+* **decision log service api** - logs for policy decisions. log batches sent to for Auditing 
 
 ```rego 
 # Allow cylon leaders to view all cylon model numbers 
