@@ -70,6 +70,9 @@ Default GCP Policies (2023)
 | Disable VPC External IPv6 usage | Not Enforced | | | 
 | Disable VM serial port logging to Stackdriver | | | |
 | Disable VM serial port access | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-serial-port-access-support.html) |  
+| Disable VM nested virtualization | Not Enforced | Choice | | 
+| Disable SSH in browser | Not Enforced | Choice | | 
+| Disable Source Code Download | | | |
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
@@ -119,7 +122,8 @@ Tags
 - Disable VPC External IPv6 usage - 
 - Disable VM serial port logging to Stackdriver - 
 - Disable VM serial port access - By default, customers can enable serial port access for Compute Engine VMs on a per-VM or per-project basis using metadata attributes. When serial port access is enabled for a VM instance, clients can attempt to connect to that instance from any IP address and this allows anybody to access the instance if they know the user name, the SSH key, the project ID, and the instance name and zone. To prevent all virtual machine instances deployed within your GCP organization from having serial port access support, enforce "Disable VM Serial Port Access" organization policy. This constraint disables serial port access to Compute Engine VM instances belonging to the organization (including projects and folders) where the constraint is set to True, regardless of the metadata attributes configured for the instances.
-- - Disable VM [nested virtualization](https://cloud.google.com/compute/docs/instances/nested-virtualization/overview) - Disables hardware-accelerated nested virtualization for all Compute Engine VMs belonging to the organization, project, or folder where this constraint is set to True. By default, hardware-accelerated nested virtualization is allowed for all Compute Engine VMs running on Intel Haswell or newer CPU platforms. Nested virtualization lets you run virtual machine (VM) instances inside of other VMs so you can create your own virtualization environments
+- Disable VM [nested virtualization](https://cloud.google.com/compute/docs/instances/nested-virtualization/overview) - Disables hardware-accelerated nested virtualization for all Compute Engine VMs belonging to the organization, project, or folder where this constraint is set to True. By default, hardware-accelerated nested virtualization is allowed for all Compute Engine VMs running on Intel Haswell or newer CPU platforms. Nested virtualization lets you run virtual machine (VM) instances inside of other VMs so you can create your own virtualization environments
+- Disable Source Code Download - Disables code downloads of source code previously uploaded to App Engine.
 
 ---
 
