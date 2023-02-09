@@ -63,7 +63,7 @@ Default GCP Policies (2023)
 | Enforce Public Access Prevention | Not Enforced | Enforced (if fits use case)  | |
 | Enforce FIPS-compliant machine types | Not Enforced | Choice | | 
 | Enable settings required for compliance memory protection workloads | Not Enforced | | |
-| Domain restricted sharing | | | |
+| Domain restricted sharing | Allow All | Restrict to your domain | [IoActive](https://ioactive.com/the-risk-of-cross-domain-sharing-with-google-cloud-iam-policies/) |
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
