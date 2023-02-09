@@ -197,7 +197,12 @@ Default GCP Policies (2023)
 - Policy for Restrict removal of Cross Project Service Account liens - when ENFORCED, prevents users from removing a Cross Project Service Account lien without organization-level permission. By default, any user with the permission to update liens can remove a Cross Project Service Account lien. 
 - **Policy for Restrict Public IP access on Cloud SQL instances** - restricts configuring Public IP on Cloud SQL instances where this constraint is set to True. This constraint is not retroactive, Cloud SQL instances with existing Public IP access will still work even after this constraint is enforced. *Ensure that "Restrict Public IP access on Cloud SQL instances" policy is enforced for your Google Cloud organizations. Due to strict security and compliance regulations, you can't allow GCP members to configure security-critical database instances with public IPs.*
 - Policy for Restrict Protocol Forwarding Based on type of IP Address 
-- Policy for Restrict [Partner Interconnect](https://cloud.google.com/network-connectivity/docs/interconnect/concepts/partner-overview) usage
+- **Policy for Restrict [Partner Interconnect](https://cloud.google.com/network-connectivity/docs/interconnect/concepts/partner-overview) usage** - defines the set of Compute Engine networks that are allowed to use Partner Interconnect. By default, networks are allowed to use any type of Interconnect. 
+- **Policy for Restrict Non-Confidential Computing** - By default, new resources are not required to use Confidential Computing. While this list constraint is enforced, Confidential Computing cannot be disabled throughout the lifecycle of the resource. 
+- Policy for Restrict non-compliant workloads for Cloud SQL instances 
+- Policy for Restrict Load Balancer Creation Based on Load Balancer Types - This list constraint defines the set of load balancer types which can be created for an organization, folder, or project. Every load balancer type to be allowed or denied must be listed explicitly. By default, creation of all types of load balancers is allowed.
+- **Policy for [Restrict Dedicated Interconnect usage](https://cloud.google.com/network-connectivity/docs/interconnect/how-to/restricting-usage)** - This list constraint defines the set of Compute Engine networks that are allowed to use Dedicated Interconnect. By default, networks are allowed to use any type of Interconnect.
+- Policy for Restrict [Cloud NAT usage](https://cloud.google.com/nat/docs/overview) - This list constraint defines the set of subnetworks that are allowed to use Cloud NAT. By default, all subnetworks are allowed to use Cloud NAT.
  
 CIS GCP Policy Checklist
 ---
