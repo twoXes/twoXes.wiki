@@ -19,6 +19,54 @@ GCP [Organizational Policy Service](https://cloud.google.com/resource-manager/do
 - Deny values always take precedence during policy reconciliation.
 ---
 
+Default GCP Policies (2023) 
+---
+
+| Policy | Default | Sane Setting| External Recco | 
+| ---   |  ---     | ---         | ---            |
+| Skip Default Network Creation | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-default-network-creation.html) |
+| Shielded VM's | Not Enforced | Varies | | 
+| Shared Reservations Owner Projects | Denied All | | | 
+| Sets the internal DNS setting for new projects to Zonal DNS Only | Not Enforced | | |
+| Retention policy duration in seconds | Any Duration | | | 
+| Restrict which services may create resources without CMEK | Allowed All | | | 
+| Restrict which projects may supply KMS CryptoKeys for CMEK | Allowed All |||
+| Restrict which KMS CryptoKey types may be created | all keytypes allowed | ||
+| Restrict VPN Peer IPs | Allowed All | Deny w/ custom | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.) |
+| Restrict VPC peering usage | Allow all | Deny w/custom |[TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)|
+
+*  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
+* Policy for [Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/shielded-vm) - requires that all new Compute Engine VM instances use Shielded disk images with Secure Boot, vTPM, and Integrity Monitoring options enabled. Secure Boot can be disabled after creation, if desired. By default, Shielded VM features do not need to be enabled in order to create Compute Engine VM instances.
+* Policy for Shared Reservations Owner Projects
+* Policy for Sets the internal DNS setting for new projects to Zonal DNS Only - By default, this constraint is set to `False` and newly created projects will be using the default DNS type.
+* Policy for Retention policy duration in seconds - By default, if no organization policy is specified, a Cloud Storage bucket can have a retention policy of any duration. Any insert, update, or patch operation on a bucket in the organization resource must have a retention policy duration that matches the constraint. Enforcement of this constraint is not retroactive. When a new organization policy is applied, the retention policy of existing buckets remains unchanged and valid.
+* Policy for Restrict which services may create resources without CMEK - This list constraint defines which services require Customer-Managed Encryption Keys (CMEK). Setting this constraint to Deny (i.e. deny resource creation without CMEK) requires that, for the specified services, newly created resources must be protected by a CMEK key.
+* Policy for Restrict which projects may supply KMS CryptoKeys for CMEK - Setting this constraint to Allow (i.e. only allow CMEK keys from these projects) ensures that CMEK keys from other projects cannot be used to protect newly created resources.
+* Policy for Restrict which KMS CryptoKey types may be created.
+* **Policy for Restrict VPN Peer IPs** - This list constraint defines the set of valid IP-v4 addresses that can be configured as VPN peer IPs. By default, any IP can be a VPN peer IP for a VPC network. Allowing this default to be open in insanity and not a [best practice](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.)
+* **Policy for Restrict VPC peering usage** - This list constraint defines the set of VPC networks that are allowed to be peered with the VPC networks belonging to this project, folder, or organization. By default, a Network Admin for one network can peer with any other network. [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)
+- **Policy for Restrict VM IP Forwarding** - *By default, any virtual machine instance can enable IP forwarding in any VPC network. When IP forwarding is enabled on a virtual machine`s network interface (NIC), it allows the VM to act as a router and receive traffic addressed to other destinations. Because IP forwarding is rarely required, except when the virtual machine (VM) is used as a network virtual appliance, the feature must be enabled only on those VM instances that requires it. With "Restrict VM IP Forwarding" constraint policy, you can define the set of virtual machine instances that can enable IP forwarding within your GCP organization.*
+- **Policy for Restrict Shared VPC Subnetworks** - By default, eligible Google Cloud resources can use any shared Virtual Private Cloud (VPC) subnetwork - [NO!](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-shared-vps-subnetworks.html)
+- Policy for Restrict shared VPC project lien removal - This boolean constraint restricts the set of users that can remove a Shared VPC host project lien without organization-level permission where this constraint is set to True.
+- Policy for Restrict Shared VPC Host Projects - By default, a project can attach to any host project in the same organization, thereby becoming a service project.
+- Policy for Restrict Shared VPC Backend Services
+- Policy for Restrict Resource Service Usage - This constraint defines the set of Google Cloud resource services that can be used within an organization, folder, or project, such as compute.googleapis.com and storage.googleapis.com. 
+- Policy for Restrict resource query visibility - when enforced on an organization resource, defines the set of Google Cloud resources that are returned in list and search methods for users in the domain of the organization where this constraint is enforced. This can be used to limit what resources are visible in various parts of the Cloud Console
+- Policy for Restrict removal of Cross Project Service Account liens - when ENFORCED, prevents users from removing a Cross Project Service Account lien without organization-level permission. By default, any user with the permission to update liens can remove a Cross Project Service Account lien. 
+- **Policy for Restrict Public IP access on Cloud SQL instances** - restricts configuring Public IP on Cloud SQL instances where this constraint is set to True. This constraint is not retroactive, Cloud SQL instances with existing Public IP access will still work even after this constraint is enforced. *Ensure that "Restrict Public IP access on Cloud SQL instances" policy is enforced for your Google Cloud organizations. Due to strict security and compliance regulations, you can't allow GCP members to configure security-critical database instances with public IPs.*
+- Policy for Restrict Protocol Forwarding Based on type of IP Address 
+- **Policy for Restrict [Partner Interconnect](https://cloud.google.com/network-connectivity/docs/interconnect/concepts/partner-overview) usage** - defines the set of Compute Engine networks that are allowed to use Partner Interconnect. By default, networks are allowed to use any type of Interconnect. 
+- **Policy for Restrict Non-Confidential Computing** - By default, new resources are not required to use Confidential Computing. While this list constraint is enforced, Confidential Computing cannot be disabled throughout the lifecycle of the resource. 
+- Policy for Restrict non-compliant workloads for Cloud SQL instances 
+- Policy for Restrict Load Balancer Creation Based on Load Balancer Types - This list constraint defines the set of load balancer types which can be created for an organization, folder, or project. Every load balancer type to be allowed or denied must be listed explicitly. By default, creation of all types of load balancers is allowed.
+- **Policy for [Restrict Dedicated Interconnect usage](https://cloud.google.com/network-connectivity/docs/interconnect/how-to/restricting-usage)** - This list constraint defines the set of Compute Engine networks that are allowed to use Dedicated Interconnect. By default, networks are allowed to use any type of Interconnect.
+- Policy for Restrict [Cloud NAT usage](https://cloud.google.com/nat/docs/overview) - This list constraint defines the set of subnetworks that are allowed to use Cloud NAT. By default, all subnetworks are allowed to use Cloud NAT.
+- **Policy for Restrict Authorized Networks on Cloud SQL instances** - Deny IAM members to add authorized networks in order to provide access to your security-critical SQL database instances [source](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-authorized-networks.html)
+- **Policy for Restrict access on marketplace services** - This list constraint defines the set of services allowed for marketplace organizations - default is deny all 
+- Policy for Require VPC Connector (Cloud Functions) - This boolean constraint enforces setting a VPC Connector when deploying a Cloud Function. When this constraint is enforced, functions will be required to specify a [VPC Connector](https://cloud.google.com/vpc/docs/serverless-vpc-access). 
+- Policy for Require predefined policies for [VPC flow logs](https://cloud.google.com/vpc/docs/flow-logs) - By default VPC Flow logs may be configured with any settings in each subnet.
+- Policy for Require OS Login - By default, the OS Login feature is disabled on Compute Engine projects
+
 Tags
 ---
 
@@ -173,55 +221,6 @@ GCP Security Checklist
     - [ ] Define SLO / SLI
     - [ ] Dashboards
     - [ ] Alerts
-
-Default GCP Policies (2023) 
----
-
-| Policy | Default | Sane Setting| External Recco | 
-| ---   |  ---     | ---         | ---            |
-| Skip Default Network Creation | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-default-network-creation.html) |
-| Shielded VM's | Not Enforced | Varies | | 
-| Shared Reservations Owner Projects | Denied All | | | 
-| Sets the internal DNS setting for new projects to Zonal DNS Only | Not Enforced | | |
-| Retention policy duration in seconds | Any Duration | | | 
-| Restrict which services may create resources without CMEK | Allowed All | | | 
-| Restrict which projects may supply KMS CryptoKeys for CMEK | Allowed All |||
-| Restrict which KMS CryptoKey types may be created | all keytypes allowed | ||
-| Restrict VPN Peer IPs | Allowed All | Deny w/ custom | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.) |
-| Restrict VPC peering usage | Allow all | Deny w/custom |[TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)|
-
-
-*  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
-* Policy for [Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/shielded-vm) - requires that all new Compute Engine VM instances use Shielded disk images with Secure Boot, vTPM, and Integrity Monitoring options enabled. Secure Boot can be disabled after creation, if desired. By default, Shielded VM features do not need to be enabled in order to create Compute Engine VM instances.
-* Policy for Shared Reservations Owner Projects
-* Policy for Sets the internal DNS setting for new projects to Zonal DNS Only - By default, this constraint is set to `False` and newly created projects will be using the default DNS type.
-* Policy for Retention policy duration in seconds - By default, if no organization policy is specified, a Cloud Storage bucket can have a retention policy of any duration. Any insert, update, or patch operation on a bucket in the organization resource must have a retention policy duration that matches the constraint. Enforcement of this constraint is not retroactive. When a new organization policy is applied, the retention policy of existing buckets remains unchanged and valid.
-* Policy for Restrict which services may create resources without CMEK - This list constraint defines which services require Customer-Managed Encryption Keys (CMEK). Setting this constraint to Deny (i.e. deny resource creation without CMEK) requires that, for the specified services, newly created resources must be protected by a CMEK key.
-* Policy for Restrict which projects may supply KMS CryptoKeys for CMEK - Setting this constraint to Allow (i.e. only allow CMEK keys from these projects) ensures that CMEK keys from other projects cannot be used to protect newly created resources.
-* Policy for Restrict which KMS CryptoKey types may be created.
-* **Policy for Restrict VPN Peer IPs** - This list constraint defines the set of valid IP-v4 addresses that can be configured as VPN peer IPs. By default, any IP can be a VPN peer IP for a VPC network. Allowing this default to be open in insanity and not a [best practice](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.)
-* **Policy for Restrict VPC peering usage** - This list constraint defines the set of VPC networks that are allowed to be peered with the VPC networks belonging to this project, folder, or organization. By default, a Network Admin for one network can peer with any other network. [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)
-- **Policy for Restrict VM IP Forwarding** - *By default, any virtual machine instance can enable IP forwarding in any VPC network. When IP forwarding is enabled on a virtual machine`s network interface (NIC), it allows the VM to act as a router and receive traffic addressed to other destinations. Because IP forwarding is rarely required, except when the virtual machine (VM) is used as a network virtual appliance, the feature must be enabled only on those VM instances that requires it. With "Restrict VM IP Forwarding" constraint policy, you can define the set of virtual machine instances that can enable IP forwarding within your GCP organization.*
-- **Policy for Restrict Shared VPC Subnetworks** - By default, eligible Google Cloud resources can use any shared Virtual Private Cloud (VPC) subnetwork - [NO!](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-shared-vps-subnetworks.html)
-- Policy for Restrict shared VPC project lien removal - This boolean constraint restricts the set of users that can remove a Shared VPC host project lien without organization-level permission where this constraint is set to True.
-- Policy for Restrict Shared VPC Host Projects - By default, a project can attach to any host project in the same organization, thereby becoming a service project.
-- Policy for Restrict Shared VPC Backend Services
-- Policy for Restrict Resource Service Usage - This constraint defines the set of Google Cloud resource services that can be used within an organization, folder, or project, such as compute.googleapis.com and storage.googleapis.com. 
-- Policy for Restrict resource query visibility - when enforced on an organization resource, defines the set of Google Cloud resources that are returned in list and search methods for users in the domain of the organization where this constraint is enforced. This can be used to limit what resources are visible in various parts of the Cloud Console
-- Policy for Restrict removal of Cross Project Service Account liens - when ENFORCED, prevents users from removing a Cross Project Service Account lien without organization-level permission. By default, any user with the permission to update liens can remove a Cross Project Service Account lien. 
-- **Policy for Restrict Public IP access on Cloud SQL instances** - restricts configuring Public IP on Cloud SQL instances where this constraint is set to True. This constraint is not retroactive, Cloud SQL instances with existing Public IP access will still work even after this constraint is enforced. *Ensure that "Restrict Public IP access on Cloud SQL instances" policy is enforced for your Google Cloud organizations. Due to strict security and compliance regulations, you can't allow GCP members to configure security-critical database instances with public IPs.*
-- Policy for Restrict Protocol Forwarding Based on type of IP Address 
-- **Policy for Restrict [Partner Interconnect](https://cloud.google.com/network-connectivity/docs/interconnect/concepts/partner-overview) usage** - defines the set of Compute Engine networks that are allowed to use Partner Interconnect. By default, networks are allowed to use any type of Interconnect. 
-- **Policy for Restrict Non-Confidential Computing** - By default, new resources are not required to use Confidential Computing. While this list constraint is enforced, Confidential Computing cannot be disabled throughout the lifecycle of the resource. 
-- Policy for Restrict non-compliant workloads for Cloud SQL instances 
-- Policy for Restrict Load Balancer Creation Based on Load Balancer Types - This list constraint defines the set of load balancer types which can be created for an organization, folder, or project. Every load balancer type to be allowed or denied must be listed explicitly. By default, creation of all types of load balancers is allowed.
-- **Policy for [Restrict Dedicated Interconnect usage](https://cloud.google.com/network-connectivity/docs/interconnect/how-to/restricting-usage)** - This list constraint defines the set of Compute Engine networks that are allowed to use Dedicated Interconnect. By default, networks are allowed to use any type of Interconnect.
-- Policy for Restrict [Cloud NAT usage](https://cloud.google.com/nat/docs/overview) - This list constraint defines the set of subnetworks that are allowed to use Cloud NAT. By default, all subnetworks are allowed to use Cloud NAT.
-- **Policy for Restrict Authorized Networks on Cloud SQL instances** - Deny IAM members to add authorized networks in order to provide access to your security-critical SQL database instances [source](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-authorized-networks.html)
-- **Policy for Restrict access on marketplace services** - This list constraint defines the set of services allowed for marketplace organizations - default is deny all 
-- Policy for Require VPC Connector (Cloud Functions) - This boolean constraint enforces setting a VPC Connector when deploying a Cloud Function. When this constraint is enforced, functions will be required to specify a [VPC Connector](https://cloud.google.com/vpc/docs/serverless-vpc-access). 
-- Policy for Require predefined policies for [VPC flow logs](https://cloud.google.com/vpc/docs/flow-logs) - By default VPC Flow logs may be configured with any settings in each subnet.
-- Policy for Require OS Login - By default, the OS Login feature is disabled on Compute Engine projects
  
 CIS GCP Policy Checklist
 ---
