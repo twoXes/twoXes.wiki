@@ -180,11 +180,19 @@ Default GCP Policies (2023)
 | Policy | Default | Sane Setting| External Recco | 
 | ---   |  ---     | ---         | ---            |
 | Skip Default Network Creation | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-default-network-creation.html) |
+| Shielded VM's | Not Enforced | Varies | | 
+| Shared Reservations Owner Projects | Denied All | | | 
+| Sets the internal DNS setting for new projects to Zonal DNS Only | Not Enforced | | |
+| Retention policy duration in seconds | Any Duration | | | 
+| Restrict which services may create resources without CMEK | Allowed All | | | 
+| Restrict which projects may supply KMS CryptoKeys for CMEK | Allowed All |||
+| Restrict which KMS CryptoKey types may be created | all keytypes allowed | 
+
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
-* Policy for [Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/shielded-vm) - requires that all new Compute Engine VM instances use Shielded disk images with Secure Boot, vTPM, and Integrity Monitoring options enabled. Secure Boot can be disabled after creation, if desired.
+* Policy for [Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/shielded-vm) - requires that all new Compute Engine VM instances use Shielded disk images with Secure Boot, vTPM, and Integrity Monitoring options enabled. Secure Boot can be disabled after creation, if desired. By default, Shielded VM features do not need to be enabled in order to create Compute Engine VM instances.
 * Policy for Shared Reservations Owner Projects
-* Policy for Sets the internal DNS setting for new projects to Zonal DNS Only
+* Policy for Sets the internal DNS setting for new projects to Zonal DNS Only - By default, this constraint is set to `False` and newly created projects will be using the default DNS type.
 * Policy for Retention policy duration in seconds - By default, if no organization policy is specified, a Cloud Storage bucket can have a retention policy of any duration. Any insert, update, or patch operation on a bucket in the organization resource must have a retention policy duration that matches the constraint. Enforcement of this constraint is not retroactive. When a new organization policy is applied, the retention policy of existing buckets remains unchanged and valid.
 * Policy for Restrict which services may create resources without CMEK - This list constraint defines which services require Customer-Managed Encryption Keys (CMEK). Setting this constraint to Deny (i.e. deny resource creation without CMEK) requires that, for the specified services, newly created resources must be protected by a CMEK key.
 * Policy for Restrict which projects may supply KMS CryptoKeys for CMEK - Setting this constraint to Allow (i.e. only allow CMEK keys from these projects) ensures that CMEK keys from other projects cannot be used to protect newly created resources.
