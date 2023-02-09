@@ -177,6 +177,10 @@ GCP Security Checklist
 Default GCP Policies (2023) 
 ---
 
+| Policy | Default | Sane Setting| External Recco | 
+| ---   |  ---     | ---         | ---            |
+| Skip Default Network Creation | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-default-network-creation.html) |
+
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
 * Policy for [Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/shielded-vm) - requires that all new Compute Engine VM instances use Shielded disk images with Secure Boot, vTPM, and Integrity Monitoring options enabled. Secure Boot can be disabled after creation, if desired.
 * Policy for Shared Reservations Owner Projects
@@ -207,6 +211,7 @@ Default GCP Policies (2023)
 - **Policy for Restrict access on marketplace services** - This list constraint defines the set of services allowed for marketplace organizations - default is deny all 
 - Policy for Require VPC Connector (Cloud Functions) - This boolean constraint enforces setting a VPC Connector when deploying a Cloud Function. When this constraint is enforced, functions will be required to specify a [VPC Connector](https://cloud.google.com/vpc/docs/serverless-vpc-access). 
 - Policy for Require predefined policies for [VPC flow logs](https://cloud.google.com/vpc/docs/flow-logs) - By default VPC Flow logs may be configured with any settings in each subnet.
+- Policy for Require OS Login - By default, the OS Login feature is disabled on Compute Engine projects
  
 CIS GCP Policy Checklist
 ---
