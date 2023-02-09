@@ -59,7 +59,7 @@ Default GCP Policies (2023)
 | Require Enabled Services Allow List for Cross-Organization Move | Denied All | Denied All | |
 | GCP Resource Location Restriction | Allow All | Allow w/custom rule | |
 | GCP Detailed Audit Logging Mode | Not Enforced | Varies by compliance requirement | |
-| Enforce uniform bucket-level access | | | |
+| Enforce uniform bucket-level access | Not Enforced | Enforce | [Aqua](https://aquasecurity.github.io/tfsec/v1.6.2/checks/google/storage/enable-ubla/) |
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
@@ -98,7 +98,9 @@ Tags
 - Require Enabled Services Allow List for Cross-Organization Move
 - Google Cloud Platform Resource Location Restriction - constraint defines the set of locations where location-based GCP resources can be created. By default, resources can be created in any location.
 - Google Cloud Platform Detailed Audit Logging Mode - When Detailed Audit Logging Mode is enforced, both the request and response are included in Cloud Audit Logs. This Org Policy is highly encouraged in coordination with Bucket Lock when seeking compliances such as SEC Rule 17a-4(f), CFTC Rule 1.31(c)-(d), and FINRA Rule 4511(c). This policy is currently only supported in Cloud Storage.
-- - Enforcing uniform bucket-level access disables Access Control Lists (ACLs) for all Cloud Storage resources (buckets and objects) so that the access is granted exclusively through Cloud IAM service which is more efficient and secure. This type of access is also used to unify and simplify how you grant access to your Cloud Storage resources.  Once this policy is implemented, any new bucket created inside your GCP organization should have uniform bucket-level access enabled, and no existing buckets within the organization can disable uniform bucket-level access.
+- Enforce uniform bucket-level access - Enforcing uniform bucket-level access disables Access Control Lists (ACLs) for all Cloud Storage resources (buckets and objects) so that the access is granted exclusively through Cloud IAM service which is more efficient and secure. This type of access is also used to unify and simplify how you grant access to your Cloud Storage resources.  Once this policy is implemented, any new bucket created inside your GCP organization should have uniform bucket-level access enabled, and no existing buckets within the organization can disable uniform bucket-level access. Uniform bucket-level access disables the evaluation of ACLs assigned to Cloud Storage objects in the bucket. Consequently, only IAM policies grant access to objects in these buckets.  Enabling uniform bucket-level access guarantees that if a Storage bucket is not publicly accessible, no object in the bucket is publicly accessible either. ACLs are difficult to manage and often lead to incorrect/unintended configurations.
+
+
 
 
 ---
