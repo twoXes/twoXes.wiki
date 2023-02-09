@@ -26,13 +26,13 @@ Default GCP Policies (2023)
 | ---   |  ---     | ---         | ---            |
 | Skip Default Network Creation | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-default-network-creation.html) |
 | Shielded VM's | Not Enforced | Varies | | 
-| Shared Reservations Owner Projects | Denied All | | | 
+| Shared Reservations Owner Projects | Deny All | | | 
 | Sets the internal DNS setting for new projects to Zonal DNS Only | Not Enforced | | |
 | Retention policy duration in seconds | Any Duration | | | 
-| Restrict which services may create resources without CMEK | Allowed All | | | 
-| Restrict which projects may supply KMS CryptoKeys for CMEK | Allowed All |||
-| Restrict which KMS CryptoKey types may be created | all keytypes allowed | ||
-| Restrict VPN Peer IPs | Allowed All | Allow w/ custom | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.) |
+| Restrict which services may create resources without CMEK | Allow All | | | 
+| Restrict which projects may supply KMS CryptoKeys for CMEK | Allow All |||
+| Restrict which KMS CryptoKey types may be created | all key types allowed | ||
+| Restrict VPN Peer IPs | Allow All | Allow w/ custom | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.) |
 | Restrict VPC peering usage | Allow All | Allow w/custom |[TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)|
 | Restrict VM IP Forwarding | Allow All | Allow w/custom | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/enable-ip-forwarding-restriction-policy.html)|
 | Restrict Shared VPC Subnetworks | Allow All | Allow w/custom |  [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-shared-vps-subnetworks.html) | 
