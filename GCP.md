@@ -188,7 +188,7 @@ Default GCP Policies (2023)
 | Restrict which projects may supply KMS CryptoKeys for CMEK | Allowed All |||
 | Restrict which KMS CryptoKey types may be created | all keytypes allowed | ||
 | Restrict VPN Peer IPs | Allowed All | Deny w/ custom | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.) |
-| Restrict VPC peering usage | Allow all | Deny w/custom |[TrendMicro] (https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)|
+| Restrict VPC peering usage | Allow all | Deny w/custom |[TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)|
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
