@@ -196,6 +196,8 @@ Default GCP Policies (2023)
 - Policy for Restrict resource query visibility - when enforced on an organization resource, defines the set of Google Cloud resources that are returned in list and search methods for users in the domain of the organization where this constraint is enforced. This can be used to limit what resources are visible in various parts of the Cloud Console
 - Policy for Restrict removal of Cross Project Service Account liens - when ENFORCED, prevents users from removing a Cross Project Service Account lien without organization-level permission. By default, any user with the permission to update liens can remove a Cross Project Service Account lien. 
 - **Policy for Restrict Public IP access on Cloud SQL instances** - restricts configuring Public IP on Cloud SQL instances where this constraint is set to True. This constraint is not retroactive, Cloud SQL instances with existing Public IP access will still work even after this constraint is enforced. *Ensure that "Restrict Public IP access on Cloud SQL instances" policy is enforced for your Google Cloud organizations. Due to strict security and compliance regulations, you can't allow GCP members to configure security-critical database instances with public IPs.*
+- Policy for Restrict Protocol Forwarding Based on type of IP Address 
+- Policy for Restrict [Partner Interconnect](https://cloud.google.com/network-connectivity/docs/interconnect/concepts/partner-overview) usage
  
 CIS GCP Policy Checklist
 ---
