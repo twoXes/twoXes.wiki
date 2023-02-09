@@ -77,7 +77,8 @@ Default GCP Policies (2023)
 | Disable service account key creation | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-service-account-key-creation.html) | 
 | Disable service account creation | Not Enforced | Choice | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/prevent-service-account-creation.html) | 
 | Disable Public Marketplace | Not Enforced | Enforce (unless needed) | | 
-| Disable Project Security Contacts | Not Enforced | Enforce (if you have folder + > security team | | 
+| Disable Project Security Contacts | Not Enforced | Enforce (if you have folder + > security team) | | 
+| Disable Private Service Connect for Consumers | Allow All | | |
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
