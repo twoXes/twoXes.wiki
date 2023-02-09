@@ -40,7 +40,21 @@ Default GCP Policies (2023)
 | Restrict Shared VPC Host Projects | | | |
 | Restrict Shared VPC Backend Services | | | | 
 | Restrict Resource Service Usage | | | |
-
+| Restrict resource query visibility | | | |
+| Restrict removal of Cross Project Service Account liens  | | | | 
+| Restrict Public IP access on Cloud SQL instances | | | |
+| Restrict Protocol Forwarding Based on type of IP Address | | | |
+| Restrict Partner Interconnect usage | | | |
+| Restrict Non-Confidential Computing | | | | 
+| Restrict non-compliant workloads for Cloud SQL instances | | | |
+| Restrict Load Balancer Creation Based on Load Balancer Types | | | |
+| Restrict Dedicated Interconnect usage | | | |
+| Restrict Cloud NAT usage | | | |
+| Restrict Authorized Networks on Cloud SQL instances | | | |
+| Restrict access on marketplace services | | | |
+| Require VPC Connector (Cloud Functions) | | | | 
+| Require predefined policies for VPC flow logs | | | | 
+| Require OS Login  | | | |
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
 * Policy for [Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/shielded-vm) - requires that all new Compute Engine VM instances use Shielded disk images with Secure Boot, vTPM, and Integrity Monitoring options enabled. Secure Boot can be disabled after creation, if desired. By default, Shielded VM features do not need to be enabled in order to create Compute Engine VM instances.
