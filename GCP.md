@@ -203,6 +203,7 @@ Default GCP Policies (2023)
 - Policy for Restrict Load Balancer Creation Based on Load Balancer Types - This list constraint defines the set of load balancer types which can be created for an organization, folder, or project. Every load balancer type to be allowed or denied must be listed explicitly. By default, creation of all types of load balancers is allowed.
 - **Policy for [Restrict Dedicated Interconnect usage](https://cloud.google.com/network-connectivity/docs/interconnect/how-to/restricting-usage)** - This list constraint defines the set of Compute Engine networks that are allowed to use Dedicated Interconnect. By default, networks are allowed to use any type of Interconnect.
 - Policy for Restrict [Cloud NAT usage](https://cloud.google.com/nat/docs/overview) - This list constraint defines the set of subnetworks that are allowed to use Cloud NAT. By default, all subnetworks are allowed to use Cloud NAT.
+- **Policy for Restrict Authorized Networks on Cloud SQL instances** - Deny IAM members to add authorized networks in order to provide access to your security-critical SQL database instances [source](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-authorized-networks.html)
  
 CIS GCP Policy Checklist
 ---
