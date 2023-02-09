@@ -62,6 +62,8 @@ Default GCP Policies (2023)
 | Enforce uniform bucket-level access | Not Enforced | Enforce | [Aqua](https://aquasecurity.github.io/tfsec/v1.6.2/checks/google/storage/enable-ubla/) |
 | Enforce Public Access Prevention | Not Enforced | Enforced (if fits use case)  | |
 | Enforce FIPS-compliant machine types | Not Enforced | Choice | | 
+| Enable settings required for compliance memory protection workloads | Not Enforced | | |
+| Domain restricted sharing | | | |
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
@@ -103,8 +105,8 @@ Tags
 - **Enforce uniform bucket-level access** - Enforcing uniform bucket-level access disables Access Control Lists (ACLs) for all Cloud Storage resources (buckets and objects) so that the access is granted exclusively through Cloud IAM service which is more efficient and secure. This type of access is also used to unify and simplify how you grant access to your Cloud Storage resources.  Once this policy is implemented, any new bucket created inside your GCP organization should have uniform bucket-level access enabled, and no existing buckets within the organization can disable uniform bucket-level access. Uniform bucket-level access disables the evaluation of ACLs assigned to Cloud Storage objects in the bucket. Consequently, only IAM policies grant access to objects in these buckets.  Enabling uniform bucket-level access guarantees that if a Storage bucket is not publicly accessible, no object in the bucket is publicly accessible either. ACLs are difficult to manage and often lead to incorrect/unintended configurations.
 - **Enforce Public Access Prevention** - Secure your Cloud Storage data from public exposure by enforcing public access prevention. This governance policy prevents existing and future resources from being accessed via the public internet by disabling and blocking ACLs and IAM permissions that grant access to allUsers and allAuthenticatedUsers. Enforce this policy on the entire organization (recommended), specific projects, or specific folders to ensure no data is publicly exposed. Use public access prevention if you know your data should never be exposed on the public internet [GCP Evaluation Problem](https://blog.lightspin.io/gcp-buckets-publicly-accessible) | use uniform buckets | 
 - Enforce [FIPS-compliant](https://cloud.google.com/security/compliance/fips-140-2-validated) machine types - disables creation of VM instance types that do not comply with FIPS requirements.
-
-
+- Enable settings required for compliance memory protection workloads - Do not configure or modify this policy. This constraint is automatically configured during Assured Workloads onboarding and is only intended for advanced regulatory control for Assured Workloads. 
+- Domain restricted sharing - By default, all user identities are allowed to be added to IAM policies | [terraform module](https://registry.terraform.io/modules/terraform-google-modules/org-policy/google/latest/submodules/domain_restricted_sharing)
 
 ---
 
