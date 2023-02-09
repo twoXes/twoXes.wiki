@@ -64,6 +64,12 @@ Default GCP Policies (2023)
 | Enforce FIPS-compliant machine types | Not Enforced | Choice | | 
 | Enable settings required for compliance memory protection workloads | Not Enforced | | |
 | Domain restricted sharing | Allow All | Restrict to your domain | [IoActive](https://ioactive.com/the-risk-of-cross-domain-sharing-with-google-cloud-iam-policies/) |
+| Domain restricted contacts | Allow All | Choice | |
+| Disable Workload Identity Cluster Creation | Not Enforced | Enforce if fits use case | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-workload-identity-cluster-creation.html) | 
+| Disable VPC Internal IPv6 usage | Not Enforced  | | | 
+| Disable VPC External IPv6 usage | Not Enforced | | | 
+| Disable VM serial port logging to Stackdriver | | | |
+| Disable VM serial port access | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-serial-port-access-support.html) |  
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
@@ -107,7 +113,12 @@ Tags
 - Enforce [FIPS-compliant](https://cloud.google.com/security/compliance/fips-140-2-validated) machine types - disables creation of VM instance types that do not comply with FIPS requirements.
 - Enable settings required for compliance memory protection workloads - Do not configure or modify this policy. This constraint is automatically configured during Assured Workloads onboarding and is only intended for advanced regulatory control for Assured Workloads. 
 - Domain restricted sharing - By default, all user identities are allowed to be added to IAM policies | [terraform module](https://registry.terraform.io/modules/terraform-google-modules/org-policy/google/latest/submodules/domain_restricted_sharing)
-
+- Domain restricted contacts - defines the set of domains that email addresses added to Essential Contacts can have. By default, email addresses with any domain can be added to Essential Contacts.
+- Disable Workload Identity Cluster Creation  - The applications running on GKE clusters must authenticate to use Google Cloud APIs such as the Compute APIs, Storage and Database APIs, or Machine Learning APIs. With Workload Identity feature, you can configure a Kubernetes service account to act as a Google service account in order to access Google Cloud APIs. This enables you to assign fine-grained identity and authorization for applications in your GKE cluster. From a security perspective, Workload Identity allows Google Kubernetes Engine (GKE) service to assert Kubernetes service account identities that can be authorized to access Google Cloud resources. Administrators who have taken actions to isolate GKE workloads from other Google Cloud resources, like disabling service account creation or disabling service account key creation, might also want to disable Workload Identity for GKE clusters. [trendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-workload-identity-cluster-creation.html)
+- Disable VPC Internal IPv6 usage - Disables the creation of or update to subnetworks with a stack_type of IPV4_IPV6 and ipv6_access_type of INTERNAL. By default, anyone with appropriate Cloud IAM permissions can create or update subnetworks with stack_type of IPV4_IPV6 in any projects, folders, and organizations. [GCP IPv6](https://www.tachyondynamics.com/2022/06/06/google-cloud-platform-gcp-and-new-ipv6-support/)
+- Disable VPC External IPv6 usage - 
+- Disable VM serial port logging to Stackdriver - 
+- Disable VM serial port access - By default, customers can enable serial port access for Compute Engine VMs on a per-VM or per-project basis using metadata attributes. When serial port access is enabled for a VM instance, clients can attempt to connect to that instance from any IP address and this allows anybody to access the instance if they know the user name, the SSH key, the project ID, and the instance name and zone. To prevent all virtual machine instances deployed within your GCP organization from having serial port access support, enforce "Disable VM Serial Port Access" organization policy. This constraint disables serial port access to Compute Engine VM instances belonging to the organization (including projects and folders) where the constraint is set to True, regardless of the metadata attributes configured for the instances.
 ---
 
 **Labels have been deprecated now that tags can be attached to billing. GCP recommends using tags in all cases.**
