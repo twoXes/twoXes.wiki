@@ -119,6 +119,8 @@ Tags
 - Disable VPC External IPv6 usage - 
 - Disable VM serial port logging to Stackdriver - 
 - Disable VM serial port access - By default, customers can enable serial port access for Compute Engine VMs on a per-VM or per-project basis using metadata attributes. When serial port access is enabled for a VM instance, clients can attempt to connect to that instance from any IP address and this allows anybody to access the instance if they know the user name, the SSH key, the project ID, and the instance name and zone. To prevent all virtual machine instances deployed within your GCP organization from having serial port access support, enforce "Disable VM Serial Port Access" organization policy. This constraint disables serial port access to Compute Engine VM instances belonging to the organization (including projects and folders) where the constraint is set to True, regardless of the metadata attributes configured for the instances.
+- - Disable VM [nested virtualization](https://cloud.google.com/compute/docs/instances/nested-virtualization/overview) - Disables hardware-accelerated nested virtualization for all Compute Engine VMs belonging to the organization, project, or folder where this constraint is set to True. By default, hardware-accelerated nested virtualization is allowed for all Compute Engine VMs running on Intel Haswell or newer CPU platforms. Nested virtualization lets you run virtual machine (VM) instances inside of other VMs so you can create your own virtualization environments
+
 ---
 
 **Labels have been deprecated now that tags can be attached to billing. GCP recommends using tags in all cases.**
