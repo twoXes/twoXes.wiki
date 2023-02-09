@@ -32,10 +32,10 @@ Default GCP Policies (2023)
 | Restrict which services may create resources without CMEK | Allow All | | | 
 | Restrict which projects may supply KMS CryptoKeys for CMEK | Allow All |||
 | Restrict which KMS CryptoKey types may be created | all key types allowed | ||
-| Restrict VPN Peer IPs | Allow All | Allow w/ custom | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.) |
-| Restrict VPC peering usage | Allow All | Allow w/custom |[TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)|
-| Restrict VM IP Forwarding | Allow All | Allow w/custom | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/enable-ip-forwarding-restriction-policy.html)|
-| Restrict Shared VPC Subnetworks | Allow All | Allow w/custom |  [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-shared-vps-subnetworks.html) | 
+| Restrict VPN Peer IPs | Allow All | Allow w/ custom rule | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.) |
+| Restrict VPC peering usage | Allow All | Allow w/custom rule |[TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)|
+| Restrict VM IP Forwarding | Allow All | Allow w/custom rule | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/enable-ip-forwarding-restriction-policy.html)|
+| Restrict Shared VPC Subnetworks | Allow All | Allow w/custom rule |  [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-shared-vps-subnetworks.html) | 
 | Restrict shared VPC project lien removal | Not Enforced | | | 
 | Restrict Shared VPC Host Projects | | | |
 | Restrict Shared VPC Backend Services | | | | 
@@ -50,8 +50,8 @@ Default GCP Policies (2023)
 | Restrict Load Balancer Creation Based on Load Balancer Types | | | |
 | Restrict Dedicated Interconnect usage | | | |
 | Restrict Cloud NAT usage | | | |
-| Restrict Authorized Networks on Cloud SQL instances | | | |
-| Restrict access on marketplace services | | | |
+| Restrict Authorized Networks on Cloud SQL instances | Allow All | Allow w/ custom rule | |
+| Restrict access on marketplace services | Deny All | Deny All | |
 | Require VPC Connector (Cloud Functions) | | | | 
 | Require predefined policies for VPC flow logs | | | | 
 | Require OS Login  | | | |
