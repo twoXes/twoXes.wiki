@@ -213,6 +213,13 @@ Tags
 - Allowed AWS accounts that can be configured for workload identity federation in Cloud IAM
 - Allow extending lifetime of OAuth 2.0 access tokens to up to 12 hours - By default, the maximum lifetime for these access tokens is 1 hour.
  
+[Terraform Google Provider](https://github.com/hashicorp/terraform-provider-google) 
+
+[Terraform Google Beta Provider](https://github.com/hashicorp/terraform-provider-google-beta) 
+
+[Terraform Org Policies](https://registry.terraform.io/modules/terraform-google-modules/org-policy/google/latest)
+
+
 
 
 ---
