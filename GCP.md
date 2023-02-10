@@ -93,6 +93,12 @@ Default GCP Policies (2023)
 | Disable Creation of Cloud Armor Security Policies | Not Enforced | | | 
 | Disable Cloud Logging for Cloud Healthcare API | Not Enforced | Enforce (unless relevant) | | 
 | Disable Cloud Deploy service labels | Not Enforced | | | 
+| Disable BigQuery Omni for Cloud Azure | Not Enforced | | | 
+| Disable BigQuery Omni for Cloud AWS | Not Enforced | | | 
+| Disable Automatic IAM Grants for Default Service Accounts | Not Enforced | ||
+| Disable Audit Logging exemption | Not Enforced   | | | 
+| Disable All IPv6 usage | Not Enforced | | |
+
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
 * Policy for [Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/shielded-vm) - requires that all new Compute Engine VM instances use Shielded disk images with Secure Boot, vTPM, and Integrity Monitoring options enabled. Secure Boot can be disabled after creation, if desired. By default, Shielded VM features do not need to be enabled in order to create Compute Engine VM instances.
@@ -162,8 +168,12 @@ Tags
 - Disable Creation of Cloud Armor Security Policies - By default, you can create Cloud Armor security policies in any organization, folder, or project 
 - Disable Cloud Logging for Cloud Healthcare API
 - Disable Cloud Deploy service labels - By default, labels identifying Cloud Deploy resources are added to deployed objects during release creation.
-
-
+- Disable BigQuery Omni for Cloud Azure
+- Disable BigQuery Omni for Cloud AWS
+- Disable Automatic IAM Grants for Default Service Accounts - when enforced, prevents the default App Engine and Compute Engine service accounts that are created in your projects from being automatically granted any IAM role on the project when the accounts are created. By default, these service accounts automatically receive the Editor role when they are created.
+- Disable Audit Logging exemption - 
+- Disable All IPv6 usage - when set to True, disables the creation of or update to any Google Compute Engine resources involved in IPv6 usage. By default, anyone with appropriate Cloud IAM permissions can create or update Google Compute Engine resources with IPv6 usage in any projects, folders, and organizations
+- 
 
 
 ---
