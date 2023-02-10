@@ -108,8 +108,10 @@ Default GCP Policies (2023)
 | Allowed VPC egress settings (Cloud Run) | Allow All | | | 
 | Allowed VPC Connector egress settings (Cloud Functions) | Allow All | | |
 | Allowed target types for jobs | Allow All | | | 
-
-
+| Allowed Sources for Importing Resources | Deny All | Deny All | | 
+| Allowed Integrations (Cloud Build) | Allow All | | |
+| Allowed ingress settings (Cloud Run) | Allow All | | |
+| Allowed ingress settings (Cloud Functions) | Allow All | | |
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
@@ -194,6 +196,11 @@ Tags
 - Allowed VPC Service Controls mode for Anthos Service Mesh Managed Control Planes - This constraint determines what VPC Service Controls modes can be set when provisioning a new Anthos Service Mesh Managed Control Plane. 
 - Allowed VPC egress settings (Cloud Run) -  defines the allowed VPC Connector egress settings for deployment of a Cloud Function. When this constraint is enforced, functions will be required to have VPC Connector egress settings that match one of the allowed values. By default, Cloud Functions can use any VPC Connector egress settings
 - Allowed target types for jobs - This list constraint defines the list of target types, such as App Engine HTTP, HTTP, or Pubsub, allowed for Cloud Scheduler jobs.
+- Allowed Sources for Importing Resources - defines the set of external Organizations from which resources can be imported, and denies all moves from all other Organizations. By default, resources cannot be moved between Organizations
+- Allowed Integrations (Cloud Build) - By default, Cloud Build processes all webhooks for projects that have at least one LIVE trigger.
+- Allowed ingress settings (Cloud Run) - By default, Cloud Run services can use any ingress settings.
+- Allowed ingress settings (Cloud Functions)
+ 
 ---
 
 **Labels have been deprecated now that tags can be attached to billing. GCP recommends using tags in all cases.**
