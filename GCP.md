@@ -87,8 +87,12 @@ Default GCP Policies (2023)
 | Disable Global Access to VM Serial Ports | Not Enforced | | |
 | Disable Enabling Identity-Aware Proxy (IAP) on regional resources | Not Enforced | | | 
 | Disable Enabling Identity-Aware Proxy (IAP) on global resources | Not Enforced | | | 
-
-
+| Disable diagnostic and administrative access pathways in Cloud SQL to meet compliance requirements | Not Enforced | | |
+| Disable diagnostic administrative access pathways in GKE | Not Enforced | | | 
+| Disable Creation of global self-managed SSL Certificates | Not Enforced | | |
+| Disable Creation of Cloud Armor Security Policies | Not Enforced | | | 
+| Disable Cloud Logging for Cloud Healthcare API | Not Enforced | Enforce (unless relevant) | | 
+| Disable Cloud Deploy service labels | Not Enforced | | | 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
 * Policy for [Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/shielded-vm) - requires that all new Compute Engine VM instances use Shielded disk images with Secure Boot, vTPM, and Integrity Monitoring options enabled. Secure Boot can be disabled after creation, if desired. By default, Shielded VM features do not need to be enabled in order to create Compute Engine VM instances.
@@ -152,6 +156,15 @@ Tags
 - Disable Global Access to VM Serial Ports - By default, customers can enable serial port access for Compute Engine VMs on a per-VM or per-project basis using metadata attributes.
 - Disable Enabling Identity-Aware Proxy (IAP) on regional resources -  By default, enabling IAP on regional resources is allowed.
 - Disable Enabling Identity-Aware Proxy (IAP) on global resources  - By default, enabling IAP on global resources is allowed.
+- Disable diagnostic and administrative access pathways in Cloud SQL to meet compliance requirements - 
+- Disable diagnostic administrative access pathways in GKE
+- Disable Creation of global self-managed SSL Certificates - By default, you can create global self-managed SSL Certificates in any organization, folder, or project
+- Disable Creation of Cloud Armor Security Policies - By default, you can create Cloud Armor security policies in any organization, folder, or project 
+- Disable Cloud Logging for Cloud Healthcare API
+- Disable Cloud Deploy service labels - By default, labels identifying Cloud Deploy resources are added to deployed objects during release creation.
+
+
+
 
 ---
 
