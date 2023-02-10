@@ -81,8 +81,13 @@ Default GCP Policies (2023)
 | Disable Private Service Connect for Consumers | Allow All | | |
 | Disable Internet Network Endpoint Groups | Not Enforced | | | 
 | Disable Instance Data Access APIs | Not Enforced | | |
-| 
- 
+| Disable Hybrid Cloud IPv6 usage | Not Enforced | | |
+| Disable Guest Attributes of Compute Engine metadata | | | | 
+| Disable Global Load Balancing | Not Enforced | | | 
+| Disable Global Access to VM Serial Ports | Not Enforced | | |
+| Disable Enabling Identity-Aware Proxy (IAP) on regional resources | Not Enforced | | | 
+| Disable Enabling Identity-Aware Proxy (IAP) on global resources | Not Enforced | | | 
+
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
@@ -141,6 +146,12 @@ Tags
 - Disable Private Service Connect for Consumers - 
 - Disable Internet Network Endpoint Groups - By default, any user with appropriate IAM permissions can create Internet NEGs in any project.
 - Disable Instance Data Access APIs - Do not configure or modify this policy. This constraint is automatically configured during Assured Workloads onboarding and is only intended for advanced regulatory control for Assured Workloads.
+- Disable Hybrid Cloud IPv6 usage -  By default, anyone with appropriate Cloud IAM permissions can create or update hybrid cloud resources with stack_type of IPV4_IPV6 in any projects, folders and organizations.
+- Disable Guest Attributes of Compute Engine metadata - By default, the Compute Engine API can be used to access Compute Engine VM guest attributes.
+- Disable Global Load Balancing - When enforced, only regional load balancing products without global dependencies can be created. By default, creation of global load balancing is allowed.
+- Disable Global Access to VM Serial Ports - By default, customers can enable serial port access for Compute Engine VMs on a per-VM or per-project basis using metadata attributes.
+- Disable Enabling Identity-Aware Proxy (IAP) on regional resources -  By default, enabling IAP on regional resources is allowed.
+- Disable Enabling Identity-Aware Proxy (IAP) on global resources  - By default, enabling IAP on global resources is allowed.
 
 ---
 
