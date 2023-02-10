@@ -98,6 +98,18 @@ Default GCP Policies (2023)
 | Disable Automatic IAM Grants for Default Service Accounts | Not Enforced | ||
 | Disable Audit Logging exemption | Not Enforced   | | | 
 | Disable All IPv6 usage | Not Enforced | | |
+| Define trusted image projects | Not Enforced | | | 
+| Define allowed external IPs for VM instances | Allow All | | | 
+| Datastream - Block Public Connectivity Methods | Not Enforced | | | 
+| Compute Storage resource use restrictions (Compute Engine disks, images, and snapshots) | Allow All | | |
+| Cloud Storage - restrict authentication types | Allow All | | | 
+| Allowed Worker Pools (Cloud Build) | Allow All | | |
+| Allowed VPC Service Controls mode for Anthos Service Mesh Managed Control Planes | Allow All | | |
+| Allowed VPC egress settings (Cloud Run) | Allow All | | | 
+| Allowed VPC Connector egress settings (Cloud Functions) | Allow All | | |
+| Allowed target types for jobs | Allow All | | | 
+
+
 
 
 *  **Skip default network creation** - skips the creation of the default network and related resources during Google Cloud Platform Project resource creation; *The default VPC comes with a predefined network configuration that automatically generates a set of over-permissive, insecure firewall rules, that are not included in the audit logging. A default VPC might be suitable for getting started quickly with your GCP project, however, when you deploy complex, production applications that use multi-tier architectures, you may need to keep parts of your network private or to customize the network model yourself, therefore it is strongly recommended to enforce using non-default VPC networks.*
@@ -173,9 +185,15 @@ Tags
 - Disable Automatic IAM Grants for Default Service Accounts - when enforced, prevents the default App Engine and Compute Engine service accounts that are created in your projects from being automatically granted any IAM role on the project when the accounts are created. By default, these service accounts automatically receive the Editor role when they are created.
 - Disable Audit Logging exemption - 
 - Disable All IPv6 usage - when set to True, disables the creation of or update to any Google Compute Engine resources involved in IPv6 usage. By default, anyone with appropriate Cloud IAM permissions can create or update Google Compute Engine resources with IPv6 usage in any projects, folders, and organizations
-- 
-
-
+-  Define trusted image projects - By default, instances can be created from images in any project that shares images publicly or explicitly with the user
+- Define allowed external IPs for VM instances - By default, all VM instances are allowed to use external IP addresses. 
+- Datastream  Block Public Connectivity Methods - By default, Datastream connection profiles can be created with public or private connectivity methods.
+- Compute Storage resource use restrictions (Compute Engine disks, images, and snapshots) - By default, anyone with appropriate Cloud IAM permissions can access Compute Engine resources. When using this constraint, users must have Cloud IAM permissions, and they must not be restricted by the constraint to access the resource.
+- Cloud Storage: restrict authentication types - The constraint defines the set of authentication types that would be restricted from accessing any storage resources under the organization in Cloud Storage.
+- Allowed Worker Pools (Cloud Build) - When this constraint is enforced, builds will be required to build in a Worker Pool that matches one of the allowed values. By default, Cloud Build can use any Worker Pool.
+- Allowed VPC Service Controls mode for Anthos Service Mesh Managed Control Planes - This constraint determines what VPC Service Controls modes can be set when provisioning a new Anthos Service Mesh Managed Control Plane. 
+- Allowed VPC egress settings (Cloud Run) -  defines the allowed VPC Connector egress settings for deployment of a Cloud Function. When this constraint is enforced, functions will be required to have VPC Connector egress settings that match one of the allowed values. By default, Cloud Functions can use any VPC Connector egress settings
+- Allowed target types for jobs - This list constraint defines the list of target types, such as App Engine HTTP, HTTP, or Pubsub, allowed for Cloud Scheduler jobs.
 ---
 
 **Labels have been deprecated now that tags can be attached to billing. GCP recommends using tags in all cases.**
