@@ -26,7 +26,7 @@ Default GCP Policies (2023)
 | ---   |  ---     | ---         | ---            |
 | Skip Default Network Creation | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-default-network-creation.html) |
 | Shielded VM's | Not Enforced | Varies | | 
-| Shared Reservations Owner Projects | Deny All | | | 
+| Shared Reservations Owner Projects | Deny All | Allow by list | | 
 | Sets the internal DNS setting for new projects to Zonal DNS Only | Not Enforced | | |
 | Retention policy duration in seconds | Any Duration | | | 
 | Restrict which services may create resources without CMEK | Allow All | | | 
@@ -126,6 +126,7 @@ Default GCP Policies (2023)
 - **Policy for [Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/shielded-vm)** - requires that all new Compute Engine VM instances use Shielded disk images with Secure Boot, vTPM, and Integrity Monitoring options enabled. Secure Boot can be disabled after creation, if desired. 
     * Shielded VM instances run firmware which is signed and verified using Google's Certificate Authority, ensuring that the instance's firmware is unmodified and establishing the [root of trust](https://uefi.org/sites/default/files/resources/UEFI%20RoT%20white%20paper_Final%208%208%2016%20%28003%29.pdf) for Secure Boot.
 * **Policy for Shared Reservations Owner Projects** - A shared reservation is similar to a local reservation, except that instead of being consumable by only owner projects, they can be consumed by other Compute Engine projects in the resource hierarchy. 
+    * This list constraint defines the set of projects that are allowed to create and own shared reservations in the org
 * Policy for Sets the internal DNS setting for new projects to Zonal DNS Only - By default, this constraint is set to `False` and newly created projects will be using the default DNS type.
 * Policy for Retention policy duration in seconds - By default, if no organization policy is specified, a Cloud Storage bucket can have a retention policy of any duration. Any insert, update, or patch operation on a bucket in the organization resource must have a retention policy duration that matches the constraint. Enforcement of this constraint is not retroactive. When a new organization policy is applied, the retention policy of existing buckets remains unchanged and valid.
 * Policy for Restrict which services may create resources without CMEK - This list constraint defines which services require Customer-Managed Encryption Keys (CMEK). Setting this constraint to Deny (i.e. deny resource creation without CMEK) requires that, for the specified services, newly created resources must be protected by a CMEK key.
