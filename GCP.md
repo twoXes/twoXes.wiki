@@ -31,30 +31,29 @@ Default GCP Policies (2023)
 | Retention policy duration in seconds | Any Duration | | | 
 | Restrict which services may create resources without CMEK | Allow All | | | 
 | Restrict which projects may supply KMS CryptoKeys for CMEK | Allow All |||
-| Restrict which KMS CryptoKey types may be created | all key types allowed | ||
+| Restrict which KMS CryptoKey types may be created | ALlow All | ||
 | Restrict VPN Peer IPs | Allow All | Allow w/ custom rule | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpn-peer-ips.html#:~:text=By%20default%2C%20any%20IP%20address,meet%20security%20and%20compliance%20requirements.) |
 | Restrict VPC peering usage | Allow All | Allow w/custom rule |[TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-vpc-peering-usage.html#:~:text=With%20%22Restrict%20VPC%20Peering%20Usage,and%20comply%20with%20internal%20regulations.)|
 | Restrict VM IP Forwarding | Allow All | Allow w/custom rule | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/enable-ip-forwarding-restriction-policy.html)|
 | Restrict Shared VPC Subnetworks | Allow All | Allow w/custom rule |  [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-shared-vps-subnetworks.html) | 
 | Restrict shared VPC project lien removal | Not Enforced | | | 
-| Restrict Shared VPC Host Projects | | | |
-| Restrict Shared VPC Backend Services | | | | 
-| Restrict Resource Service Usage | | | |
-| Restrict resource query visibility | | | |
-| Restrict removal of Cross Project Service Account liens  | | | | 
-| Restrict Public IP access on Cloud SQL instances | | | |
-| Restrict Protocol Forwarding Based on type of IP Address | | | |
-| Restrict Partner Interconnect usage | | | |
-| Restrict Non-Confidential Computing | | | | 
-| Restrict non-compliant workloads for Cloud SQL instances | | | |
-| Restrict Load Balancer Creation Based on Load Balancer Types | | | |
-| Restrict Dedicated Interconnect usage | | | |
-| Restrict Cloud NAT usage | | | |
+| Restrict Shared VPC Host Projects | Allow All | | |
+| Restrict Shared VPC Backend Services | Allow All | | | 
+| Restrict Resource Service Usage | Allow All | | |
+| Restrict removal of Cross Project Service Account liens  | Not Enforced | | | 
+| Restrict Public IP access on Cloud SQL instances | Not Enforced | | |
+| Restrict Protocol Forwarding Based on type of IP Address | Allow All | | |
+| Restrict Partner Interconnect usage | Deny All | | |
+| Restrict Non-Confidential Computing | Allow All | | | 
+| Restrict non-compliant workloads for Cloud SQL instances | Not Enforced | | |
+| Restrict Load Balancer Creation Based on Load Balancer Types | Allow All | | |
+| Restrict Dedicated Interconnect usage | Allow All | | |
+| Restrict Cloud NAT usage | Allow All | | |
 | Restrict Authorized Networks on Cloud SQL instances | Allow All | Allow w/ custom rule | |
 | Restrict access on marketplace services | Deny All | Deny All | |
-| Require VPC Connector (Cloud Functions) | | | | 
-| Require predefined policies for VPC flow logs | | | | 
-| Require OS Login  | | | |
+| Require VPC Connector (Cloud Functions) | Not Enforced | | | 
+| Require predefined policies for VPC flow logs | Allow All | | | 
+| Require OS Login  | Not Enforced | | |
 | Require Firestore Service Agent for import/export | Not Enforced | | |
 | Require Enabled Services Allow List for Cross-Organization Move | Denied All | Denied All | |
 | GCP Resource Location Restriction | Allow All | Allow w/custom rule | |
@@ -68,7 +67,7 @@ Default GCP Policies (2023)
 | Disable Workload Identity Cluster Creation | Not Enforced | Enforce if fits use case | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-workload-identity-cluster-creation.html) | 
 | Disable VPC Internal IPv6 usage | Not Enforced  | | | 
 | Disable VPC External IPv6 usage | Not Enforced | | | 
-| Disable VM serial port logging to Stackdriver | | | |
+| Disable VM serial port logging to Stackdriver | Not Enforced | | |
 | Disable VM serial port access | Not Enforced | Enforced | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-serial-port-access-support.html) |  
 | Disable VM nested virtualization | Not Enforced | Choice | | 
 | Disable SSH in browser | Not Enforced | Choice | | 
@@ -82,7 +81,7 @@ Default GCP Policies (2023)
 | Disable Internet Network Endpoint Groups | Not Enforced | | | 
 | Disable Instance Data Access APIs | Not Enforced | | |
 | Disable Hybrid Cloud IPv6 usage | Not Enforced | | |
-| Disable Guest Attributes of Compute Engine metadata | | | | 
+| Disable Guest Attributes of Compute Engine metadata | Not Enforced | | | 
 | Disable Global Load Balancing | Not Enforced | | | 
 | Disable Global Access to VM Serial Ports | Not Enforced | | |
 | Disable Enabling Identity-Aware Proxy (IAP) on regional resources | Not Enforced | | | 
