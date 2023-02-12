@@ -142,12 +142,21 @@ Virtual Machines
 Terraform
 ---
 
+Terraform can guarantee a one-to-one mapping when it creates objects and records their identities in the state.
+
+By default, Terraform stores state locally in a file named terraform.tfstate. When working with Terraform in a team, use of a local file makes Terraform usage complicated because each user must make sure they always have the latest state data before running Terraform and make sure that nobody else runs Terraform at the same time.
+
+With **[remote state](https://developer.hashicorp.com/terraform/language/state/remote)**, Terraform writes the state data to a remote data store, which can then be shared between all members of a team.
+
+Remote state is implemented by a [backend](https://developer.hashicorp.com/terraform/language/settings/backends/configuration)
+
 A terraform module is a collection of config files in a dedicated directory. Modules are both .tf files stacked together and a way of extending Terraform configs with existing parts of reusable code. 
 
 A typical module has 
 * main.tf
 * outputs.tf 
 * variables.tf 
+
 
 [Terraform Google Org Policy](https://github.com/terraform-google-modules/terraform-google-org-policy) allows for org policies to be set at root level and then disabled on projects + folders in code. 
 
