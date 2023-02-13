@@ -218,8 +218,13 @@ Tags
 - Disable Creation of Cloud Armor Security Policies - By default, you can create Cloud Armor security policies in any organization, folder, or project 
 - Disable Cloud Logging for Cloud Healthcare API
 - Disable Cloud Deploy service labels - By default, labels identifying Cloud Deploy resources are added to deployed objects during release creation.
-- Disable BigQuery Omni for Cloud Azure
-- Disable BigQuery Omni for Cloud AWS
+- Disable [BigQuery Omni](https://cloud.google.com/bigquery/docs/omni-introduction) for Cloud Azure - run [BigQuery](https://cloud.google.com/bigquery/docs/introduction) analytics on data stored in Azure Blog Storage
+- Disable [BigQuery Omni](https://cloud.google.com/bigquery/docs/omni-introduction) for Cloud AWS - run [BigQuery]
+(https://cloud.google.com/bigquery/docs/introduction) analytics on data stored in Amazon Simple Storage Service (Amazon S3)
+    * Many organizations store data in multiple public clouds. Often, this data ends up being siloed, because it's hard to get insights across all of the data. You want to be able to analyze the data with a multi-cloud data tool that is inexpensive, fast, and does not create additional overhead of decentralized data governance. By using BigQuery Omni, we reduce these frictions with a unified interface.
+![image](https://user-images.githubusercontent.com/64801585/218509107-30feb9da-69f0-4244-9440-f00ab9d2a232.png)
+![image](https://user-images.githubusercontent.com/64801585/218509133-17029f16-674c-4387-86be-1f41e6f08873.png)
+
 - Disable Automatic IAM Grants for Default Service Accounts - when enforced, prevents the default App Engine and Compute Engine service accounts that are created in your projects from being automatically granted any IAM role on the project when the accounts are created. By default, these service accounts automatically receive the Editor role when they are created.
 - Disable Audit Logging exemption - 
 - Disable All IPv6 usage - when set to True, disables the creation of or update to any Google Compute Engine resources involved in IPv6 usage. By default, anyone with appropriate Cloud IAM permissions can create or update Google Compute Engine resources with IPv6 usage in any projects, folders, and organizations
