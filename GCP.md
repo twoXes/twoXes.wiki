@@ -221,9 +221,10 @@ Tags
    * ACLs are difficult to manage and often lead to incorrect/unintended configurations.
    * Once this policy is implemented, any new bucket created inside your GCP organization should have uniform bucket-level access enabled, and no existing buckets within the organization can disable uniform bucket-level access.  
 - **Enforce Public Access Prevention** - Secure your Cloud Storage data from public exposure by enforcing public access prevention. This governance policy prevents existing and future resources from being accessed via the public internet by disabling and blocking ACLs and IAM permissions that grant access to allUsers and allAuthenticatedUsers. 
-    * Enforce this policy on the entire organization (recommended), specific projects, or specific folders to ensure no data is publicly exposed. Use public access prevention if you know your data should never be exposed on the public internet 
-    * [GCP Evaluation Problem](https://blog.lightspin.io/gcp-buckets-publicly-accessible) - 
-- Enforce [FIPS-compliant](https://cloud.google.com/security/compliance/fips-140-2-validated) machine types - disables creation of VM instance types that do not comply with FIPS requirements.
+    * Enforce this policy on the entire organization (recommended), specific projects, or specific folders to ensure no data is publicly exposed. 
+    * Use public access prevention if you know your data should never be exposed on the public internet 
+    * GCPs public access evaluation mechanism is [not perfect](https://blog.lightspin.io/gcp-buckets-publicly-accessible)
+- **Enforce [FIPS-compliant](https://cloud.google.com/security/compliance/fips-140-2-validated) machine types** - disables creation of VM instance types that do not comply with [FIPS requirements](https://www.wolfssl.com/license/fips/?gclid=CjwKCAiA3KefBhByEiwAi2LDHLdIJPRnXKOOgLCrCQub-MHLXxkDDeqO0HwjffJ5mgm0NfOaFVd_ihoCs8AQAvD_BwE).
 - Enable settings required for compliance memory protection workloads - Do not configure or modify this policy. This constraint is automatically configured during Assured Workloads onboarding and is only intended for advanced regulatory control for Assured Workloads. 
 - Domain restricted sharing - By default, all user identities are allowed to be added to IAM policies | [terraform module](https://registry.terraform.io/modules/terraform-google-modules/org-policy/google/latest/submodules/domain_restricted_sharing)
 - Domain restricted contacts - defines the set of domains that email addresses added to Essential Contacts can have. By default, email addresses with any domain can be added to Essential Contacts.
