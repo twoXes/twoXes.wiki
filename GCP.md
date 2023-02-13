@@ -183,7 +183,17 @@ Default GCP Policies (2023)
 - **Policy for Restrict [Partner Interconnect](https://cloud.google.com/network-connectivity/docs/interconnect/concepts/partner-overview) usage** - defines the set of Compute Engine networks that are allowed to use Partner Interconnect. By default, networks are allowed to use any type of Interconnect. 
 - **Policy for Restrict Non-Confidential Computing** - By default, new resources are not required to use Confidential Computing. While this list constraint is enforced, Confidential Computing cannot be disabled throughout the lifecycle of the resource. 
 - Policy for Restrict non-compliant workloads for Cloud SQL instances 
-- Policy for Restrict Load Balancer Creation Based on Load Balancer Types - This list constraint defines the set of load balancer types which can be created for an organization, folder, or project. Every load balancer type to be allowed or denied must be listed explicitly. By default, creation of all types of load balancers is allowed.
+- Policy for [Restrict Load Balancer Creation](https://cloud.google.com/load-balancing/docs/org-policy-constraints) Based on Load Balancer Types - This list constraint defines the set of load balancer types which can be created for an organization, folder, or project. Every load balancer type to be allowed or denied must be listed explicitly. By default, creation of all types of load balancers is allowed.
+    * Load Balancer Types 
+      * INTERNAL_TCP_UDP for the internal TCP/UDP load balancer
+      * INTERNAL_HTTP_HTTPS for the internal HTTP(S) load balancer
+      * EXTERNAL_NETWORK_TCP_UDP for the network load balancer
+      * EXTERNAL_TCP_PROXY for the external TCP proxy load balancer
+      * EXTERNAL_SSL_PROXY for the external SSL proxy load balancer
+      * EXTERNAL_HTTP_HTTPS for the global external HTTP(S) load balancer (classic)
+      * EXTERNAL_MANAGED_HTTP_HTTPS for the regional external HTTP(S) load balancer
+      * REGIONAL_INTERNAL_MANAGED_TCP_PROXY for the internal regional TCP proxy load balancer
+      * GLOBAL_EXTERNAL_MANAGED_HTTP_HTTPS for the global external HTTP(S) load balancer
 - **Policy for [Restrict Dedicated Interconnect usage](https://cloud.google.com/network-connectivity/docs/interconnect/how-to/restricting-usage)** - This list constraint defines the set of Compute Engine networks that are allowed to use Dedicated Interconnect. By default, networks are allowed to use any type of Interconnect.
 - Policy for Restrict [Cloud NAT usage](https://cloud.google.com/nat/docs/overview) - This list constraint defines the set of subnetworks that are allowed to use Cloud NAT. By default, all subnetworks are allowed to use Cloud NAT.
 - **Policy for Restrict Authorized Networks on Cloud SQL instances** - Deny IAM members to add authorized networks in order to provide access to your security-critical SQL database instances [source](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/restrict-authorized-networks.html)
