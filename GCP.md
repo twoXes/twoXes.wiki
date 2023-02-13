@@ -144,7 +144,7 @@ Default GCP Policies (2023)
        * VM_NAME: the name of the VM. For zonal DNS, this value must be unique within the zone but can be repeated across zones. For global DNS, the VM name must be unique across the project.
        * ZONE: the zone where your instance is located.
        * PROJECT_ID: the project to which the VM belongs.
-* **Policy for [Retention policy duration](https://cloud.google.com/storage/docs/bucket-lock) in seconds**
+* **Policy for [Retention policy duration](https://cloud.google.com/storage/docs/bucket-lock) in seconds** - This list constraint defines the set of durations for retention policies that can be set on Cloud Storage buckets.
     * If a bucket does not have a retention policy, you can delete or replace objects in the bucket at any time. 
     *  If a bucket has a retention policy, objects in the bucket can only be deleted or replaced once their age is greater than the retention period. Placing a retention policy on a bucket ensures that all current and future objects in the bucket cannot be deleted or replaced until they reach the age you define in the retention policy.
     * A retention policy retroactively applies to existing objects in the bucket as well as new objects added to the bucket.
