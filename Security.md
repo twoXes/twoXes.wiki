@@ -129,7 +129,7 @@ Shift-Left(Security as Code)
 Cloud Keys
 --- 
 
-[GCP Secrets Manager])https://cloud.google.com/secret-manager)
+[GCP Secrets Manager](https://cloud.google.com/secret-manager)
 
 Application Authentication 
 ---
