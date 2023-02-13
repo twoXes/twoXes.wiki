@@ -200,6 +200,7 @@ Default GCP Policies (2023)
 - **Policy for Restrict access on marketplace services** - This list constraint defines the set of services allowed for marketplace organizations - default is deny all 
 - Policy for Require VPC Connector (Cloud Functions) - This boolean constraint enforces setting a VPC Connector when deploying a Cloud Function. When this constraint is enforced, functions will be required to specify a [VPC Connector](https://cloud.google.com/vpc/docs/serverless-vpc-access). 
 - Policy for Require predefined policies for [VPC flow logs](https://cloud.google.com/vpc/docs/flow-logs) - By default VPC Flow logs may be configured with any settings in each subnet.
+     * VPC Flow Logs record a sample of network flows sent from and received by VM instances, including instances used as [Google Kubernetes Engine nodes](https://cloud.google.com/kubernetes-engine/docs). These logs can be used for network monitoring, forensics, real-time security analysis, and expense optimization.
 - Policy for Require OS Login - By default, the OS Login feature is disabled on Compute Engine projects
 - Require Firestore Service Agent for import/export - By default, Firestore imports and exports may use the App Engine service account. 
 Tags
