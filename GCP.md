@@ -144,8 +144,13 @@ Default GCP Policies (2023)
        * VM_NAME: the name of the VM. For zonal DNS, this value must be unique within the zone but can be repeated across zones. For global DNS, the VM name must be unique across the project.
        * ZONE: the zone where your instance is located.
        * PROJECT_ID: the project to which the VM belongs.
-
-* Policy for Retention policy duration in seconds - By default, if no organization policy is specified, a Cloud Storage bucket can have a retention policy of any duration. Any insert, update, or patch operation on a bucket in the organization resource must have a retention policy duration that matches the constraint. Enforcement of this constraint is not retroactive. When a new organization policy is applied, the retention policy of existing buckets remains unchanged and valid.
+* **Policy for [Retention policy duration](https://cloud.google.com/storage/docs/bucket-lock) in seconds**
+    * If a bucket does not have a retention policy, you can delete or replace objects in the bucket at any time. 
+    *  If a bucket has a retention policy, objects in the bucket can only be deleted or replaced once their age is greater than the retention period. Placing a retention policy on a bucket ensures that all current and future objects in the bucket cannot be deleted or replaced until they reach the age you define in the retention policy.
+    * A retention policy retroactively applies to existing objects in the bucket as well as new objects added to the bucket.
+    * Unless the [retention policy is locked](https://cloud.google.com/storage/docs/bucket-lock#policy-locks), you can increase, decrease, or remove the retention policy from a bucket
+    * You can use the retention policy constraint in your organization policies to require that retention policies with specific retention periods be included as part of creating a new bucket or as part of adding/updating the retention policy on an existing bucket.
+    * By default, if no organization policy is specified, a Cloud Storage bucket can have a retention policy of any duration. Any insert, update, or patch operation on a bucket in the organization resource must have a retention policy duration that matches the constraint. 
 * Policy for Restrict which services may create resources without CMEK - This list constraint defines which services require Customer-Managed Encryption Keys (CMEK). Setting this constraint to Deny (i.e. deny resource creation without CMEK) requires that, for the specified services, newly created resources must be protected by a CMEK key.
 * Policy for Restrict which projects may supply KMS CryptoKeys for CMEK - Setting this constraint to Allow (i.e. only allow CMEK keys from these projects) ensures that CMEK keys from other projects cannot be used to protect newly created resources.
 * Policy for Restrict which KMS CryptoKey types may be created.
