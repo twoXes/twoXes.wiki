@@ -132,7 +132,12 @@ Default GCP Policies (2023)
     * With reservations, 95% of VMs start in less than 120 seconds.
     * Regardless of how much you use your reserved resources, the reservation prevents anyone else from using your reserved resources.
     * Because a reservation occupies resources as much as unreserved running VMs, reserved resources are charged at the same on-demand rates as running VMs, including any applicable discounts.
-* **Policy for Sets the internal DNS setting for new projects to [Zonal DNS](https://cloud.google.com/compute/docs/internal-dns#instance-fully-qualified-domain-names) Only** - By default, this constraint is set to `False` and newly created projects will be using the default DNS type.
+* **Policy for Sets the internal DNS setting for new projects to [Zonal DNS](https://cloud.google.com/compute/docs/internal-dns#instance-fully-qualified-domain-names) Only** 
+    * Google strongly recommends using zonal DNS because it offers higher reliability guarantees by isolating failures in the DNS registration to individual zones
+    * VM names must be unique within each zone. But with zonal DNS you can reuse VM names across zones. For example, you can have several VMs named instance-1 as long as the VMs are in different zones.
+    * Zonal DNS is default for all organizations/standalone projects enabling Compute Engine API after September 06, 2018.
+    * Global DNS (default before 2018) VM names had be unique across the project with VM names not be reused within the project.
+    * By default, this constraint is set to `False` and newly created projects will be using the default DNS type.
 * Policy for Retention policy duration in seconds - By default, if no organization policy is specified, a Cloud Storage bucket can have a retention policy of any duration. Any insert, update, or patch operation on a bucket in the organization resource must have a retention policy duration that matches the constraint. Enforcement of this constraint is not retroactive. When a new organization policy is applied, the retention policy of existing buckets remains unchanged and valid.
 * Policy for Restrict which services may create resources without CMEK - This list constraint defines which services require Customer-Managed Encryption Keys (CMEK). Setting this constraint to Deny (i.e. deny resource creation without CMEK) requires that, for the specified services, newly created resources must be protected by a CMEK key.
 * Policy for Restrict which projects may supply KMS CryptoKeys for CMEK - Setting this constraint to Allow (i.e. only allow CMEK keys from these projects) ensures that CMEK keys from other projects cannot be used to protect newly created resources.
