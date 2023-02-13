@@ -92,8 +92,8 @@ Default GCP Policies (2023)
 | Disable Creation of Cloud Armor Security Policies | Not Enforced | | | 
 | Disable Cloud Logging for Cloud Healthcare API | Not Enforced | Enforce (unless relevant) | | 
 | Disable Cloud Deploy service labels | Not Enforced | | | 
-| Disable BigQuery Omni for Cloud Azure | Not Enforced | | | 
-| Disable BigQuery Omni for Cloud AWS | Not Enforced | | | 
+| Disable BigQuery Omni for Cloud Azure | Not Enforced | Enforce unless service used | | 
+| Disable BigQuery Omni for Cloud AWS | Not Enforced | Enforce unless service used | | 
 | Disable Automatic IAM Grants for Default Service Accounts | Not Enforced | ||
 | Disable Audit Logging exemption | Not Enforced   | | | 
 | Disable All IPv6 usage | Not Enforced | | |
@@ -219,8 +219,7 @@ Tags
 - Disable Cloud Logging for Cloud Healthcare API
 - Disable Cloud Deploy service labels - By default, labels identifying Cloud Deploy resources are added to deployed objects during release creation.
 - Disable [BigQuery Omni](https://cloud.google.com/bigquery/docs/omni-introduction) for Cloud Azure - run [BigQuery](https://cloud.google.com/bigquery/docs/introduction) analytics on data stored in Azure Blog Storage
-- Disable [BigQuery Omni](https://cloud.google.com/bigquery/docs/omni-introduction) for Cloud AWS - run [BigQuery]
-(https://cloud.google.com/bigquery/docs/introduction) analytics on data stored in Amazon Simple Storage Service (Amazon S3)
+- Disable [BigQuery Omni](https://cloud.google.com/bigquery/docs/omni-introduction) for Cloud AWS - run [BigQuery](https://cloud.google.com/bigquery/docs/introduction) analytics on data stored in Amazon Simple Storage Service (Amazon S3)
     * Many organizations store data in multiple public clouds. Often, this data ends up being siloed, because it's hard to get insights across all of the data. You want to be able to analyze the data with a multi-cloud data tool that is inexpensive, fast, and does not create additional overhead of decentralized data governance. By using BigQuery Omni, we reduce these frictions with a unified interface.
 ![image](https://user-images.githubusercontent.com/64801585/218509107-30feb9da-69f0-4244-9440-f00ab9d2a232.png)
 ![image](https://user-images.githubusercontent.com/64801585/218509133-17029f16-674c-4387-86be-1f41e6f08873.png)
