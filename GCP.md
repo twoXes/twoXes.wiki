@@ -201,7 +201,15 @@ Default GCP Policies (2023)
 - Policy for Require VPC Connector (Cloud Functions) - This boolean constraint enforces setting a VPC Connector when deploying a Cloud Function. When this constraint is enforced, functions will be required to specify a [VPC Connector](https://cloud.google.com/vpc/docs/serverless-vpc-access). 
 - Policy for Require predefined policies for [VPC flow logs](https://cloud.google.com/vpc/docs/flow-logs) - By default VPC Flow logs may be configured with any settings in each subnet.
      * VPC Flow Logs record a sample of network flows sent from and received by VM instances, including instances used as [Google Kubernetes Engine nodes](https://cloud.google.com/kubernetes-engine/docs). These logs can be used for network monitoring, forensics, real-time security analysis, and expense optimization.
-- Policy for Require OS Login - By default, the OS Login feature is disabled on Compute Engine projects
+- Policy for Require [OS Login](https://cloud.google.com/compute/docs/oslogin) - Use OS Login to manage SSH access to your instances using IAM without having to create and manage individual SSH keys. OS Login maintains a consistent Linux user identity across VM instances and is the recommended way to manage many users across multiple instances or projects. 
+    * OS Login simplifies SSH access management by linking your Linux user account to your Google identity. Administrators can easily manage access to instances at either an instance or project level by setting IAM permissions.
+    * You can directly tie a Linux user account to a user's Google identity so that the same Linux account information is used across all instances in the same project or organization.
+    * By default, the OS Login feature is disabled on Compute Engine projects
+    * Project and instance-level administrators can use IAM to grant SSH access to a user's Google identity without granting a broader set of privileges. For example, you can grant a user permissions to log into the system, but not the ability to run commands such as sudo. Google checks these permissions to determine whether a user can log into a VM instance.
+   * **Fine grained authorization using Google IAM** With OS Login, permissions are updated automatically when an administrator changes IAM permissions. For example, if you remove IAM permissions from a Google identity, then access to VM instances is revoked. Google checks permissions for every login attempt to prevent unwanted access.
+   * **Automatic permission updates** Administrators can choose to optionally synchronize Linux account information from Active Directory (AD) and Lightweight Directory Access Protocol (LDAP) that are set up on-premises. For example, you can ensure that users have the same user ID (UID) in both your Cloud and on-premises environments.
+   * OS Login provides [audit logging](https://cloud.google.com/compute/docs/oslogin/view-audit-logs) that you can use to monitor connections to VMs for OS Login users
+
 - Require Firestore Service Agent for import/export - By default, Firestore imports and exports may use the App Engine service account. 
 Tags
 - Require Enabled Services Allow List for Cross-Organization Move
