@@ -267,7 +267,9 @@ Tags
 - **Disable Automatic IAM Grants for Default Service Accounts** - when enforced, prevents the default App Engine and Compute Engine service accounts that are created in your projects from being automatically granted any IAM role on the project when the accounts are created. By default, these service accounts automatically receive the Editor role when they are created.
 - **Disable Audit Logging exemption** - 
 - **Disable All IPv6 usage** - when set to True, disables the creation of or update to any Google Compute Engine resources involved in IPv6 usage. By default, anyone with appropriate Cloud IAM permissions can create or update Google Compute Engine resources with IPv6 usage in any projects, folders, and organizations
--  **Define trusted image projects** - By default, instances can be created from images in any project that shares images publicly or explicitly with the user
+-  **Define [trusted image](https://cloud.google.com/compute/docs/images/restricting-image-access) projects** - By default, instances can be created from images in any project that shares images publicly or explicitly with the user
+    * You might want to restrict principals so that they can create boot disks only from images that contain approved software that meets your policy or security requirements.
+    * Use the Trusted image feature to define an organization policy that allows principals to create persistent disks only from images in specific projects.
 - **Define allowed external IPs for VM instances** - By default, all VM instances are allowed to use external IP addresses. 
 - **Datastream  Block Public Connectivity Methods** - By default, Datastream connection profiles can be created with public or private connectivity methods.
 - **Compute Storage resource use restrictions (Compute Engine disks, images, and snapshots)** - By default, anyone with appropriate Cloud IAM permissions can access Compute Engine resources. When using this constraint, users must have Cloud IAM permissions, and they must not be restricted by the constraint to access the resource.
