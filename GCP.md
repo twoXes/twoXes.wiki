@@ -176,7 +176,14 @@ Default GCP Policies (2023)
     * Use of a Shared VPC network is not mandatory. For example, instance admins can create instances in the service project that use a VPC network in that project.
     * This list constraint defines the set of Shared VPC host projects that projects at or below this resource can attach.
     * By default, a project can attach to any host project in the same organization, thereby becoming a service project.
-- **Policy for Restrict Shared VPC [Backend Services](https://cloud.google.com/load-balancing/docs/backend-service)**
+- **Policy for Restrict Shared VPC [Backend Services](https://cloud.google.com/load-balancing/docs/backend-service)** - A backend service defines how Google Cloud load balancers distribute traffic. The backend service configuration contains a set of values, such as the protocol used to connect to backends, various distribution and session settings, health checks, and timeouts. These settings provide fine-grained control over how your load balancer behaves. Backend types that can be allowed or restricted by this policy:
+    * Instance group containing virtual machine (VM) instances. An instance group can be a [managed instance group](https://cloud.google.com/compute/docs/instance-groups/creating-groups-of-managed-instances), with or without [autoscaling](https://cloud.google.com/compute/docs/autoscaler), or it can be an [unmanaged instance group](https://cloud.google.com/compute/docs/instance-groups/creating-groups-of-unmanaged-instances). More than one backend service can reference an instance group, but all backend services that reference the instance group must use the same balancing mode.
+    * [Zonal NEG](https://cloud.google.com/load-balancing/docs/negs/zonal-neg-concepts)
+    * [Serverless NEG](https://cloud.google.com/load-balancing/docs/negs/serverless-neg-concepts)
+    * [Internet NEG](https://cloud.google.com/load-balancing/docs/negs/internet-neg-concepts)
+    * [Hybrid connectivity NEG](https://cloud.google.com/load-balancing/docs/negs)
+    * [Private Service Connect NEG](https://cloud.google.com/vpc/docs/private-service-connect)
+    * [Service Directory service bindings](https://cloud.google.com/traffic-director/docs/service-directory-integration)
 - **Policy for Restrict Resource Service Usage** - This constraint defines the set of Google Cloud resource services that can be used within an organization, folder, or project, such as compute.googleapis.com and storage.googleapis.com. By default, all Google Cloud resource services are allowed 
 - **Policy for Restrict resource query visibility** - when enforced on an organization resource, defines the set of Google Cloud resources that are returned in list and search methods for users in the domain of the organization where this constraint is enforced. This can be used to limit what resources are visible in various parts of the Cloud Console
 - **Policy for Restrict removal of Cross Project Service Account liens** - when ENFORCED, prevents users from removing a Cross Project Service Account lien without organization-level permission. By default, any user with the permission to update liens can remove a Cross Project Service Account lien. 
@@ -273,8 +280,7 @@ Tags
 - **Disable Enabling [Identity-Aware Proxy (IAP)](https://cloud.google.com/iap/docs/concepts-overview) on regional resources** - IAP lets you establish a central authorization layer for applications accessed by HTTPS, so you can use an application-level access control model instead of relying on network-level firewalls. IAP policies scale across your organization. You can define access policies centrally and apply them to all of your applications and resources. When you assign a dedicated team to create and enforce policies, you protect your project from incorrect policy definition or implementation in any application.
     * Use IAP when you want to enforce access control policies for applications and resources
     * IAP secures authentication and authorization of all requests to App Engine, Cloud Load Balancing (HTTPS), or internal HTTP load balancing.
-
- By default, enabling IAP on regional resources is allowed.
+    * By default, enabling IAP on regional resources is allowed.
 - **Disable Enabling Identity-Aware Proxy (IAP) on global resources**  - By default, enabling IAP on global resources is allowed.
 - **Disable diagnostic and administrative access pathways in Cloud SQL to meet compliance requirements** - 
 - **Disable diagnostic administrative access pathways in GKE**
