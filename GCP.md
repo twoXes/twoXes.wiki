@@ -81,7 +81,7 @@ Default GCP Policies (2023)
 | Disable Internet Network Endpoint Groups | Not Enforced | | | 
 | Disable Instance Data Access APIs | Not Enforced | | |
 | Disable Hybrid Cloud IPv6 usage | Not Enforced | | |
-| Disable Guest Attributes of Compute Engine metadata | Not Enforced | | | 
+| Disable Guest Attributes of Compute Engine metadata | Not Enforced | Enforce | [TrendMicro](https://www.trendmicro.com/cloudoneconformity/knowledge-base/gcp/ResourceManager/disable-using-guest-attributes.html) | 
 | Disable Global Load Balancing | Not Enforced | | | 
 | Disable Global Access to VM Serial Ports | Not Enforced | | |
 | Disable Enabling Identity-Aware Proxy (IAP) on regional resources | Not Enforced | | | 
@@ -252,7 +252,10 @@ Tags
 - **Disable Internet Network Endpoint Groups** - By default, any user with appropriate IAM permissions can create Internet NEGs in any project.
 - **Disable Instance Data Access APIs** - Do not configure or modify this policy. This constraint is automatically configured during Assured Workloads onboarding and is only intended for advanced regulatory control for Assured Workloads.
 - **Disable Hybrid Cloud IPv6 usage** -  By default, anyone with appropriate Cloud IAM permissions can create or update hybrid cloud resources with stack_type of IPV4_IPV6 in any projects, folders and organizations.
-- **Disable Guest Attributes of Compute Engine metadata** - By default, the Compute Engine API can be used to access Compute Engine VM guest attributes.
+- **Disable [Guest Attributes](https://cloud.google.com/compute/docs/metadata/manage-guest-attributes#:~:text=Guest%20attributes%20are%20a%20specific,these%20guest%20attribute%20metadata%20values.) of Compute Engine metadata** - Guest attributes are a specific type of custom metadata that your applications can write to while running on your virtual machine (VM) instance. Use guest attributes only for use cases that require small amounts of data that don't change frequently. 
+    * Any application or user on your VM instance can both read and write data to the guest attribute metadata values. 
+    * Guest attributes are generally used for virtual machine startup scripts, configuration management agents, inventory management agents, and workload orchestration software. 
+     * By default, the Compute Engine API can be used to access Compute Engine VM guest attributes.
 - **Disable Global Load Balancing** - When enforced, only regional load balancing products without global dependencies can be created. By default, creation of global load balancing is allowed.
 - **Disable Global Access to VM Serial Ports** - By default, customers can enable serial port access for Compute Engine VMs on a per-VM or per-project basis using metadata attributes.
 - **Disable Enabling Identity-Aware Proxy (IAP) on regional resources** -  By default, enabling IAP on regional resources is allowed.
