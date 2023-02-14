@@ -204,6 +204,10 @@ Default GCP Policies (2023)
 - **Policy for Require VPC Connector (Cloud Functions)** - This boolean constraint enforces setting a VPC Connector when deploying a Cloud Function. When this constraint is enforced, functions will be required to specify a [VPC Connector](https://cloud.google.com/vpc/docs/serverless-vpc-access). 
 - **Policy for Require predefined policies for [VPC flow logs](https://cloud.google.com/vpc/docs/flow-logs)** - By default VPC Flow logs may be configured with any settings in each subnet.
      * VPC Flow Logs record a sample of network flows sent from and received by VM instances, including instances used as [Google Kubernetes Engine nodes](https://cloud.google.com/kubernetes-engine/docs). These logs can be used for network monitoring, forensics, real-time security analysis, and expense optimization.
+     * Minimum Sampling rates
+       * ESSENTIAL (allows values >= 0.1 and < 0.5)
+       *  LIGHT (allows values >= 0.5 and < 1.0)
+       *  COMPREHENSIVE (allows values == 1.0)].
 - **Policy for Require [OS Login](https://cloud.google.com/compute/docs/oslogin)** - Use OS Login to manage SSH access to your instances using IAM without having to create and manage individual SSH keys. OS Login maintains a consistent Linux user identity across VM instances and is the recommended way to manage many users across multiple instances or projects. 
     * OS Login simplifies SSH access management by linking your Linux user account to your Google identity. Administrators can easily manage access to instances at either an instance or project level by setting IAM permissions.
     * You can directly tie a Linux user account to a user's Google identity so that the same Linux account information is used across all instances in the same project or organization.
