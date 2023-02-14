@@ -256,7 +256,7 @@ Tags
 - **Disable diagnostic and administrative access pathways in Cloud SQL to meet compliance requirements** - 
 - **Disable diagnostic administrative access pathways in GKE**
 - **Disable Creation of global self-managed SSL Certificates** - By default, you can create global self-managed SSL Certificates in any organization, folder, or project
-- **Disable Creation of Cloud Armor Security Policies** - By default, you can create Cloud Armor security policies in any organization, folder, or project 
+- **Disable Creation of Cloud Armor Security Policies** -  By default, you can create Cloud Armor security policies in any organization, folder, or project 
 - **Disable Cloud Logging for Cloud Healthcare API**
 - **Disable [Cloud Deploy](https://cloud.google.com/deployment-manager/docs/manage-cloud-resources-deployment) service labels** - Google Cloud Deployment Manager is an infrastructure deployment service that automates the creation and management of Google Cloud resources.  This boolean constraint, when enforced, prevents Cloud Deploy from adding [Cloud Deploy identifier labels](https://cloud.google.com/deployment-manager/docs/creating-managing-labels) to deployed objects.By default, labels identifying Cloud Deploy resources are added to deployed objects during release creation. By default, labels identifying Cloud Deploy resources are added to deployed objects during release creation.
 - **Disable [BigQuery Omni](https://cloud.google.com/bigquery/docs/omni-introduction) for Cloud Azure** - run [BigQuery](https://cloud.google.com/bigquery/docs/introduction) analytics on data stored in Azure Blog Storage
