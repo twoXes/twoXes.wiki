@@ -130,7 +130,8 @@ Secrets management **centralizes secrets** so that sprawl is under control. Inst
 
 **Hashicorp Vault**
 
-Vault allows you to centrally manage and securely store secrets across on-premises infrastructure and the cloud using a single system.
+Vault allows you to centrally manage and securely store secrets across on-premises infrastructure and the cloud using a single system. Vault, running as a centralized service, enables IT teams and organizations to provide secrets management and data encryption services across large fleets of applications and engineering teams, all while globally managing policies and delivering consistent security through a single workflow.
+
 * Vault API exposes cryptographic operations for developers to secure sensitive data without exposing encryption keys. 
 * Vault can act as a certificate authority, providing dynamic short-lived certificates to secure communications with SSL/TLS. 
 * Vault enables brokering identities between different platforms, such as Active Directory, AWS IAM, and LDAP into unified identities to allow applications to work across platform boundaries.
