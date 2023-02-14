@@ -119,17 +119,20 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 * **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
 * **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
+Secrets
+---
+
+![image](https://user-images.githubusercontent.com/64801585/218632085-1bffe4c3-5d56-45d3-ba7c-1e720bad96a6.png)
+
+
+[GCP Secrets Manager](https://cloud.google.com/secret-manager)
+
 Shift-Left(Security as Code) 
 ---
 
 ![image](https://user-images.githubusercontent.com/64801585/216858792-fcc7025c-f4d2-4c07-b6e9-097a23319b5a.png)
 
 ![image](https://www.mckinsey.com/~/media/mckinsey/business%20functions/mckinsey%20digital/our%20insights/security%20as%20code%20the%20best%20path%20to%20securing%20cloud%20applications%20and%20systems/svg-security-as-code-exhibit-3.svgz)
-
-Cloud Keys
---- 
-
-[GCP Secrets Manager](https://cloud.google.com/secret-manager)
 
 Application Authentication 
 ---
