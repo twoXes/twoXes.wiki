@@ -122,6 +122,19 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 Secrets
 ---
 
+Secrets are *"anything that gives us access to a system or allows us to authenticate or authorize ourself"*.
+
+Secrets are all over the place - [secret sprawl](https://www.hashicorp.com/resources/what-is-secret-sprawl-why-is-it-harmful). Secret sprawl is due to a lack of visibility and a lack of control. Secrets management is the attempt to solve these problems. 
+
+Secrets management **centralizes secrets** so that sprawl is under control. Instead of secrets in different systems/tools, secrets all in one place.
+
+**Hashicorp Vault**
+
+Vault allows you to centrally manage and securely store secrets across on-premises infrastructure and the cloud using a single system.
+* The Vault API exposes cryptographic operations for developers to secure sensitive data without exposing encryption keys. 
+* Vault also can act as a certificate authority, to provide dynamic short-lived certificates to secure communications with SSL/TLS. 
+* Vault enables brokering identities between different platforms, such as Active Directory, AWS IAM, and LDAP into unified identities to allow applications to work across platform boundaries.
+
 ![image](https://user-images.githubusercontent.com/64801585/218632085-1bffe4c3-5d56-45d3-ba7c-1e720bad96a6.png)
 Hashicorp:  Operating Model for Identity-based Security and Secrets Management.
 
