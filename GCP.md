@@ -270,12 +270,17 @@ Tags
      * By default, the Compute Engine API can be used to access Compute Engine VM guest attributes.
 - **Disable Global Load Balancing** - When enforced, only regional load balancing products without global dependencies can be created. By default, creation of global load balancing is allowed.
 - **Disable Global Access to VM Serial Ports** - By default, customers can enable serial port access for Compute Engine VMs on a per-VM or per-project basis using metadata attributes.
-- **Disable Enabling Identity-Aware Proxy (IAP) on regional resources** -  By default, enabling IAP on regional resources is allowed.
+- **Disable Enabling [Identity-Aware Proxy (IAP)](https://cloud.google.com/iap/docs/concepts-overview) on regional resources** - IAP lets you establish a central authorization layer for applications accessed by HTTPS, so you can use an application-level access control model instead of relying on network-level firewalls. IAP policies scale across your organization. You can define access policies centrally and apply them to all of your applications and resources. When you assign a dedicated team to create and enforce policies, you protect your project from incorrect policy definition or implementation in any application.
+    * Use IAP when you want to enforce access control policies for applications and resources
+    * IAP secures authentication and authorization of all requests to App Engine, Cloud Load Balancing (HTTPS), or internal HTTP load balancing.
+
+ By default, enabling IAP on regional resources is allowed.
 - **Disable Enabling Identity-Aware Proxy (IAP) on global resources**  - By default, enabling IAP on global resources is allowed.
 - **Disable diagnostic and administrative access pathways in Cloud SQL to meet compliance requirements** - 
 - **Disable diagnostic administrative access pathways in GKE**
 - **Disable Creation of global self-managed SSL Certificates** - By default, you can create global self-managed SSL Certificates in any organization, folder, or project
-- **Disable Creation of Cloud Armor Security Policies** -  By default, you can create Cloud Armor security policies in any organization, folder, or project 
+- **Disable Creation of [Cloud Armor Security Policies](https://cloud.google.com/armor/docs/security-policy-overview)** -  By default, you can create [Cloud Armor security policies](https://cloud.google.com/armor/docs/security-policy-overview) in any organization, folder, or project 
+    * Google Cloud Armor security policies enable you to allow, deny, rate-limit, or redirect requests to your global external HTTP(S) load balancer, global external HTTP(S) load balancer (classic)s, external TCP proxy load balancers, or external SSL proxy load balancers at the Google Cloud edge, as close as possible to the source of incoming traffic. This prevents unwelcome traffic from consuming resources or entering your Virtual Private Cloud (VPC) networks.
 - **Disable Cloud Logging for Cloud Healthcare API**
 - **Disable [Cloud Deploy](https://cloud.google.com/deployment-manager/docs/manage-cloud-resources-deployment) service labels** - Google Cloud Deployment Manager is an infrastructure deployment service that automates the creation and management of Google Cloud resources.  This boolean constraint, when enforced, prevents Cloud Deploy from adding [Cloud Deploy identifier labels](https://cloud.google.com/deployment-manager/docs/creating-managing-labels) to deployed objects.By default, labels identifying Cloud Deploy resources are added to deployed objects during release creation. By default, labels identifying Cloud Deploy resources are added to deployed objects during release creation.
 - **Disable [BigQuery Omni](https://cloud.google.com/bigquery/docs/omni-introduction) for Cloud Azure** - run [BigQuery](https://cloud.google.com/bigquery/docs/introduction) analytics on data stored in Azure Blog Storage
