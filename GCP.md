@@ -174,8 +174,8 @@ Default GCP Policies (2023)
     * Use of a Shared VPC network is not mandatory. For example, instance admins can create instances in the service project that use a VPC network in that project.
     * This list constraint defines the set of Shared VPC host projects that projects at or below this resource can attach.
     * By default, a project can attach to any host project in the same organization, thereby becoming a service project.
-- **Policy for Restrict Shared VPC Backend Services**
-- **Policy for Restrict Resource Service Usage** - This constraint defines the set of Google Cloud resource services that can be used within an organization, folder, or project, such as compute.googleapis.com and storage.googleapis.com. 
+- **Policy for Restrict Shared VPC [Backend Services](https://cloud.google.com/load-balancing/docs/backend-service)**
+- **Policy for Restrict Resource Service Usage** - This constraint defines the set of Google Cloud resource services that can be used within an organization, folder, or project, such as compute.googleapis.com and storage.googleapis.com. By default, all Google Cloud resource services are allowed 
 - **Policy for Restrict resource query visibility** - when enforced on an organization resource, defines the set of Google Cloud resources that are returned in list and search methods for users in the domain of the organization where this constraint is enforced. This can be used to limit what resources are visible in various parts of the Cloud Console
 - Policy for Restrict removal of Cross Project Service Account liens - when ENFORCED, prevents users from removing a Cross Project Service Account lien without organization-level permission. By default, any user with the permission to update liens can remove a Cross Project Service Account lien. 
 - **Policy for Restrict Public IP access on Cloud SQL instances** - restricts configuring Public IP on Cloud SQL instances where this constraint is set to True. This constraint is not retroactive, Cloud SQL instances with existing Public IP access will still work even after this constraint is enforced. 
