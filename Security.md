@@ -139,6 +139,15 @@ Vault allows you to centrally manage and securely store secrets across on-premis
 * With dynamic secrets, the attack surface can be mitigated with single-use or short TTL. 
 * Using Vault as a basis for encryption solves difficult problems faced by security teams such as certificate and key rotation. Vault enables centralized key management to simplify encrypting data in transit and at rest across clouds and datacenters. This helps reduce costs around expensive Hardware Security Modules (HSM) and increases productivity with consistent security workflows and cryptographic standards across the organization.
 
+HCP Vault SaaS offering is currently only on AWS and for the regions:
+* Oregon (us-west-2)
+* Virginia (us-east-1)
+* Dublin (eu-west-1)
+* London (eu-west-2)
+* Frankfurt (eu-central-1)
+* Singapore (ap-southeast-1) 
+* Sydney (ap-southeast-2)
+
 
 
 ![image](https://user-images.githubusercontent.com/64801585/218635546-c30d9e1b-230b-4a3b-a174-02f60cb2ced5.png)
