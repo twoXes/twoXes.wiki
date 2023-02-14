@@ -139,7 +139,7 @@ Vault allows you to centrally manage and securely store secrets across on-premis
 * With dynamic secrets, the attack surface can be mitigated with single-use or short TTL. 
 * Using Vault as a basis for encryption solves difficult problems faced by security teams such as certificate and key rotation. Vault enables centralized key management to simplify encrypting data in transit and at rest across clouds and datacenters. This helps reduce costs around expensive Hardware Security Modules (HSM) and increases productivity with consistent security workflows and cryptographic standards across the organization.
 
-HCP Vault SaaS offering is currently only on AWS and for the regions:
+HCP Vault, the managed service SaaS offering is currently only on AWS and for the regions:
 * Oregon (us-west-2)
 * Virginia (us-east-1)
 * Dublin (eu-west-1)
@@ -147,6 +147,8 @@ HCP Vault SaaS offering is currently only on AWS and for the regions:
 * Frankfurt (eu-central-1)
 * Singapore (ap-southeast-1) 
 * Sydney (ap-southeast-2)
+
+Hashicorp Enterprise/Open Source are both self managed.
 
 
 
