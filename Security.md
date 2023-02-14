@@ -123,8 +123,11 @@ Secrets
 ---
 
 ![image](https://user-images.githubusercontent.com/64801585/218632085-1bffe4c3-5d56-45d3-ba7c-1e720bad96a6.png)
+Hashicorp:  Operating Model for Identity-based Security and Secrets Management.
+
 
 ![image](https://user-images.githubusercontent.com/64801585/218632271-f8cf28e8-c7d7-4ec5-993c-78ad8d42af33.png)
+Hashicorp: Static to Dynamic infrastructure at the secrets management layer.
 
 
 
