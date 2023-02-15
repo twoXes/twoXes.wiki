@@ -121,8 +121,34 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 * **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
 * **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
-Secrets
+Secrets (Keys Open Doors)
 ---
+
+>  If an IT infrastructure does not include a sufficiently reliable management of key information then, having taken possession of it, an attacker may also gain access to the stored information, user accounts, their associated information and any databases [sources](https://arxiv.org/pdf/2109.09905.pdf)
+
+A cryptographic Key Management System (KMS) is a centralized system that provides:
+* key generation
+* key storage 
+* key distribution
+* key automatic expiration
+* key updating
+* key replacement
+* key backup 
+* key revocation
+
+A Key Management System is used to centrally distribute and store all keys used by an organization and may take various forms, ranging from free small applications that run on conventional computer equipment to complex hardware solutions. 
+
+Simple, open source solutions often rely on a regular database server for storage that stores keys encrypted in the database. 
+
+However, due to the importance of the key management system, an appropriately designed system should include a hardware security module for
+key processing.
+
+Typical components of a KMS: 
+* KMS Server - the central part of the system, where the actual key management takes place; this module is also responsible for the all operation related to the encryption key lifecycle, from generation, then activation, expiration and then destruction, as well as the key allocation against targets
+* KMS Client - provides a graphical user interface for users to manage and operate the KMS server - essential for good UX.
+* Hardware Security Module (HSM) - ensure the quality of keys generated and the protection of these keys while in storage or in transit, also performing security-related cryptographic operations such as encryption,
+hashing, digital signing, and Message Authentication Codes (MAC) and ensuring that keys are never present in unencrypted form in server memory or client machines 
+* Database - stores all data
 
 Secrets are *"anything that gives us access to a system or allows us to authenticate or authorize ourself"*.
 
