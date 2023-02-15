@@ -93,6 +93,8 @@ Breeches
 Identify First Security
 ---
 
+> Access is the gateway to the crown jewels of an organization. Access controls form an important line of defense to protect these assets against inappropriate access. It is essential to address the principle of least privilege and separation of duties while granting the minimum required access only when it is needed. [source](https://www2.deloitte.com/content/dam/Deloitte/us/Documents/risk/us-cloud-and-identity-and-access-management.pdf)
+
 Identity has replaced the network as the new perimeter. The legacy network perimeter model of security posited
 that everyone inside the network should be trusted by right of them being inside the perimeter. 
 
