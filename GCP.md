@@ -283,7 +283,9 @@ Tags
     * By default, enabling IAP on regional resources is allowed.
 - **Disable Enabling Identity-Aware Proxy (IAP) on global resources**  - By default, enabling IAP on global resources is allowed.
 - **Disable diagnostic and administrative access pathways in Cloud SQL to meet compliance requirements** - 
-- **Disable diagnostic administrative access pathways in GKE**
+- **Disable diagnostic administrative access pathways in GKE** - This constraint is automatically configured during Assured Workloads onboarding and is only intended for advanced regulatory control for Assured Workloads. When this boolean constraint is enforced, all access paths for diagnostics and other customer support use cases that do not comply with Assured Workloads requirements will be disabled.
+    * During Assured Workloads setup, you create an environment and select your compliance regime. When you create resources in the environment, Assured Workloads restricts the regions you can select for those resources based on the compliance regime you chose
+    * "Do not configure or modify this policy."
 - **Disable Creation of global self-managed SSL Certificates** - By default, you can create global self-managed SSL Certificates in any organization, folder, or project
 - **Disable Creation of [Cloud Armor Security Policies](https://cloud.google.com/armor/docs/security-policy-overview)** -  By default, you can create [Cloud Armor security policies](https://cloud.google.com/armor/docs/security-policy-overview) in any organization, folder, or project 
     * Google Cloud Armor security policies enable you to allow, deny, rate-limit, or redirect requests to your global external HTTP(S) load balancer, global external HTTP(S) load balancer (classic)s, external TCP proxy load balancers, or external SSL proxy load balancers at the Google Cloud edge, as close as possible to the source of incoming traffic. This prevents unwelcome traffic from consuming resources or entering your Virtual Private Cloud (VPC) networks.
