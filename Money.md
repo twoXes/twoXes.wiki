@@ -30,6 +30,12 @@ Money History
 
 > The stock market is but a mirror which...provides an image of the underlying or fundamental economic situation. Cause and effect run from the economy to the stock market, never the reverse. (The Great Crash 1929)
 
+Bonds
+---
+
+*"Moody’s indicates that only 18 of the 45,000 municipal bonds that they rated have defaulted since 1970 (1 in every 2,500)"*
+
+[Yield to Maturity](https://www.investopedia.com/terms/y/yieldtomaturity.asp) - the total rate of return that will have been earned by a bond when it makes all interest payments and repays the original principal - is the internal rate of return (IRR) if held to maturity.
 
 Designated Stock Exchanges
 ---
