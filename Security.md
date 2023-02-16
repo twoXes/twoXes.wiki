@@ -121,6 +121,14 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 * **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
 * **Entitlements Remediation** - automated & as decision support with policy recommendations 
 
+**Least Privilege Best Practices**
+- Least privilege as default posture 
+- combine with separation of duties 
+- limit number of admin accounts to as few as possible 
+- review logs all the time (daily if feasible) (use automation)
+- regularly reeevaluate accounts and privileges (monthly or minimum quarterly)  avoid privilege creep 
+- time limited privileges 
+
 Secrets (Keys Open Doors)
 ---
 
