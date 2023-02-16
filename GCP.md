@@ -9,6 +9,10 @@ Google eventually donated [Knative](https://knative.dev/docs/) to the community 
 IAM (who do you think you are?)
 ---
 
+In IAM, you don't directly grant permissions. Instead, you grant roles, which contain one or more permissions.
+
+You cannot define custom roles at the folder level. If you need to use a custom role within a folder, define the custom role at the organization level.
+
 ![image](https://user-images.githubusercontent.com/64801585/219259229-62144f3e-c56f-459d-91dd-37ed605b0955.png)
 
 
