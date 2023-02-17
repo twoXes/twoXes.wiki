@@ -578,6 +578,22 @@ Building Secure and Reliable Systems Book
 > Security and privacy are closely related concepts. In order for a system to respect user privacy, it must be fundamentally secure and behave as intended in the presence of an adversary. Similarly, a perfectly secure system doesn’t meet the needs of many users if
 it doesn’t respect user privacy. While this book focuses on security, you can often apply the general approaches we describe to achieve privacy objectives, as well.
 
+Use the CIA triad - Confidentiality, integrity, and availability have traditionally been considered fundamental attributes of secure systems 
+
+**Reliability and security**—unlike many other system characteristics—**are emergent properties** of a system’s design. Both are also difficult to bolt on after the fact, so you should ideally take both into account from the earliest design stages. 
+
+Reliability and security are mostly invisible when everything is going well.
+
+**Defense in depth** is the application of multiple, sometimes redundant, defense mechanisms.
+- Employing independent encryption layers for sensitive data is a common mechanism for defense in depth.
+
+**Distinct failure domains** limit the “blast radius” of a failure and therefore also increase reliability. You can implement distinct failure domains by compartmentalizing permissions or restricting the scope of credentials. 
+
+**The principle ofleast privilege can mitigate insider threats. It dictates that a user should have the minimal set of privileges required to perform their job at a given time.**
+
+During an emergency, teams must work together quickly and smoothly because problems can have immediate consequences...Well-rehearsed
+collaboration and good incident management are critical for timely responses in these situations. During a crisis, it is essential to have a clear chain of command and a solid set of checklists, playbooks, and protocols.
+
 Links
 ---
 
