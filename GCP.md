@@ -572,6 +572,12 @@ CIS GCP Policy Checklist
 
 ---
 
+Building Secure and Reliable Systems Book
+---
+
+> Security and privacy are closely related concepts. In order for a system to respect user privacy, it must be fundamentally secure and behave as intended in the presence of an adversary. Similarly, a perfectly secure system doesn’t meet the needs of many users if
+it doesn’t respect user privacy. While this book focuses on security, you can often apply the general approaches we describe to achieve privacy objectives, as well.
+
 Links
 ---
 
