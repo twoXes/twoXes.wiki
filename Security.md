@@ -59,10 +59,7 @@ CloudSec is a different world. If you went to Mars with the same habits you had 
 Identity has replaced the network as the new perimeter. The legacy network perimeter model of security posited
 that everyone inside the network should be trusted by right of them being inside the perimeter. 
 
-This lead to [**Zero Trust**](https://csrc.nist.gov/publications/detail/sp/800-207/final) - where we assume that the bad guys are already inside the network perimeter and put in place controls to limit their ability to do damage while continuously working to detect them. But... in the cloud, organizations are no longer in control of the network. 
-
-Now that the network’s role in controlling access has been replaced by identity, we need to think about how we utilize those identities in the securest way possible — implementing the
-same principles that set forth for Zero Trust, but now focused on identity instead of the network. Initial steps to Identity First Security:
+Initial steps to Identity First Security:
 1. MFA everywhere
 2. Strict password policies 
 3. Map identities and assets 
@@ -70,28 +67,17 @@ same principles that set forth for Zero Trust, but now focused on identity inste
 5. Periodic access reviews 
 6. Restrict external asset exposure
 
-Identity First Security has led to **Cloud Infrastructure Entitlement Management** which offers:
-* **Accounts and Entitlement Discovery** 
-  * Continuous, event-based discovery, identification and tracking of all identity types
-  * Analyzing all access policies
-  * Discovery of any federated and native cloud identities, including those from CSP accounts, identity providers, and traditional directories, e.g., Active Directory
-* **Cross-cloud Entitlements Correlation** - towards a unified access model 
-* **Entitlements Visualization** 
-* **Entitlements Optimization** 
-* **Entitlements Protection** - detect changes within all managed cloud infrastructure environments and to remediate changes made outside of policy
-* **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
-* **Entitlements Remediation** - automated & as decision support with policy recommendations 
-
-**Least Privilege Best Practices**
-- Least privilege as default posture 
-- combine with separation of duties 
-- limit number of admin accounts to as few as possible 
-- review logs all the time (daily if feasible) (use automation)
-- regularly reeevaluate accounts and privileges (monthly or minimum quarterly)  avoid privilege creep 
-- time limited privileges 
+Identity first relies upon:
+* **Zero Trust Architecture** 
+* **Principle of Least Privilege** 
 
 Zero Trust 
 ---
+
+Identity-First Security naturally leads to [**Zero Trust**](https://csrc.nist.gov/publications/detail/sp/800-207/final) - where we assume that the bad guys are already inside the network perimeter and put in place controls to limit their ability to do damage while continuously working to detect them. But... in the cloud, organizations are no longer in control of the network. 
+
+Now that the network’s role in controlling access has been replaced by identity, we need to think about how we utilize those identities in the securest way possible — implementing the
+same principles that set forth for Zero Trust, but now focused on identity instead of the network.
 
 > Zero trust (ZT) provides a collection of concepts and ideas designed to minimize
 uncertainty in enforcing accurate, least privilege per-request access decisions in
@@ -132,10 +118,43 @@ A zero-trust architecture is designed to prevent data breaches and limit interna
 5. Remote enterprise subjects and assets cannot fully trust their local network connection.
 6. Assets and workflows moving between enterprise and nonenterprise infrastructure should have a consistent security policy and posture.
 
+Principle of Least Privilege
+---
+
+**Least Privilege Best Practices**
+- Least privilege as default posture 
+- combine with separation of duties 
+- limit number of admin accounts to as few as possible 
+- review logs all the time (daily if feasible) (use automation)
+- regularly reeevaluate accounts and privileges (monthly or minimum quarterly)  avoid privilege creep 
+- time limited privileges 
+ 
+
+Entitlement Management
+---
+
+In the cloud ensuring Zero Trust + PoLP need to be continuously monitored and validated. The need for continual reconciliation has brought about the practice of **Cloud Infrastructure Entitlement Management** which offers:
+* **Accounts and Entitlement Discovery** 
+  * Continuous, event-based discovery, identification and tracking of all identity types
+  * Analyzing all access policies
+  * Discovery of any federated and native cloud identities, including those from CSP accounts, identity providers, and traditional directories, e.g., Active Directory
+* **Cross-cloud Entitlements Correlation** - towards a unified access model 
+* **Entitlements Visualization** 
+* **Entitlements Optimization** 
+* **Entitlements Protection** - detect changes within all managed cloud infrastructure environments and to remediate changes made outside of policy
+* **Entitlements Detection** - The analysis process should detect changes made outside of sanctioned processes or changes that are deemed anomalous due to external factors, are atypical, or considered high-risk
+* **Entitlements Remediation** - automated & as decision support with policy recommendations 
+
 Threat Intelligence
 ---
 
-**Advanced Persistent Threats**
+Who are we defending against with all of these practices is as valuable information as the practices themselves. The commonly identified adversary categories are: 
+
+* Advanced Persistent Threats
+* Private Sector Offensive Actors(PSOAs)
+* Hacktivists 
+
+**APTs**
 - Often nation-state backed 
 - Can be on a network for years without getting caught
 - Will def be utilizing chatGPT family of models for attack support
@@ -149,6 +168,9 @@ Threat Intelligence
 - supplementing government capabilities 
 
 **Hactivists** 
+
+Other Concepts
+---
 
 Secrets (Keys Open Doors)
 ---
