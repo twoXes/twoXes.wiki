@@ -124,17 +124,16 @@ CDIC has three resolution tools for D-SIBs in a catastrophic financial event:
 
 CDIC has a year—extendable in one-year increments to five years—to restructure a D-SIB in resolution. 
 
-Crypto
+Repo (Repurchase Agreement) 
 ---
 
-[Ethereum White Paper](https://ethereum.org/en/whitepaper/)
-
-
+Short Term Collatorized Loans 
 
 Links
 ---
 - [Net Zero Banking Alliance](https://www.unepfi.org/net-zero-banking/) - U.N.
 - [Financial Action Task Force](https://www.fatf-gafi.org/) 
+- [Ethereum White Paper](https://ethereum.org/en/whitepaper/)
 - [BitCoin Paper](https://bitcoin.org/bitcoin.pdf)
 - [Ethereum White Paper](https://ethereum.org/en/whitepaper/)
 - [CBDC Tracker](https://www.atlanticcouncil.org/cbdctracker/) - Atlantic Council 
