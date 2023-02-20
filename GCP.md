@@ -595,6 +595,31 @@ Reliability and security are mostly invisible when everything is going well.
 During an emergency, teams must work together quickly and smoothly because problems can have immediate consequences...Well-rehearsed
 collaboration and good incident management are critical for timely responses in these situations. During a crisis, it is essential to have a clear chain of command and a solid set of checklists, playbooks, and protocols.
 
+**Safe Proxies** 
+
+Safe proxies are a framework that allows authorized persons to acces or modify the state of physical servers, virtual machines, and applications. 
+They are used to add security and reliability capabilities for access control, forwarding traffic after performing pre/post processing for validation and logging. 
+
+At google, we use safe proxies to review, approve and run risky commands without establishing an SSH connection to systems. 
+Safe proxies represent a single entry point between networks enabling us too: 
+* audit every operation in the fleet
+* control access to resources 
+* protect production from human mistakes at scale 
+
+Zero Touch Prod requires every change in production to made by automation (instead of humans), prevalidated by software, or triggered through an audited breakglass mechanism. 
+13% of all Google evaluated outages could have been prevented with Zero Touch.
+
+Proxies provide: 
+* A central point to enforce multi-party authorization (MPA), where we make the access decisions for requests that interact with sensitive data
+* Administrative usage auditing, where we can track when a given request was performed and by whom
+* Rate limiting, where changes like a system restart take effect gradually, and we can potentially restrict the blast radius of a mistake
+* Compatibility with closed-source third-party target systems, where we control the behavior of components (that we cannot modify) through additional functionality in the proxy 
+
+However, proxies have increased cost, are a potential single point of failure, rely on policy configuration which can be a source of errors. 
+
+
+
+
 Links
 ---
 
