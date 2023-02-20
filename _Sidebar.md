@@ -5,7 +5,7 @@
   * [Policy as Code](https://github.com/twoXes/twoXes/wiki/Policy-As-Code)
   * [WAF](https://github.com/twoXes/twoXes/wiki/WAF)
   * [GCP](https://github.com/twoXes/twoXes/wiki/GCP)
-  * [Condidential Compute](https://github.com/twoXes/twoXes/wiki/Confidential-Compute)
+  * [Confidential Compute](https://github.com/twoXes/twoXes/wiki/Confidential-Compute)
 * [Web Assembly](https://github.com/twoXes/twoXes/wiki/WebAssembly)
   * [Wasm4](https://github.com/twoXes/twoXes/wiki/Wasm4)
   * [JVM Wasm](https://github.com/twoXes/twoXes/wiki/JVM-on-WASM)
