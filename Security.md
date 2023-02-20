@@ -310,6 +310,8 @@ DataSets
 ---
 
 - [LogHub](https://github.com/logpai/loghub) - github collection of system log datasets for log analysis research 
+- [CiCiDS2017](https://www.kaggle.com/datasets/cicdataset/cicids2017) - Intrusion Detection Evaluation DataSet
+- [NSL-KDD](https://www.kaggle.com/datasets/hassan06/nslkdd) - Labeled Attack Data 
 
 Links
 ---
