@@ -46,50 +46,6 @@ can be achieved with zero cost and performance hit. [source](https://www.paloalt
 
 > (2022) platform as a service (PaaS)and serverless approaches rose 20%, while containerized cloud stayed stable. 
 
-
-* **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
-  * In purple teaming, a team of experts takes on the role of both the red team and the blue team with the intention of anticipating attacks
-and addressing vulnerabilities and weaknesses before they can be exploited by malicious third parties. They know what a company’s digital
-assets (the true value of every organization) are, where they are stored, and how to protect them by building better networks and systems.
-  *  With a purple team in place, there is no longer any need to pay external consultants to run a prolonged penetration exercise against a company’s infrastructure, which could cost tens to hundreds of thousands of dollars.
-  * It might be regarded more as a process (that engages red and blue together), as opposed to a unique team in its own right.
-  * **Blue teaming** - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
-      * Often when you only have a blue team, the final report will be not entirely enacted upon due to - not having the people skills, not having the time, engaging in finger-pointing for weakness discoveries. External security reports are often viewed as a threat to perceived job competency so blue teams become defensive but in the wrong ways. 
-      * The blue team must educate themselves around these TTPs, and build and configure their detection and response capability in-line with these known approaches. 
-  * **Red teaming** - red teams, which are independent groups of professionals who challenge an organization to improve its effectiveness by assuming the role of adversary (attacker). Red teams use the same tools and techniques that real, malicious hackers use.
-    * The red team should be conducting objectives-based assessments that mimic known and quantifiable threat actors. As part of this process, the threat actor’s Tactics, Techniques and Procedures (TTPs) should be known
-
-Blue Team
----
-
-* **Automate Entitlement Audits** 
-  *  **Right-sizing permission policies** - achieved with zero cost and performance hit.
-  * **Alter default CSP Iam policies** -there are two times more unused or excessive permissions within builtin CSP policies than in customer-created policies.
-
-Threat Intelligence
----
-
-**Advanced Persistent Threats**
-- Often nation-state backed 
-- Can be on a network for years without getting caught
-- Will def be utilizing chatGPT family of models for attack support
-
-* APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) | [APT1 NYT Hack](https://youtu.be/88o-uifbJSE) - have a focus on private sector targets
-
-![image](https://user-images.githubusercontent.com/64801585/217351957-1c97f48d-daa1-4d71-857a-b2a599c1523f.png)
-
-
-
-**Private Sector Offensive Actors(PSOAs)**
-- "hackers for hire"
-- supplementing government capabilities 
-
-**Hactivists** 
-
-Breeches
----
-- [Okta](https://www.channelfutures.com/security/okta-confirms-another-breach-this-time-source-code-stolen#:~:text=Okta%20has%20acknowledged%20a%20breach,code%20repositories%2C%E2%80%9D%20it%20said.) - [3x breeched](https://www.spiceworks.com/it-security/data-security/news/okta-source-code-breach/) in 2022 once via Github.
-
 Identify First Security
 ---
 
@@ -128,6 +84,66 @@ Identity First Security has led to **Cloud Infrastructure Entitlement Management
 - review logs all the time (daily if feasible) (use automation)
 - regularly reeevaluate accounts and privileges (monthly or minimum quarterly)  avoid privilege creep 
 - time limited privileges 
+
+Zero Trust 
+---
+
+> Zero trust (ZT) provides a collection of concepts and ideas designed to minimize
+uncertainty in enforcing accurate, least privilege per-request access decisions in
+information systems and services in the face of a network viewed as compromised. 
+
+> Zero trust architecture (ZTA) is an enterprise’s cybersecurity plan that utilizes zero trust
+concepts and encompasses component relationships, workflow planning, and access
+policies. 
+
+> Therefore, a zero trust enterprise is the network infrastructure (physical and
+virtual) and operational policies that are in place for an enterprise as a product of a zero
+trust architecture plan.
+
+Zero trust security models assume that an attacker is present in the environment and that an enterprise-owned environment is no
+different—or no more trustworthy—than any nonenterprise-owned environment.
+
+Zero trust requires continual analysis, evaluation of risk to assets/business-functions and mitigation. 
+
+These protections usually involve minimizing access to resources (such as data and compute resources and applications/services) to only those subjects and assets identified as needing access as well as continually authenticating and authorizing the identity and security
+posture of each access request.
+
+A zero-trust architecture is designed to prevent data breaches and limit internal lateral movement.
+
+**Zero Trust Principles** 
+1. All data sources and computing services are considered resources.
+2. All communication is secured regardless of network location.
+3. Access to individual enterprise resources is granted on a per-session basis.
+4. Access to resources is determined by dynamic policy...
+5. The enterprise monitors and measures the integrity and security posture of all owned and associated assets.
+6. All resource authentication and authorization are dynamic and strictly enforced before access is allowed.
+7. The enterprise collects as much information as possible about the current state of assets, network infrastructure and communications and uses it to improve its security posture.
+
+**Zero Trust Network Assumptions**
+1. The entire enterprise private network is not considered an implicit trust zone.
+2. Devices on the network may not be owned or configurable by the enterprise.
+3. No resource is inherently trusted.
+4. Not all enterprise resources are on enterprise-owned infrastructure.
+5. Remote enterprise subjects and assets cannot fully trust their local network connection.
+6. Assets and workflows moving between enterprise and nonenterprise infrastructure should have a consistent security policy and posture.
+
+Threat Intelligence
+---
+
+**Advanced Persistent Threats**
+- Often nation-state backed 
+- Can be on a network for years without getting caught
+- Will def be utilizing chatGPT family of models for attack support
+
+* APT1 in [action video](https://youtu.be/mYaTCvA2VLQ) | [APT1 NYT Hack](https://youtu.be/88o-uifbJSE) - have a focus on private sector targets
+
+![image](https://user-images.githubusercontent.com/64801585/217351957-1c97f48d-daa1-4d71-857a-b2a599c1523f.png)
+
+**Private Sector Offensive Actors(PSOAs)**
+- "hackers for hire"
+- supplementing government capabilities 
+
+**Hactivists** 
 
 Secrets (Keys Open Doors)
 ---
@@ -185,7 +201,24 @@ Application Authentication
 
 ![image](https://user-images.githubusercontent.com/64801585/217286878-9423ce1c-dd9c-43ae-b0b8-5df76fdc862e.png)
 
+Purple Teaming
+---
 
+* **Purple teaming** - the act of developing highly skilled internal security teams and strong corporate security cultures
+  * In purple teaming, a team of experts takes on the role of both the red team and the blue team with the intention of anticipating attacks
+and addressing vulnerabilities and weaknesses before they can be exploited by malicious third parties. They know what a company’s digital
+assets (the true value of every organization) are, where they are stored, and how to protect them by building better networks and systems.
+  *  With a purple team in place, there is no longer any need to pay external consultants to run a prolonged penetration exercise against a company’s infrastructure, which could cost tens to hundreds of thousands of dollars.
+  * It might be regarded more as a process (that engages red and blue together), as opposed to a unique team in its own right.
+  * **Blue teaming** - the “white-hat” defenders—those who work on a systems-oriented approach, performing analyses of information systems to ensure security, identify security flaws, verify the effectiveness of security measures, and make sure that all security measures continue to be effective after implementation.
+      * Often when you only have a blue team, the final report will be not entirely enacted upon due to - not having the people skills, not having the time, engaging in finger-pointing for weakness discoveries. External security reports are often viewed as a threat to perceived job competency so blue teams become defensive but in the wrong ways. 
+      * The blue team must educate themselves around these TTPs, and build and configure their detection and response capability in-line with these known approaches. 
+  * **Red teaming** - red teams, which are independent groups of professionals who challenge an organization to improve its effectiveness by assuming the role of adversary (attacker). Red teams use the same tools and techniques that real, malicious hackers use.
+    * The red team should be conducting objectives-based assessments that mimic known and quantifiable threat actors. As part of this process, the threat actor’s Tactics, Techniques and Procedures (TTPs) should be known
+    * A blue team should: 
+        * **Automate Entitlement Audits** 
+        *  **Right-sizing permission policies** - achieved with zero cost and performance hit.
+        * **Alter default CSP Iam policies** -there are two times more unused or excessive permissions within builtin CSP policies than in customer-created policies.
 
 - **Penetration tester** - performs a security assessment of an organization’s computer network. A penetration tester will often work alone and is not expected to perform the same in-depth attack as a red team would.
 - **Principle of Least Privilege** - 
@@ -196,53 +229,7 @@ operations.
 - **Tactics, Techniques and Procedures (TTP)** - The behavior of an actor. A tactic is the highest-level description of this behavior, while techniques give a more detailed description of behavior in the context of a tactic, and procedures an even lower-level, highly detailed description in the context of a technique. [NIST source](https://csrc.nist.gov/glossary/term/tactics_techniques_and_procedures)
 * **Threat** - an agent or event that could exploit a weakness (vulnerability), where successful exploitation will result in an impact on an asset.
 - **Zero Day** - a highly sensitive vulnerability unknown to the product developer and exploited before any available patch has been issued.
-- **Zero Trust** 
 
-> Zero trust (ZT) provides a collection of concepts and ideas designed to minimize
-uncertainty in enforcing accurate, least privilege per-request access decisions in
-information systems and services in the face of a network viewed as compromised. 
-
-> Zero trust architecture (ZTA) is an enterprise’s cybersecurity plan that utilizes zero trust
-concepts and encompasses component relationships, workflow planning, and access
-policies. 
-
-> Therefore, a zero trust enterprise is the network infrastructure (physical and
-virtual) and operational policies that are in place for an enterprise as a product of a zero
-trust architecture plan.
-
-Zero trust security models assume that an attacker is present in the environment and that an enterprise-owned environment is no
-different—or no more trustworthy—than any nonenterprise-owned environment.
-
-Zero trust requires continual analysis, evaluation of risk to assets/business-functions and mitigation. 
-
-These protections usually involve minimizing access to resources (such as data and compute resources and applications/services) to only those subjects and assets identified as needing access as well as continually authenticating and authorizing the identity and security
-posture of each access request.
-
-A zero-trust architecture is designed to prevent data breaches and limit internal lateral movement.
-
-**Zero Trust Principles** 
-1. All data sources and computing services are considered resources.
-2. All communication is secured regardless of network location.
-3. Access to individual enterprise resources is granted on a per-session basis.
-4. Access to resources is determined by dynamic policy...
-5. The enterprise monitors and measures the integrity and security posture of all owned and associated assets.
-6. All resource authentication and authorization are dynamic and strictly enforced before access is allowed.
-7. The enterprise collects as much information as possible about the current state of assets, network infrastructure and communications and uses it to improve its security posture.
-
-**Zero Trust Network Assumptions**
-1. The entire enterprise private network is not considered an implicit trust zone.
-2. Devices on the network may not be owned or configurable by the enterprise.
-3. No resource is inherently trusted.
-4. Not all enterprise resources are on enterprise-owned infrastructure.
-5. Remote enterprise subjects and assets cannot fully trust their local network connection.
-6. Assets and workflows moving between enterprise and nonenterprise infrastructure should have a consistent security policy and posture.
-
-PenTesting (GCP)
----
-
-> If you plan to evaluate the security of your Cloud Platform infrastructure with penetration testing, you are not required to contact us. You will have to abide by the Cloud Platform[ Acceptable Use Policy](https://cloud.google.com/terms/aup) and[ Terms of Service](https://cloud.google.com/terms/) and ensure that your tests only affect your projects (and not other customers’ applications).
-
-[GCP Privilege Escalation Tutorial](https://about.gitlab.com/blog/2020/02/12/plundering-gcp-escalating-privileges-in-google-cloud-platform/)
 
 Tools
 ---
@@ -270,7 +257,7 @@ Tools
 - [Prisma Cloud CIEM](https://www.paloaltonetworks.com/prisma/cloud/cloud-infrastructure-entitlement-mgmt)
 - [Auth0](https://auth0.com/) - [acquired](https://auth0.com/blog/okta-acquisition-announcement/) by Okta. 
 - [GCP Cloud Key Management](https://cloud.google.com/security-key-management)
-- [HashiCorp Vault](https://www.vaultproject.io/) - **Hashicorp Vault**
+- [HashiCorp Vault](https://www.vaultproject.io/)
   * Vault allows you to centrally manage and securely store secrets across on-premises infrastructure and the cloud using a single system. Vault, running as a centralized service, enables IT teams and organizations to provide secrets management and data encryption services across large fleets of applications and engineering teams, all while globally managing policies and delivering consistent security through a single workflow.
   * Vault API exposes cryptographic operations for developers to secure sensitive data without exposing encryption keys. 
   * Vault can act as a certificate authority, providing dynamic short-lived certificates to secure communications with SSL/TLS. 
@@ -306,7 +293,8 @@ Links
 - [12 Risks for Serverless Applications](https://cloudsecurityalliance.org/blog/2019/02/11/critical-risks-serverless-applications/)
 - OWASP [Cloud Native Application Security Top 10](https://owasp.org/www-project-cloud-native-application-security-top-10/)
 - OWASP [Top Ten Application Security Risks](https://owasp.org/www-project-top-ten/)
-
+- [GCP Privilege Escalation Tutorial](https://about.gitlab.com/blog/2020/02/12/plundering-gcp-escalating-privileges-in-google-cloud-platform/)
+- [Okta](https://www.channelfutures.com/security/okta-confirms-another-breach-this-time-source-code-stolen#:~:text=Okta%20has%20acknowledged%20a%20breach,code%20repositories%2C%E2%80%9D%20it%20said.) - [3x breeched](https://www.spiceworks.com/it-security/data-security/news/okta-source-code-breach/) in 2022 once via Github.
 
 
 
