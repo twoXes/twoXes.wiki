@@ -323,6 +323,11 @@ Products
 - [Auth0](https://auth0.com/) - [acquired](https://auth0.com/blog/okta-acquisition-announcement/) by Okta. 
 
 
+DataSets
+---
+
+- [LogHub](https://github.com/logpai/loghub) - github collection of system log datasets for log analysis research 
+
 Links
 ---
 
