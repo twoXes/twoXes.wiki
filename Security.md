@@ -1,3 +1,6 @@
+Cloud Security Overview
+---
+
 ![image](https://user-images.githubusercontent.com/64801585/217550958-af98a561-4593-4c3b-a0fc-c35ac7816780.png)
 
 ![image](https://github.com/twoXes/twoXes/blob/main/img/cloudSecurity.png)
@@ -48,6 +51,8 @@ can be achieved with zero cost and performance hit. [source](https://www.paloalt
 
 Identify First Security
 ---
+
+CloudSec is a different world. If you went to Mars with the same habits you had on earth you would not last very long. CloudSec begins with Identity and Authorization, making it a very different set of patterns than traditional network focused security. Identity-First is how you secure your crown jewels in the cloud. 
 
 > Access is the gateway to the crown jewels of an organization. Access controls form an important line of defense to protect these assets against inappropriate access. It is essential to address the principle of least privilege and separation of duties while granting the minimum required access only when it is needed. [source](https://www2.deloitte.com/content/dam/Deloitte/us/Documents/risk/us-cloud-and-identity-and-access-management.pdf)
 
