@@ -578,13 +578,18 @@ CIS GCP Policy Checklist
 
 We recommend the creation of one central Cloud Billing account that lives in your Organization.
 
-Labels in GCP ensure that the right teams are paying for the cloud services they use. By introducing a consistent labeling structure, detailed granular costs are categorized and the results can then be made transparent in Reporting. A labeling strategy should follow your organization’s chargeback mechanism, which will help identify the kinds of labels necessary so it is easy to see who to charge during invoicing. 
+**Labels** in GCP ensure that the right teams are paying for the cloud services they use. By introducing a consistent labeling structure, detailed granular costs are categorized and the results can then be made transparent in Reporting. 
+* A labeling strategy should follow your organization’s chargeback mechanism, which will help identify the kinds of labels necessary so it is easy to see who to charge during invoicing. 
+* Cost allocation labeling should be done at the project level. 
+* A set of globally-applicable labels that are applied to all projects at creation should be agreed upon.
+* Avoid multi-tenant GCP projects in which you need to label costs at the resource level as this adds much complexity.
+* You will need to understand cost center reporting requirements before defining this labeling strategy. For example, do costs need to be 
+aggregated and split by department? Business unit? Environment?
+* Apply labels according to the labeling strategy at project creation via an automation process.
 
 ![image](https://user-images.githubusercontent.com/64801585/220439897-109f20f1-5edb-4da5-b675-aa055c1397ce.png)
 
 ![image](https://user-images.githubusercontent.com/64801585/220446561-e6b20c43-f0ab-4596-b530-e8c6d516ece4.png)
-
-
 
 Building Secure and Reliable Systems Book
 ---
@@ -680,8 +685,7 @@ countermeasures you have in place to prevent or mitigate each attack.
 * List any known vulnerabilities or potentially insecure dependencies.
 
 
-Accommodating security and reliability requirements in an existing system often requires significant design changes, major refactorings, or even partial rewrites, and
-can become very expensive and time consuming. 
+Accommodating security and reliability requirements in an existing system often requires significant design changes, major refactorings, or even partial rewrites, and can become very expensive and time consuming. 
 
 In order to apply the most appropriate controls and avoid an all-or-nothing mentality, you need to classify access based on impact, security risk, and/or criticality - **classify access based on risk**. Your classifications should be clearly defined, consistently applied, and broadly understood so people can design systems and services that "speak" that language. 
 
