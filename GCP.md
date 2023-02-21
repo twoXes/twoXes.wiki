@@ -578,14 +578,19 @@ CIS GCP Policy Checklist
 
 We recommend the creation of one central Cloud Billing account that lives in your Organization.
 
-**Labels** in GCP ensure that the right teams are paying for the cloud services they use. By introducing a consistent labeling structure, detailed granular costs are categorized and the results can then be made transparent in Reporting. 
-* A labeling strategy should follow your organization’s chargeback mechanism, which will help identify the kinds of labels necessary so it is easy to see who to charge during invoicing. 
+**Labels as FinOps tool** 
+
+Labels in GCP ensure that the right teams are paying for the cloud services they use. By introducing a consistent labeling structure, detailed granular costs are categorized and the results can then be made transparent in Reporting. 
+* A labeling strategy should follow your **organization’s chargeback mechanism**, which will help identify the kinds of labels necessary so it is easy to see who to charge during invoicing. 
 * Cost allocation labeling should be done at the project level. 
 * A set of globally-applicable labels that are applied to all projects at creation should be agreed upon.
 * Avoid multi-tenant GCP projects in which you need to label costs at the resource level as this adds much complexity.
 * You will need to understand cost center reporting requirements before defining this labeling strategy. For example, do costs need to be 
 aggregated and split by department? Business unit? Environment?
 * Apply labels according to the labeling strategy at project creation via an automation process.
+* To guard against configuration drift or noncompliance, periodically scan your environment for labeling violations. 
+
+Dashboards/Reporting/Forecasting
 
 ![image](https://user-images.githubusercontent.com/64801585/220439897-109f20f1-5edb-4da5-b675-aa055c1397ce.png)
 
