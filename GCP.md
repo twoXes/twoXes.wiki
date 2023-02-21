@@ -573,12 +573,15 @@ CIS GCP Policy Checklist
 
 ---
 
-Billing
+ FinOps/Billing
 ---
 
 We recommend the creation of one central Cloud Billing account that lives in your Organization.
 
 ![image](https://user-images.githubusercontent.com/64801585/220439897-109f20f1-5edb-4da5-b675-aa055c1397ce.png)
+
+![image](https://user-images.githubusercontent.com/64801585/220446561-e6b20c43-f0ab-4596-b530-e8c6d516ece4.png)
+
 
 
 Building Secure and Reliable Systems Book
