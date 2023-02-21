@@ -617,6 +617,68 @@ Proxies provide:
 
 However, proxies have increased cost, are a potential single point of failure, rely on policy configuration which can be a source of errors. 
 
+**Reliability and security**—unlike many other system characteristics—**are emergent properties** of a system’s design. Both are also difficult to bolt on after the fact, so you should ideally take both into account from the earliest design stages. 
+
+Reliability is an emergent property of design. Reliability emerges from:
+* componentization of applications
+* dependency management
+* communication routing, load balancing 
+* testing design 
+* monitoring 
+
+Security emerges from:
+* componentization 
+* system design implementation 
+* security design, reviews, testing, validation 
+* tooling for monitoring, logging, anomoly detection, incident management 
+
+**Google Design Document Template** (similar to Well Architected Framework?)
+
+
+**Scalability**
+* How does your system scale? Consider both data size increase (if applicable) and
+traffic increase (if applicable).
+* What initial resources will you need?
+
+**Redundancy and reliability**
+* How will the system handle local data loss and transient errors (e.g., tem‐
+porary outages), and how each affects your system 
+* Which systems or components require data backup? How is the data backed up? How is it restored? What happens between the time data is lost and the time it’s
+restored?In the case of a partial loss, can you keep serving? Can you restore only missing portions of your backups to your serving data store?
+
+**Dependency considerations**
+* What happens if your dependencies on other services are unavailable for a
+period of time?
+* Which services must be running in order for your application to start?
+
+**Data integrity**
+* How will you find out about data corruption or loss in your data stores?
+What sources of data loss are detected (user error, application bugs, storage plat‐
+form bugs, site/replica disasters)? How long will it take to notice each of these types of losses?
+* What is your plan to recover from each of these types of losses?
+
+**SLA requirements**
+* What mechanisms are in place for auditing and monitoring the service level guarantees of your application?
+* How can you guarantee the stated level of reliability?
+
+**Security and privacy considerations**
+* What type of potential attacks are relevant for this design and describe the worst-case impact it would have, along with the
+countermeasures you have in place to prevent or mitigate each attack.
+* List any known vulnerabilities or potentially insecure dependencies.
+
+
+Accommodating security and reliability requirements in an existing system often requires significant design changes, major refactorings, or even partial rewrites, and
+can become very expensive and time consuming. 
+
+In order to apply the most appropriate controls and avoid an all-or-nothing mentality, you need to classify access based on impact, security risk, and/or criticality - **classify access based on risk**. Your classifications should be clearly defined, consistently applied, and broadly understood so people can design systems and services that "speak" that language. 
+
+**Least Privilege** best practices applied:  
+* **Small Functional Apis** - avoid open-ended interactive interfaces—instead, design around small functional APIs. This approach allows you to apply the classic security principle of
+least privilege and grant the minimum permissions necessary to perform a particular function. 
+* **Audit authorization**
+  * collect quality audit logs 
+  * assign an auditor that focuses on best practices and security 
+  * test for least privilege and with least privilege to make sure everything operates as it is supposed too. Run role based scenarios. 
 
 
 
