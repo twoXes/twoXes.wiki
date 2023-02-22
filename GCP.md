@@ -671,7 +671,7 @@ Dashboards/Reporting/Forecasting
 |logging.logServices.list | |
 | logging.logs.list | |
 |logging.privateLogEntries.list| |
-|recommender.commitmentUtilizationInsights.get | |
+|[recommender.commitment](https://cloud.google.com/docs/cuds-recommender)UtilizationInsights.get | |
 |recommender.commitmentUtilizationInsights.list | |
 |recommender.commitmentUtilizationInsights.update| |
 |recommender.costInsights.get| |
