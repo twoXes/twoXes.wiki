@@ -671,9 +671,9 @@ Dashboards/Reporting/Forecasting
 |logging.logServices.list | |
 | logging.logs.list | |
 |logging.privateLogEntries.list| |
-|recommender.commitmentUtilizationInsights.get | |
-|recommender.commitmentUtilizationInsights.list | |
-|recommender.commitmentUtilizationInsights.update| |
+|recommender.commitmentUtilizationInsights.get | view resource-based committed use discount recommendations: |
+|recommender.commitmentUtilizationInsights.list | view resource-based committed use discount recommendations |
+|recommender.commitmentUtilizationInsights.update| modify resource-based committed use discount recommendations |
 |recommender.costInsights.get| |
 |recommender.costInsights.list| |
 |recommender.costInsights.update| |
@@ -687,7 +687,7 @@ Dashboards/Reporting/Forecasting
 |recommender.spendBasedCommitmentRecommenderConfig.update| |
 |recommender.usageCommitmentRecommendations.get| view resource-based committed use discount recommendations |
 |recommender.usageCommitmentRecommendations.list| view resource-based committed use discount recommendations |
-|recommender.usageCommitmentRecommendations.update| |
+|recommender.usageCommitmentRecommendations.update | modify resource-based committed use discount recommendations |
 |resourcemanager.projects.createBillingAssignment| |
 |resourcemanager.projects.deleteBillingAssignment| |
 |resourcemanager.projects.get| |
