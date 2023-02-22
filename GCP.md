@@ -671,13 +671,13 @@ Dashboards/Reporting/Forecasting
 |logging.logServices.list | |
 | logging.logs.list | |
 |logging.privateLogEntries.list| |
-|[recommender.commitment](https://cloud.google.com/docs/cuds-recommender)UtilizationInsights.get | |
+|recommender.commitmentUtilizationInsights.get | |
 |recommender.commitmentUtilizationInsights.list | |
 |recommender.commitmentUtilizationInsights.update| |
 |recommender.costInsights.get| |
 |recommender.costInsights.list| |
 |recommender.costInsights.update| |
-|recommender.[spendBasedCommitment](https://cloud.google.com/docs/cuds-spend-based)Insights.get | view spend-based committed use discount recommendations |
+|recommender.spendBasedCommitmentInsights.get | view spend-based committed use discount recommendations |
 |recommender.spendBasedCommitmentInsights.list| view spend-based committed use discount recommendations |
 |recommender.spendBasedCommitmentInsights.update| modify spend-based committed use discount recommendations |
 |recommender.spendBasedCommitmentRecommendations.get| view spend-based committed use discount recommendations |
@@ -695,6 +695,7 @@ Dashboards/Reporting/Forecasting
 
 - [Committed Use Discount Recommender](https://cloud.google.com/docs/cuds-recommender)
 - [Spend vs Resource Based Commitments](https://cloud.google.com/docs/cuds#spend_versus_resource_commitments)
+- [Spend Based Committed Use Discounts](https://cloud.google.com/docs/cuds-spend-based)
 
 Building Secure and Reliable Systems Book
 ---
