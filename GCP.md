@@ -693,6 +693,8 @@ Dashboards/Reporting/Forecasting
 |resourcemanager.projects.get| |
 |resourcemanager.projects.list| |
 
+- [Reccommender](https://cloud.google.com/recommender/docs/key-concepts#recommendations) - A recommender is a service on Google Cloud that provides optimization recommendations for Google Cloud products and resources.
+- [Recommender Insights](https://cloud.google.com/recommender/docs/insights/using-insights#insights) - Machine learning to provide detailed and high quality insights. Insights are findings that you can use to proactively focus on important patterns in resource usage. 
 - [Committed Use Discount Recommender](https://cloud.google.com/docs/cuds-recommender)
 - [Spend vs Resource Based Commitments](https://cloud.google.com/docs/cuds#spend_versus_resource_commitments)
 - [Spend Based Committed Use Discounts](https://cloud.google.com/docs/cuds-spend-based)
