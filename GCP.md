@@ -677,9 +677,9 @@ Dashboards/Reporting/Forecasting
 |recommender.costInsights.get| |
 |recommender.costInsights.list| |
 |recommender.costInsights.update| |
-|recommender.spendBasedCommitmentInsights.get | view spend-based committed use discount recommendations |
-|recommender.spendBasedCommitmentInsights.list| view spend-based committed use discount recommendations |
-|recommender.spendBasedCommitmentInsights.update| modify spend-based committed use discount recommendations |
+|recommender.spendBasedCommitmentInsights.get | view spend-based committed use discount Insights |
+|recommender.spendBasedCommitmentInsights.list| view spend-based committed use discount Insights |
+|recommender.spendBasedCommitmentInsights.update| modify spend-based committed use discount Insights |
 |recommender.spendBasedCommitmentRecommendations.get| view spend-based committed use discount recommendations |
 |recommender.spendBasedCommitmentRecommendations.list| view spend-based committed use discount recommendations|
 |recommender.spendBasedCommitmentRecommendations.update| modify spend-based committed use discount recommendations |
