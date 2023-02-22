@@ -677,23 +677,23 @@ Dashboards/Reporting/Forecasting
 |recommender.costInsights.get| |
 |recommender.costInsights.list| |
 |recommender.costInsights.update| |
-|recommender.spendBasedCommitmentInsights.get | |
-|recommender.spendBasedCommitmentInsights.list| |
-|recommender.spendBasedCommitmentInsights.update| |
-|recommender.spendBasedCommitmentRecommendations.get| |
-|recommender.spendBasedCommitmentRecommendations.list| |
-|recommender.spendBasedCommitmentRecommendations.update| |
+|recommender.[spendBasedCommitment](https://cloud.google.com/docs/cuds-spend-based)Insights.get | view spend-based committed use discount recommendations |
+|recommender.spendBasedCommitmentInsights.list| view spend-based committed use discount recommendations |
+|recommender.spendBasedCommitmentInsights.update| modify spend-based committed use discount recommendations |
+|recommender.spendBasedCommitmentRecommendations.get| view spend-based committed use discount recommendations |
+|recommender.spendBasedCommitmentRecommendations.list| view spend-based committed use discount recommendations|
+|recommender.spendBasedCommitmentRecommendations.update| modify spend-based committed use discount recommendations |
 |recommender.spendBasedCommitmentRecommenderConfig.get| |
 |recommender.spendBasedCommitmentRecommenderConfig.update| |
-|recommender.usageCommitmentRecommendations.get| |
-|recommender.usageCommitmentRecommendations.list| |
+|recommender.usageCommitmentRecommendations.get| view resource-based committed use discount recommendations |
+|recommender.usageCommitmentRecommendations.list| view resource-based committed use discount recommendations |
 |recommender.usageCommitmentRecommendations.update| |
 |resourcemanager.projects.createBillingAssignment| |
 |resourcemanager.projects.deleteBillingAssignment| |
 |resourcemanager.projects.get| |
 |resourcemanager.projects.list| |
 
-</body></html></div>
+[Spend vs Resource Based Commitments](https://cloud.google.com/docs/cuds#spend_versus_resource_commitments)
 
 Building Secure and Reliable Systems Book
 ---
