@@ -674,9 +674,9 @@ Dashboards/Reporting/Forecasting
 |recommender.commitmentUtilizationInsights.get | view resource-based committed use discount recommendations: |
 |recommender.commitmentUtilizationInsights.list | view resource-based committed use discount recommendations |
 |recommender.commitmentUtilizationInsights.update| modify resource-based committed use discount recommendations |
-|recommender.costInsights.get| |
-|recommender.costInsights.list| |
-|recommender.costInsights.update| |
+|recommender.costInsights.get| view Estimated amount of money that you are projected to save (or incur) if you apply a given Insight |
+|recommender.costInsights.list| list Estimated amount of money that you are projected to save (or incur) if you apply a given Insight |
+|recommender.costInsights.update| modify Estimated amount of money that you are projected to save (or incur) if you apply a given Insight |
 |recommender.spendBasedCommitmentInsights.get | view spend-based committed use discount Insights |
 |recommender.spendBasedCommitmentInsights.list| view spend-based committed use discount Insights |
 |recommender.spendBasedCommitmentInsights.update| modify spend-based committed use discount Insights |
