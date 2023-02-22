@@ -598,6 +598,103 @@ Dashboards/Reporting/Forecasting
 
 ![image](https://github.com/twoXes/twoXes/blob/main/img/Screen%20Shot%202023-02-21%20at%2015.04.43.png)
 
+**Billing Account Administrator** has ~90 permissions
+
+| Permission | Description | 
+| ---        |    ---      |
+| billing.accounts.close | |
+| billing.accounts.get ||
+| billing.accounts.getCarbonInformation | |
+| billing.accounts.getIamPolicy | |
+| billing.accounts.getPaymentInfo | |
+| billing.accounts.getPricing | |
+| billing.accounts.getSpendingInformation | |
+| billing.accounts.getUsageExportSpec | |
+| billing.accounts.list | |
+| billing.accounts.move | |
+| billing.accounts.redeemPromotion | |
+| billing.accounts.removeFromOrganization | |
+| billing.accounts.reopen | |
+| billing.accounts.setIamPolicy | | 
+| billing.accounts.update | |
+| billing.accounts.updatePaymentInfo | |
+| billing.accounts.updateUsageExportSpec | |
+|billing.budgets.create | |
+|billing.budgets.delete | |
+|billing.budgets.get | |
+|billing.budgets.list | |
+|billing.budgets.update | |
+|billing.credits.list | |
+|billing.resourceAssociations.create | |
+|billing.resourceAssociations.delete | |
+|billing.resourceAssociations.list | |
+|billing.subscriptions.create | | 
+|billing.subscriptions.get | |
+|billing.subscriptions.list | |
+|billing.subscriptions.update | | 
+|cloudnotifications.activities.list | | 
+|cloudsupport.properties.get | | 
+|cloudsupport.techCases.create | | 
+|cloudsupport.techCases.escalate | |
+|cloudsupport.techCases.get | | 
+|cloudsupport.techCases.list | |
+|cloudsupport.techCases.update | |
+|commerceoffercatalog.documents.get | |
+|commerceoffercatalog.offers.get | |
+|compute.commitments.create | |
+|compute.commitments.get | |
+|compute.commitments.list | |
+|compute.commitments.update | |
+|compute.commitments.updateReservations | |
+|consumerprocurement.accounts.create || 
+|consumerprocurement.accounts.delete | |
+|consumerprocurement.accounts.get | |
+|consumerprocurement.accounts.list| | 
+|consumerprocurement.consents.check | |
+|consumerprocurement.consents.grant | |
+|consumerprocurement.consents.list | |
+|consumerprocurement.consents.revoke | |
+|consumerprocurement.orderAttributions.get | |
+|consumerprocurement.orderAttributions.list | |
+|consumerprocurement.orderAttributions.update| |
+|consumerprocurement.orders.cancel | |
+|consumerprocurement.orders.get | |
+|consumerprocurement.orders.list | |
+|consumerprocurement.orders.modify | |
+|consumerprocurement.orders.place| |
+|dataprocessing.datasources.get | |
+|dataprocessing.datasources.list | |
+|dataprocessing.groupcontrols.get | |
+|dataprocessing.groupcontrols.list | |
+|logging.logEntries.list | |
+|logging.logServiceIndexes.list | |
+|logging.logServices.list | |
+| logging.logs.list | |
+|logging.privateLogEntries.list| |
+|recommender.commitmentUtilizationInsights.get | |
+|recommender.commitmentUtilizationInsights.list | |
+|recommender.commitmentUtilizationInsights.update| |
+|recommender.costInsights.get| |
+|recommender.costInsights.list| |
+|recommender.costInsights.update| |
+|recommender.spendBasedCommitmentInsights.get | |
+|recommender.spendBasedCommitmentInsights.list| |
+|recommender.spendBasedCommitmentInsights.update| |
+|recommender.spendBasedCommitmentRecommendations.get| |
+|recommender.spendBasedCommitmentRecommendations.list| |
+|recommender.spendBasedCommitmentRecommendations.update| |
+|recommender.spendBasedCommitmentRecommenderConfig.get| |
+|recommender.spendBasedCommitmentRecommenderConfig.update| |
+|recommender.usageCommitmentRecommendations.get| |
+|recommender.usageCommitmentRecommendations.list| |
+|recommender.usageCommitmentRecommendations.update| |
+|resourcemanager.projects.createBillingAssignment| |
+|resourcemanager.projects.deleteBillingAssignment| |
+|resourcemanager.projects.get| |
+|resourcemanager.projects.list| |
+
+</body></html></div>
+
 Building Secure and Reliable Systems Book
 ---
 
