@@ -693,7 +693,8 @@ Dashboards/Reporting/Forecasting
 |resourcemanager.projects.get| |
 |resourcemanager.projects.list| |
 
-[Spend vs Resource Based Commitments](https://cloud.google.com/docs/cuds#spend_versus_resource_commitments)
+- [Committed Use Discount Recommender](https://cloud.google.com/docs/cuds-recommender)
+- [Spend vs Resource Based Commitments](https://cloud.google.com/docs/cuds#spend_versus_resource_commitments)
 
 Building Secure and Reliable Systems Book
 ---
