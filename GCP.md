@@ -598,7 +598,12 @@ Dashboards/Reporting/Forecasting
 
 ![image](https://github.com/twoXes/twoXes/blob/main/img/Screen%20Shot%202023-02-21%20at%2015.04.43.png)
 
-**Billing Account Administrator** has ~90 permissions
+**Billing Account Administrator** has ~90 permissions over several APIs:
+* [Cloud Billing](https://cloud.google.com/billing/docs)
+* [Cloud Support](https://cloud.google.com/support/docs/reference/support-api) 
+* [Compute Comittments](https://cloud.google.com/compute/docs/instances/committed-use-discounts-overview)
+* [Consumer Procurement](https://cloud.google.com/marketplace/docs/governance/procurement-requests)
+
 
 | Permission | Description | 
 | ---        |    ---      |
