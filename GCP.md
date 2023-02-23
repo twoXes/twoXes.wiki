@@ -349,20 +349,7 @@ Default GCP Policies (2023)
 
 
 
-
----
-
 **Labels have been deprecated now that tags can be attached to billing. GCP recommends using tags in all cases.**
-
-- [Tags](https://cloud.google.com/resource-manager/docs/tags/tags-overview) provide a way to conditionally allow or deny policies based on whether a resource has a specific tag. 
-- Tags are a separate tool that are used to provide fine-grained control over policies.
-  * Administrators can control the usage of tags by restricting who can create, update, delete, and attach tags to resources.
-  * After you create a tag, you can apply it to resources. You can then create policies that are conditional based on whether a tag is attached to a resource. The policy will take effect based on the presence or absence of the tags attached to resources.
-  * Maximum of 1000 tags in an organization, though this is a soft limit.  
-
-![image](https://user-images.githubusercontent.com/64801585/215375068-761015d7-d069-46bd-a1ff-790b12075896.png)
-
-^ tag hierarchy 
 
 ---
 
@@ -593,6 +580,16 @@ Tag Admins, Tag Users, and Tag Viewers are each defined using the IAM Policy Eng
 
 Tag values are inherited, which greatly facilitates reporting at the level of parent billing organizers. 
 
+- [Tags](https://cloud.google.com/resource-manager/docs/tags/tags-overview) provide a way to conditionally allow or deny policies based on whether a resource has a specific tag. 
+- Tags are a separate tool that are used to provide fine-grained control over policies.
+  * Administrators can control the usage of tags by restricting who can create, update, delete, and attach tags to resources.
+  * After you create a tag, you can apply it to resources. You can then create policies that are conditional based on whether a tag is attached to a resource. The policy will take effect based on the presence or absence of the tags attached to resources.
+  * Maximum of 1000 tags in an organization, though this is a soft limit. 
+
+![image](https://user-images.githubusercontent.com/64801585/215375068-761015d7-d069-46bd-a1ff-790b12075896.png)
+
+^ tag hierarchy 
+
 ---
 Labels as FinOps tool** (Tags have replaced and deprecated Labels)
 
@@ -617,6 +614,7 @@ Dashboards/Reporting/Forecasting
 
 **Billing Account Administrator** role is an owner role for a billing account. Use it to manage payment instruments, configure billing exports, view cost information, link and unlink projects and manage other user roles on the billing account. The role has ~90 permissions over several APIs:
 * [Cloud Billing](https://cloud.google.com/billing/docs)
+  * [Billing Budgets](https://cloud.google.com/billing/docs/reference/budget/rest/v1beta1/billingAccounts.budgets) - A budget is a plan that describes what you expect to spend on Cloud projects, plus the rules to execute as spend is tracked against that plan, (for example, send an alert when 90% of the target spend is met). The budget time period is configurable, with options such as month (default), quarter, year, or custom time period.
 * [Cloud Support](https://cloud.google.com/support/docs/reference/support-api) 
 * [Compute Comittments](https://cloud.google.com/compute/docs/instances/committed-use-discounts-overview)
 * [Consumer Procurement](https://cloud.google.com/marketplace/docs/governance/procurement-requests) - purchase and manage commercial products on Cloud Marketplace
