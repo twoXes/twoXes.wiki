@@ -128,6 +128,9 @@ Principle of Least Privilege
 - review logs all the time (daily if feasible) (use automation)
 - regularly reeevaluate accounts and privileges (monthly or minimum quarterly)  avoid privilege creep 
 - time limited privileges 
+
+Machine Identity
+---
  
 
 Entitlement Management
