@@ -578,6 +578,8 @@ CIS GCP Policy Checklist
 
 We recommend the creation of one central Cloud Billing account that lives in your Organization.
 
+To grant or limit access to Cloud Billing, you can set an IAM policy at the organization level, the Cloud Billing account level, and the project level.
+
 **Labels as FinOps tool** 
 
 Labels in GCP ensure that the right teams are paying for the cloud services they use. By introducing a consistent labeling structure, detailed granular costs are categorized and the results can then be made transparent in Reporting. 
@@ -598,11 +600,16 @@ Dashboards/Reporting/Forecasting
 
 ![image](https://github.com/twoXes/twoXes/blob/main/img/Screen%20Shot%202023-02-21%20at%2015.04.43.png)
 
-**Billing Account Administrator** has ~90 permissions over several APIs:
+**Billing Account Administrator** role is an owner role for a billing account. Use it to manage payment instruments, configure billing exports, view cost information, link and unlink projects and manage other user roles on the billing account. The role has ~90 permissions over several APIs:
 * [Cloud Billing](https://cloud.google.com/billing/docs)
 * [Cloud Support](https://cloud.google.com/support/docs/reference/support-api) 
 * [Compute Comittments](https://cloud.google.com/compute/docs/instances/committed-use-discounts-overview)
-* [Consumer Procurement](https://cloud.google.com/marketplace/docs/governance/procurement-requests)
+* [Consumer Procurement](https://cloud.google.com/marketplace/docs/governance/procurement-requests) - purchase and manage commercial products on Cloud Marketplace
+* [Reccommender](https://cloud.google.com/recommender/docs/key-concepts#recommendations) - A recommender is a service on Google Cloud that provides optimization recommendations for Google Cloud products and resources.
+  * [Recommender Insights](https://cloud.google.com/recommender/docs/insights/using-insights#insights) - Machine learning to provide detailed and high quality insights. Insights are findings that you can use to proactively focus on important patterns in resource usage. 
+  * [Committed Use Discount Recommender](https://cloud.google.com/docs/cuds-recommender)
+  * [Spend vs Resource Based Commitments](https://cloud.google.com/docs/cuds#spend_versus_resource_commitments)
+  * [Spend Based Committed Use Discounts](https://cloud.google.com/docs/cuds-spend-based)
 
 
 | Permission | Description | 
@@ -613,7 +620,7 @@ Dashboards/Reporting/Forecasting
 | billing.accounts.getIamPolicy | |
 | billing.accounts.getPaymentInfo | |
 | billing.accounts.getPricing | |
-| billing.accounts.getSpendingInformation | |
+| billing.accounts.getSpendingInformation | grants permission to a user to view the costs of all projects under a Cloud Billing account |
 | billing.accounts.getUsageExportSpec | |
 | billing.accounts.list | |
 | billing.accounts.move | |
@@ -698,11 +705,7 @@ Dashboards/Reporting/Forecasting
 |resourcemanager.projects.get| |
 |resourcemanager.projects.list| |
 
-- [Reccommender](https://cloud.google.com/recommender/docs/key-concepts#recommendations) - A recommender is a service on Google Cloud that provides optimization recommendations for Google Cloud products and resources.
-- [Recommender Insights](https://cloud.google.com/recommender/docs/insights/using-insights#insights) - Machine learning to provide detailed and high quality insights. Insights are findings that you can use to proactively focus on important patterns in resource usage. 
-- [Committed Use Discount Recommender](https://cloud.google.com/docs/cuds-recommender)
-- [Spend vs Resource Based Commitments](https://cloud.google.com/docs/cuds#spend_versus_resource_commitments)
-- [Spend Based Committed Use Discounts](https://cloud.google.com/docs/cuds-spend-based)
+
 
 Building Secure and Reliable Systems Book
 ---
