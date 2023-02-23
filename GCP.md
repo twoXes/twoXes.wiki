@@ -576,11 +576,24 @@ CIS GCP Policy Checklist
  FinOps/Billing
 ---
 
-We recommend the creation of one central Cloud Billing account that lives in your Organization.
+> We recommend the creation of one central Cloud Billing account that lives in your Organization. To grant or limit access to Cloud Billing, you can set an IAM policy at the organization level, the Cloud Billing account level, and the project level.
 
-To grant or limit access to Cloud Billing, you can set an IAM policy at the organization level, the Cloud Billing account level, and the project level.
+**Driving Cloud Finops w/ Tags**
 
+To avoid problems with Labels or Tags, we suggest starting with a “demand side” approach to generating tagging policies, rather than a “supply side” approach. 
+  * In the **“supply side” approach**, technical leaders and FinOps practitioners conjure their own tagging taxonomies based on their personal ideas of what Tags or Labels “may” be useful. This can lead to unnecessary key-value pairs or a lack of useful key-value pairs, which is why we suggest avoiding this approach. 
+ * In a **“demand side” approach**, on the other hand, all interested parties in finance, accounting, management, and technical teams share their current and anticipated reporting needs in working sessions to determine Tag and Label taxonomies. From there, practitioners should determine which tag or label key-value pairs will support the desired reporting, and ensure that those key-value pairs and only those key value pairs are enforced as part of the policy. Ideally, teams should clearly document tagging and labeling policies, including details on permitted values, governance measures in place, and rationale for the key-value pairs.
+  * To maintain strong governance, it’s critical that you perform a **regular cadence of checks for tagging coverage** to ensure that values are accurate and conform to the policies.
+  * **junk labelling** - “Production,” “prod,” “prd,” and various misspellings in the Production State label. 
 
+Tag Admins, Tag Users, and Tag Viewers are each defined using the IAM Policy Engine before a single Tag can be created.
+* Tag Admins have the ability to define not only the Tag fields but a full, restricted set of possible values for each. Admins can also define what level of enforcement to employ — such as constraints on untagged resources. 
+* Tag Users have the ability to populate the tag fields
+* Tag Viewer can report against tags.
+
+Tag values are inherited, which greatly facilitates reporting at the level of parent billing organizers. 
+
+---
 Labels as FinOps tool** (Tags have replaced and deprecated Labels)
 
 *Labels in GCP ensure that the right teams are paying for the cloud services they use. By introducing a consistent labeling structure, detailed granular costs are categorized and the results can then be made transparent in Reporting.* 
@@ -592,6 +605,7 @@ Labels as FinOps tool** (Tags have replaced and deprecated Labels)
 aggregated and split by department? Business unit? Environment?*
 * *Apply labels according to the labeling strategy at project creation via an automation process.*
 * *To guard against configuration drift or noncompliance, periodically scan your environment for labeling violations.*
+---
 
 Dashboards/Reporting/Forecasting
 
