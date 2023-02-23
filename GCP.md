@@ -581,11 +581,9 @@ We recommend the creation of one central Cloud Billing account that lives in you
 To grant or limit access to Cloud Billing, you can set an IAM policy at the organization level, the Cloud Billing account level, and the project level.
 
 
-**Labels as FinOps tool** 
+Labels as FinOps tool** (Tags have replaced and deprecated Labels)
 
-Tags have replaced and deprecated Labels - does this still apply? 
-
-Labels in GCP ensure that the right teams are paying for the cloud services they use. By introducing a consistent labeling structure, detailed granular costs are categorized and the results can then be made transparent in Reporting. 
+*Labels in GCP ensure that the right teams are paying for the cloud services they use. By introducing a consistent labeling structure, detailed granular costs are categorized and the results can then be made transparent in Reporting. 
 * A labeling strategy should follow your **organization’s chargeback mechanism**, which will help identify the kinds of labels necessary so it is easy to see who to charge during invoicing. 
 * Cost allocation labeling should be done at the project level. 
 * A set of globally-applicable labels that are applied to all projects at creation should be agreed upon.
@@ -593,7 +591,7 @@ Labels in GCP ensure that the right teams are paying for the cloud services they
 * You will need to understand cost center reporting requirements before defining this labeling strategy. For example, do costs need to be 
 aggregated and split by department? Business unit? Environment?
 * Apply labels according to the labeling strategy at project creation via an automation process.
-* To guard against configuration drift or noncompliance, periodically scan your environment for labeling violations. 
+* To guard against configuration drift or noncompliance, periodically scan your environment for labeling violations.*
 
 Dashboards/Reporting/Forecasting
 
