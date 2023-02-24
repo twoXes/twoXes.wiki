@@ -1,6 +1,8 @@
+Zero knowledge (ZK) proof and argument systems are automated protocols that replace human auditors as a means of guaranteeing computational integrity over confidential data for any efficient computation eliminating corruptibility and reducing costs.
+
 Zero knowledge proofs are a privacy enhancing technology. 
 
-a ZK proof can be trusted completely, even if the side who's trying to prove their claim (usually referred to as "the prover") has unlimited computational power.
+A ZK proof can be trusted completely, even if the side who's trying to prove their claim (usually referred to as "the prover") has unlimited computational power.
 
 Zero Knowledge Proofs means that PII would not need to be stored in databases, greatly reducing the amount of crown jewels a company has to retain, lessening risk, costs in security, and increasing privacy. 
 
