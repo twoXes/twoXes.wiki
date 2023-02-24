@@ -1,0 +1,1 @@
+Zero Knowledge Proofs means that PII would not need to be stored in databases, greatly reducing the amount of crown jewels a company has to retain, lessening risk, costs in security, and increasing privacy. 
