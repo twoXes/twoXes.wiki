@@ -2,10 +2,12 @@ Money History
 ---
 
 * 1532 - Machiavelli "The Prince"
+* 1602 - Trading of stocks on the Amsterdam market 
 * 1609 - The Amsterdam Exchange Bank - central bank in a multiple currency world 
 * 1634 - Dutch [Tulip Bubble](https://www.investopedia.com/terms/d/dutch_tulip_bulb_market_bubble.asp)
 * 1656 - [Swedish Riksbank](https://www.riksbank.se/en-gb/) lent amounts in excess of its metallic reserve; first central bank 
 * 1694 - [Bank of England](https://www.bankofengland.co.uk/) - specially favored bank created to assist the government (originally with war financing)
+* 1698 - Trading of stocks on the London Market 
 * 1803 - Thomas Malthus "The Principle of Population"
 * 1913 - U.S. federal reserve established 
 * 1925 - Florida [Land Boom](http://floridahistory.org/landboom.htm)
@@ -87,6 +89,8 @@ Designated Stock Exchanges
 - United States: NYSE Arca
 - United States: NYSE MKT
 - United States: Nasdaq PHLX
+
+[Shadow Banking](https://www.investopedia.com/terms/s/shadow-banking-system.asp)
 
 **Decentralized Finance** (DeFi) is a competitive, contestable, composable and non-custodial financial ecosystem built on technology that does not require a central organization to operate and that has no safety net. [bis source](https://www.bis.org/publ/work1066.pdf)
 
