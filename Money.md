@@ -7,6 +7,7 @@ Money History
 * 1634 - Dutch [Tulip Bubble](https://www.investopedia.com/terms/d/dutch_tulip_bulb_market_bubble.asp)
 * 1656 - [Swedish Riksbank](https://www.riksbank.se/en-gb/) lent amounts in excess of its metallic reserve; first central bank 
 * 1694 - [Bank of England](https://www.bankofengland.co.uk/) - specially favored bank created to assist the government (originally with war financing)
+* 1689 - Two Treatises of Government (John Locke)
 * 1698 - Trading of stocks on the London Market 
 * 1803 - Thomas Malthus "The Principle of Population"
 * 1913 - U.S. federal reserve established 
