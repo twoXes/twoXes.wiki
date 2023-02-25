@@ -1,3 +1,5 @@
+[Saving $7M not being on the Cloud](https://world.hey.com/dhh/we-stand-to-save-7m-over-five-years-from-our-cloud-exit-53996caa)
+
 Cloud SaaS Products
 ---
 
