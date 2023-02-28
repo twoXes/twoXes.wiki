@@ -13,8 +13,6 @@ A cloud native application is engineered to run on a platform and is designed fo
 * **Operability** adds control of application life cycles from inside the application instead of relying on external processes and monitors.  
 * **Observability** provides information to answer questions about application state.
 
-[Saving $7M not being on the Cloud](https://world.hey.com/dhh/we-stand-to-save-7m-over-five-years-from-our-cloud-exit-53996caa)
-
 MulitCloud
 ---
 * **Workflow portability** -  developers have one workflow with cloud-independent DevOps processes and frameworks for making deployment decisions.  
@@ -134,3 +132,9 @@ Disaster [recovery strategies](https://docs.aws.amazon.com/whitepapers/latest/di
   * You can run your workload simultaneously in multiple Regions as part of a multi-site active/active or hot standby active/passive strategy. 
   * Multi-site active/active serves traffic from all regions to which it is deployed, whereas hot standby serves traffic only from a single region, and the other Region(s) are only used for disaster recovery. 
   * With a multi-site active/active approach, users are able to access your workload in any of the Regions in which it is deployed.
+
+Links
+---
+
+[Saving $7M not being on the Cloud](https://world.hey.com/dhh/we-stand-to-save-7m-over-five-years-from-our-cloud-exit-53996caa)
+
