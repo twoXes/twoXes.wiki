@@ -1,4 +1,26 @@
+> "Cloud native infrastructure is infrastructure that is hidden behind useful abstractions, controlled by APIs, managed by software, and has the purpose of running applications. Running infrastructure with these traits gives rise to a new pattern for managing that infrastructure in a scalable, efficient way." 
+
+[Cloud Native](https://www.capitalone.com/software/blog/what-is-cloud-native/) 
+---
+
+A cloud native application is engineered to run on a platform and is designed for: 
+* **Resiliency**  
+  * Embraces failures instead of trying to prevent them; it takes advantage of the dynamic nature of running on a platform.  
+  * Resilience (roughly synonymous with fault tolerance) is a measure of how well a system withstands and recovers from errors and faults. A system can be considered resilient if it can continue operating correctly—possibly at a reduced level—rather than failing completely when some part of the system fails. Capital One 
+* **Agility** allows for fast deployments and quick iterations.  
+* **Operability** adds control of application life cycles from inside the application instead of relying on external processes and monitors.  
+* **Observability** provides information to answer questions about application state.
+
 [Saving $7M not being on the Cloud](https://world.hey.com/dhh/we-stand-to-save-7m-over-five-years-from-our-cloud-exit-53996caa)
+
+MulitCloud
+---
+* **Workflow portability** -  developers have one workflow with cloud-independent DevOps processes and frameworks for making deployment decisions.  
+* **Application portability** -  applications can run on any cloud + cloud-specific services are abstracted. Application portability is hard to attain because it requires engineering interfaces as abstractions. It also leaves organizations using only the features that are common to all clouds so they miss out on any specialty capabilities that could improve their processes. 
+* **DR portability** - applications can fail over to another cloud with limited downtime. 
+** Workload portability** - organizations shift application workloads between multiple clouds dynamically (for example: autoscaling servers for background jobs). 
+* **Data portability** - lets users take their data from a service and transfer or “port” it elsewhere, typically through an API.
+  * **Data Gravity** Data and applications are naturally attracted to each other, primarily because the closer apps are to data, the more they can avoid latency and increase throughput...As datasets grow larger (and gain more “gravity”) they pull more applications, services and processing power into their orbit...as you amass more data in one cloud, and more of your apps and services rely on that data, it becomes increasingly difficult, not to mention costly, to move that data to another cloud. It’s a vicious cycle that can impede companies from effectively operating a distributed architecture across multiple clouds.  
 
 Cloud SaaS Products
 ---
