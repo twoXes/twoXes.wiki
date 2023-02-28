@@ -8,7 +8,11 @@
 
 > Real time reporting + just-in-time processes + teams working together = FinOps
 
+* Even though cloud spending is now a material amount of IT spend, the cloud operating model is still immature. As companies move away from the fixed-cost data center model and toward the cloud with its variable-cost, consumption-based model, they must transform their financial operations, just as they did their development ones 
+
 Five FinOps Building Blocks 
+---
+
 * **Accountability and enablement** – centralized cross-functional team to establish governance and set standards for managing spend  
   * Suggested Metric - % of leaders trained/certified across org focusing on leaders most releveant to cloud 
 * **Measurement and realization** – KPI to measure transformation success 
@@ -23,8 +27,6 @@ Five FinOps Building Blocks
   * Single pane reporting dashboard for stakeholder tracking  
   * Automation for policies and alerts  
   * Suggested Metric - # of automation reccomendations implemented / total list of automated reccomendations that result in cost savings = FinOps automation %
-
-* Even though cloud spending is now a material amount of IT spend, the cloud operating model is still immature. As companies move away from the fixed-cost data center model and toward the cloud with its variable-cost, consumption-based model, they must transform their financial operations, just as they did their development ones 
 
 Central FinOps Team
 ---
