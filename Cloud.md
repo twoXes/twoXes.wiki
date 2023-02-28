@@ -1,7 +1,9 @@
-> "Cloud native infrastructure is infrastructure that is hidden behind useful abstractions, controlled by APIs, managed by software, and has the purpose of running applications. Running infrastructure with these traits gives rise to a new pattern for managing that infrastructure in a scalable, efficient way." 
 
 [Cloud Native](https://www.capitalone.com/software/blog/what-is-cloud-native/) 
 ---
+
+> "Cloud native infrastructure is infrastructure that is hidden behind useful abstractions, controlled by APIs, managed by software, and has the purpose of running applications. Running infrastructure with these traits gives rise to a new pattern for managing that infrastructure in a scalable, efficient way." 
+
 
 A cloud native application is engineered to run on a platform and is designed for: 
 * **Resiliency**  
