@@ -73,7 +73,7 @@ Concepts
 - [Black Scholes](https://corporatefinanceinstitute.com/resources/derivatives/black-scholes-merton-model/) - used to determine the fair prices of stock options based on six variables: [volatility](https://corporatefinanceinstitute.com/resources/knowledge/trading-investing/volatility-vol/), type, underlying stock price, [strike price](https://corporatefinanceinstitute.com/resources/knowledge/trading-investing/strike-price/), time, and risk-free rate. It is an accurate determinant of European option prices and does not accurately value stock options in the US.
 - **Decentralized Finance** (DeFi) is a competitive, contestable, composable and non-custodial financial ecosystem built on technology that does not require a central organization to operate and that has no safety net. [bis source](https://www.bis.org/publ/work1066.pdf)
 - [Dividend Payout Ratio](https://www.investopedia.com/terms/d/dividendpayoutratio.asp)
-- **Modern Portfolio Theory** = asset class diversification (don't put all your eggs in one basket) 
+- **Modern Portfolio Theory** - asset class diversification (don't put all your eggs in one basket) 
 - [Shadow Banking](https://www.investopedia.com/terms/s/shadow-banking-system.asp)
 - Repo (Repurchase Agreement) - short term collatorized Loans 
 - [Yield to Maturity](https://www.investopedia.com/terms/y/yieldtomaturity.asp) - the total rate of return that will have been earned by a bond when it makes all interest payments and repays the original principal - is the internal rate of return (IRR) if held to maturity.
