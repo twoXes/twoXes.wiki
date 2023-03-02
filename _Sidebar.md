@@ -16,5 +16,6 @@
 * [Machine Learning](https://github.com/twoXes/twoXes/wiki/Machine-Learning)
 * [Audio](https://github.com/twoXes/twoXes/wiki/Audio)
 * [Languages](https://github.com/twoXes/twoXes/wiki/Languages)
-* [Money](https://github.com/twoXes/twoXes/wiki/Money)
+* [History](https://github.com/twoXes/twoXes/wiki/History)
+  * [Money](https://github.com/twoXes/twoXes/wiki/Money)
 * [Zero Knowledge](https://github.com/twoXes/twoXes/wiki/Zero-Knowledge) 
