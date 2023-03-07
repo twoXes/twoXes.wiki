@@ -35,6 +35,23 @@ Money History
 
 > Moody’s indicates that only 18 of the 45,000 municipal bonds that they rated have defaulted since 1970 (1 in every 2,500)"
 
+---
+
+Financial Statements 
+--- 
+
+* 10-Qs are generally unaudited, with the company having to file separate reports regarding audit adjustments later on.
+
+Income Statement 
+---
+
+- **comprehensiveIncomeNetOfTax** - Comprehensive Income (Loss), Net of Tax, Attributable to Parent, Total. Amount after tax of increase (decrease) in equity from transactions and other events and circumstances from net income and other comprehensive income, attributable to parent entity. Excludes changes in equity resulting from investments by owners and distributions to owners. 
+- **IncomeTaxExpenseBenefit** - Amount of current income tax expense (benefit) and deferred income tax expense (benefit) pertaining to continuing operations. The total deferred tax expense or benefit for the year generally equals the change between the beginning-of-year and end-of-year balances of deferred tax accounts on the balance sheet. 
+- **Net Income (NetIncomeLoss)** - The portion of profit or loss for the period, net of income taxes. Total income - (expenses, taxes, interest)
+- **Cash Flow From Financing (NetCashProvidedByUsedInFinancingActivities)** - Amount of cash inflow (outflow) from financing activities, including discontinued operations. Financing activity cash flows include obtaining resources from owners and providing them with a return on, and a return of, their investment; borrowing money and repaying amounts borrowed, or settling the obligation; and obtaining and paying for other resources obtained from creditors on long-term credit. 
+- **Cash Flow From Investing (NetCashProvidedByUsedInInvestingActivities)** - Amount of cash inflow (outflow) from investing activities, including discontinued operations. Investing activity cash flows include making and collecting loans and acquiring and disposing of debt or equity instruments and property, plant, and equipment and other productive assets.  
+- **Change In Cash and Cash Equivalents (CashAndCashEquivalentsPeriodIncreaseDecrease)** - Amount of increase (decrease) in cash and cash equivalents. Cash and cash equivalents are the amount of currency on hand as well as demand deposits with banks or financial institutions. Includes other kinds of accounts that have the general characteristics of demand deposits. Also includes short-term, highly liquid investments that are both readily convertible to known amounts of cash and so near their maturity that they present insignificant risk of changes in value because of changes in interest rates. Includes effect from exchange rate changes.
+
 Bail-In
 ---
 - [Bail In Regulation](https://laws.justice.gc.ca/eng/regulations/SOR-2018-57/page-1.html)
