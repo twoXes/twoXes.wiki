@@ -37,6 +37,11 @@ Money History
 
 ---
 
+Metrics
+---
+
+- **[Gordon Equation](https://www.investopedia.com/terms/g/gordongrowthmodel.asp)**
+
 Financial Statements 
 --- 
 
