@@ -35,8 +35,6 @@ Money History
 
 > Moody’s indicates that only 18 of the 45,000 municipal bonds that they rated have defaulted since 1970 (1 in every 2,500)"
 
----
-
 Metrics
 ---
 
