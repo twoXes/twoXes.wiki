@@ -39,9 +39,9 @@ Metrics
 ---
 
 - [Return on Equity](https://www.axiory.com/trading-resources/technical-indicators/stock-fundamental-indicators#:~:text=The%20most%20essential%20fundamental%20indicators,a%20profit%20for%20its%20shareholders.) - ROE is calculated by dividing net profit by shareholders' equity. 
-* It is considered best practice to calculate ROE based on average equity over a period because of the mismatch between the income statement and the balance sheet.
-* Whether an ROE is deemed good or bad will depend on what is normal among a stock’s peers.
-* A good rule of thumb is to target an ROE that is equal to or just above the average for the company's sector
+  * It is considered best practice to calculate ROE based on average equity over a period because of the mismatch between the income statement and the balance sheet.
+  * Whether an ROE is deemed good or bad will depend on what is normal among a stock’s peers.
+  * A good rule of thumb is to target an ROE that is equal to or just above the average for the company's sector
 - [Gordon Equation](https://www.investopedia.com/terms/g/gordongrowthmodel.asp)
 
 
