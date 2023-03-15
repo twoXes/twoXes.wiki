@@ -38,7 +38,7 @@ Money History
 Metrics
 ---
 
-- [Return on Equity](https://www.axiory.com/trading-resources/technical-indicators/stock-fundamental-indicators#:~:text=The%20most%20essential%20fundamental%20indicators,a%20profit%20for%20its%20shareholders.) - ROE is calculated by dividing net profit by shareholders' equity
+- [Return on Equity](https://www.axiory.com/trading-resources/technical-indicators/stock-fundamental-indicators#:~:text=The%20most%20essential%20fundamental%20indicators,a%20profit%20for%20its%20shareholders.) - ROE is calculated by dividing net profit by shareholders' equity. It is considered best practice to calculate ROE based on average equity over a period because of the mismatch between the income statement and the balance sheet.
 - [Gordon Equation](https://www.investopedia.com/terms/g/gordongrowthmodel.asp)
 
 
