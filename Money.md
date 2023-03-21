@@ -103,7 +103,12 @@ Concepts
 - [Shadow Banking](https://www.investopedia.com/terms/s/shadow-banking-system.asp)
 - Repo (Repurchase Agreement) - short term collatorized Loans 
 - [Yield to Maturity](https://www.investopedia.com/terms/y/yieldtomaturity.asp) - the total rate of return that will have been earned by a bond when it makes all interest payments and repays the original principal - is the internal rate of return (IRR) if held to maturity.
-
+- **CoCos** (Contingent Convertibles) - In the banking industry, their use helps to shore up a bank's [balance sheets](https://www.investopedia.com/terms/b/balancesheet.asp) by allowing it to convert its debt to stock if specific capital conditions arise. 
+  * Contingent convertibles were created to help undercapitalized banks and prevent another financial crisis like the 2007-2008 global financial crisis.
+  * The primary investors for CoCos are individual investors in Europe and Asia and private banks.
+  * The use of CoCos has not been introduced in the U.S. banking industry.
+  * have a strike price, where the bond converts into stock.
+  * A bank struggling financially does not have to repay the bond, make interest payments, or convert the bond to stock.
 
 Links
 ---
