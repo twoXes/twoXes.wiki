@@ -135,5 +135,216 @@
 
 >  During the so-called noisy intermediate-scale quantum era, when quantum devices will be plagued by high error rates that limit their functionality, quantum-inspired algorithms (quantum algorithms running on a classical computer) and hybrid approaches (mixing quantum and classical computing) could help businesses create significant value and prepare for the longer-term quantum leap
 
+## References 
+
+(2020) [Power in Data in Quantum Machine Learning](https://arxiv.org/pdf/2011.01938.pdf)
+
+(2020) [Long-Range Coherence and Multiple Steady States in a Lossy Qubit Array](https://arxiv.org/pdf/2004.07981.pdf)
+
+(2020) [Quantum Computational Advantage Using Photons](https://science.sciencemag.org/content/early/2020/12/02/science.abe8770)
+
+(2020) [Teleportation Systems Toward a Quantum Internet](https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.1.020317)
+
+(2020) [Option Pricing Using Quantum Computers](https://arxiv.org/pdf/1905.02666.pdf) 
+
+(2020) [Towards Post-Quantum Blockchain: A Review on Blockchain Cryptography Resistant to Quantum Computing Attacks](https://ieeexplore.ieee.org/document/8967098)
+
+(2020) [A novel quantum blockchain scheme base on quantum entanglement and DPoS](https://link.springer.com/article/10.1007/s11128-020-02915-y)
+
+(2020) [Quantum Candies and Quantum Cryptography](https://arxiv.org/pdf/2011.02837.pdf)
+
+(2020) [Even more efficient quantum computations of chemistry
+through tensor hypercontraction](https://arxiv.org/pdf/2011.03494.pdf)
+
+(2020) [Quantum Computing: A Taxonomy, Systematic Review and Future
+Directions](https://arxiv.org/pdf/2010.15559.pdf)
+
+(2019) [Quantum Blockchain Using Entanglement in Time](https://arxiv.org/pdf/1804.05979.pdf)
+
+(2019) [Classical simulability of noisy boson sampling](https://arxiv.org/abs/1809.01953)
+
+(2019) [Quantum computing for finance: overview and prospects](https://arxiv.org/pdf/1807.03890.pdf)
+
+(2018) [Classification with Quantum Neural Networks on Near Term Processors](https://arxiv.org/pdf/1802.06002.pdf) | MNIST Classification in QNN - besides showing that NN are supreme to QNN on MNIST data, what is the point? No idea
+
+(2018) [Opportunities and challenges for quantum assisted machine learning in near-term quantum
+computers](https://iopscience.iop.org/article/10.1088/2058-9565/aab859/pdf)
+
+(2018) [Quantum Computing in the NISQ era and beyond](https://arxiv.org/pdf/1801.00862.pdf)
+
+(2017) [Programming Languages and Compiler Design for realistic Quantum Hardware](https://www.nature.com/articles/nature23459)
+
+(2017) [A Practical Quantum Instruction Set Architecture](https://arxiv.org/pdf/1608.03355.pdf)
+
+(2017) [Commercialize Early Quantum Technologies](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/45919.pdf) 
+
+(2012) [Surface codes: Towards practical large-scale quantum computation](https://arxiv.org/pdf/1208.0928.pdf)
+
+(2011) [Search Via Quantum Walk](https://arxiv.org/pdf/quant-ph/0608026.pdf)
+
+(2006) [Decoherence and the Transitionfrom Quantum to Classical – Revisited](https://arxiv.org/pdf/quant-ph/0306072.pdf)
+
+(2001) [Quantum Neural Networks](https://arxiv.org/pdf/quant-ph/0107012.pdf)
+
+(1999) [Fault-tolerant Quantum Computation With Constant Error Rate](https://arxiv.org/pdf/quant-ph/9906129.pdf)
+
+(1996) [Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer](https://arxiv.org/pdf/quant-ph/9508027.pdf)
+
+(1995) [Demonstration of a Fundamental Quantum Logic Gate](https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.75.4714) - first appearance of CNot
+
+(1994) [Algorithms for Quantum Computation: Discrete Logorithms and Factoring](https://www.computer.org/csdl/pds/api/csdl/proceedings/download-article/12OmNqNXErh/pdf)
+
+(1989) [Quantum Computational Networks](https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1989.0099) - Deutsch
+
+(1964) Lectures on Quantum Mechanics - Durac
+
+(1944) What Is Life? - Shrodinger
+
+(1931) The Theory of Groups and Quantum Mechanics 
+
+(1930) The Physical Principles of Quantum Theory - Heisenberg 
+
+(1928) The Quantum Postulate and the Recent Development of Atomic Theory - Bohr
+
+## Blogs
+
+[Shtetl Optimized - Scott Aaronson Blog](https://www.scottaaronson.com/blog/)
+
+[Natural Intelligence - Sam Greydanus Blog on QML](https://greydanus.github.io/) 
+
+## Notes
+
+(2020) [Quantum Candies and Quantum Cryptography](https://arxiv.org/pdf/2011.02837.pdf)
+
+> Quantum key distribution (QKD) protocols solve the key distribution problem
+by utilizing quantum objects that, due to the rules of quantum theory, cannot be
+copied, and any attempt to copy them or even slightly obtain information from
+them enables Alice and Bob to detect the presence of the eavesdropper. 
+
+> there exists
+candies to which we gradually assign “quantumness”. We call the resulting sweets
+“quantum candy” (or, qandy, or Jacob’s qandies).
+
+> Jacobs considered candies that have two different general properties, color
+and taste. The color of a candy can be red (R) or green (G), while the taste can
+be chocolate (C) or vanilla (V)
+
+{0, 0}[red,green] ←→ {C, R}[taste,color]
+
+{0, 1}[red,green] ←→ {C, G}[taste,color]
+
+{1, 0}[red,green] ←→ {V, R}[taste,color]
+
+{1, 1}[red,green] ←→ {V, G}[taste,color]
+
+> we impose some unusual rules onto these candies that
+make them “qandies”
+  * each qandy has only a single specific property
+      * a user can only learn about one general
+property of a qandy, but not both
+      * if one looks at a qandy, it will appear
+as red or green, but one cannot taste it anymore (its taste is destroyed by looking
+at it)
+      * if one tastes a qandy, he/she would taste either chocolate or vanilla, but
+one cannot learn anything about its color anymore (its color is destroyed)
+* a qandy-making machine has four buttons:
+    * one for choosing C
+    * one for choosing V
+    * one for choosing R 
+    * one for choosing G
+    * when one general property is
+well defined, the other general property becomes random
+
+> This is one form of what is known as the **complementarity principle** in quantum physics.
+    * The rule of complementarity applies
+both to the person (i.e. person/machine) preparing the qandies, and to anyone
+observing the qandy
+
+> we may say the other general property does not exist at all
+(it is not even random), and it only becomes random if an observation is made.
+
+### [Option Pricing Using Quantum Computers](https://arxiv.org/pdf/1905.02666.pdf) - 2020
+
+Recently developed applications of gate-based quantum computing for use in finance include:
+  * portfolio optimization
+  * the calculation of risk measures 
+  * pricing derivatives 
+  
+Several of these applications are based on the Amplitude Estimation algorithm which can estimate a parameter with a
+convergence rate of 1/M, where M is the number of quantum samples used. 
+
+This represents a theoretical quadratic speed-up compared to classical Monte Carlo methods.
+
+Pricing options relies
+on AE. This quantum algorithm allows a quadratic
+speed-up compared to traditional Monte Carlo simulations, but will most likely require a universal fault tolerant quantum computer.
+
+Here
+we have used a new algorithm that retains the
+AE speed-up but that uses less gates to measure the
+price of an option. Furthermore, we employed a simple error mitigation scheme that allowed us to greatly
+reduce the errors from the noisy quantum hardware.
+
+However, larger quantum hardware capable of running deeper quantum circuits with more qubits than
+the currently available quantum computers is needed
+to price the typical portfolios seen in the financial
+industry
+
+[Quantum Computing for Gan Creation - Rigetti + Commonwealth Bank of Australia](https://www.nature.com/articles/s41534-019-0223-2)
+
+> Financial institutions are exploring how GANs might solve problems such as identifying fraud, predicting network infrastructure issues, and developing robust trading and risk management strategies.
+
+> Rigetti and CBA addressed a common challenge in GAN training, where the process can fail to produce the optimal discriminative and generative networks because each is stuck in a suboptimal solution that can’t be improved without the other changing simultaneously — a phenomenon known as a local Nash equilibrium.
+
+[Quantum Computing Porfolio Rebalancing - Rigetti + Commonwealth Bank of Australia](https://medium.com/rigetti/advancing-quantum-computing-applications-for-finance-aeb32917eb0c)
+
+> New experimental analysis released today from Rigetti Computing and the Commonwealth Bank of Australia paves the path forward for practical quantum computing in the financial services industry.
+
+> Quantum computers have the potential to substantially reduce the time and cost to perform the complex, time-consuming calculations that banks use to optimize portfolios, detect fraud, analyse risk, and determine credit score.
+
+> Institutions like the Commonwealth Bank run calculations like these overnight at mass scale, but their results become less valuable as markets shift throughout the day.
+
+> The results from Rigetti and CBA demonstrate for the first time how a quantum computer can optimise a portfolio rebalancing strategy, including real-world factors such as the number of portfolio assets, total investment value, and trading costs.
+
+> the team was able to calculate how to achieve optimal risk and return for a small portfolio on the Australian Stock Exchange.
+
+> his research tests a small-scale banking problem in a simulated environment, similar to demonstrating the viability of a wing design working in a wind tunnel. At this scale it would not outperform traditional computers for the same use case, however, it brings the industry one step closer to understanding how quantum advantage could be achieved for practical financial use cases.
+
+ * [Portfolio rebalancing experiments using the Quantum Alternating Operator Ansatz](https://arxiv.org/pdf/1911.05296.pdf)
+ 
+ 
+ 
+> What other problems can quantum computers solve more quickly than classical computers? The short answer is that we don’t know. Coming up with good quantum algorithms seems to be hard. A pessimist might think that’s because there’s nothing quantum
+computers are good for other than the applications already discovered! We take a different view. Algorithm design for quantum computers is hard because designers face two
+difficult problems not faced in the construction of algorithms for classical computers.
+First, our human intuition is rooted in the classical world. If we use that intuition as an
+aid to the construction of algorithms, then the algorithmic ideas we come up with will
+be classical ideas. To design good quantum algorithms one must ‘turn off’ one’s classical
+intuition for at least part of the design process, using truly quantum effects to achieve
+the desired algorithmic end. Second, to be truly interesting it is not enough to design an
+algorithm that is merely quantum mechanical. The algorithm must be better than any
+existing classical algorithm! Thus, it is possible that one may find an algorithm which
+makes use of truly quantum aspects of quantum mechanics, that is nevertheless not of
+widespread interest because classical algorithms with comparable performance characteristics exist. The combination of these two problems makes the construction of new
+quantum algorithms a challenging problem for the future. (p. 7) 
+
+## Concepts
+
+* Bell Equation 
+* Bosons 
+* Copenhagen Interpretation 
+* Decoherence
+* Fermions 
+* Hamiltonian 
+* Hilbert Space 
+* Lattice 
+* Many Worlds:
+  * > In this interpretation, the entire universe is described by quantum theory. Superpositions evolve forever according to the Schrödinger equation. Each time a suitable interaction takes place between any two quantum systems,the wave function of the universe splits, developing ever more “branches.” [source - Zurek Decoherence paper](https://arxiv.org/pdf/quant-ph/0306072.pdf)
+* Oracles 
+* Superposition 
+* Tunneling 
+* Wave Function 
+* Wave Particle Duality 
+
 
 
