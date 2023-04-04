@@ -15,31 +15,6 @@
 * > By 2040, when quantum technology is expected to reach 50% adoption, it could grow into a $142.4 billion industry, creating 229,000 jobs and generating $55 billion in government returns.
 * > The Canadian economy in 2040 is projected to be $4.2 trillion, putting quantum technology at approximately 3.4% of the economy in that year
 
-
-#### Quantum Startups
-* [Agnostic Labs](https://www.agnostiqlabs.com/) - leverages synthetic biology, machine learning, and quantum computing to create new proteins not found in nature for diverse applications in the pharmaceutical and chemical industries
-* [Beit](https://beit.tech/) -  design and implement an algorithm for solving an all relevant NP-complete class of problems using Quantum Computers effectively, i.e. getting speedups better than quadratic, guaranteed by theory. We focus on Hamiltonian cycle problem
-* [Kets](https://kets-quantum.com/) - Quantum mechanics to solve challenging problems in randomness generation and secure key distribution and enable ultra secure communications. Unique approach is to use integrated photonic technologies to offer practical, miniaturised and cost-effective solutions.
-* [Menten Ai](https://www.menten.ai/) - leverages synthetic biology, machine learning, and quantum computing to create new proteins not found in nature for diverse applications in the pharmaceutical and chemical industries.
-* [OTI Lumonics](https://otilumionics.com/quantum-computing/) - materials discovery platform 
-* [Orca Computing](https://www.orcacomputing.com/) - ORCA’s novel proprietary quantum memory technology allows quantum computers to be built using telecommunications components for the first-time. ORCA uses our patented quantum memory to store and retrieve single photons on demand.
-* [ProteinQure](https://www.proteinqure.com/) -  protein drug discovery. We partner with pharma to deliver experimentally validated novel chemical matter. 
-* [SB Quantum](https://sbquantum.com/) - a novel quantum magnetometer that unlocks greater specificity in its measurement of magnetic resonance lines. This powers a custom dashboard that allows our clients to inspect, explore and navigate based on information that is currently hidden fluctuations of the Earth’s magnetic field.
-* [Xanadu](https://www.xanadu.ai/) - build quantum computers for everyoner
-
-### Quantum Conferences
-[Quantum to Business](https://q2b.qcware.com/) - practical qunatum computing
-
-#### Quantum People
-
-* [Scott Aaronson](https://www.scottaaronson.com/blog/) - Boson 
-* [Alba Cervera Lierta](https://www.linkedin.com/in/alba-cervera-lierta-phd-4506969b/) | [website](https://albacl.github.io/) - Researcher, Matter Lab
-* [Ish Dhand](https://www.linkedin.com/in/ishdhand/) - Architecture @ Xanadu 
-* [Rafal Janik](https://www.linkedin.com/in/rafal-janik-3a891763/) - ML @ Xanadu
-* [Nathan Killoran](https://www.linkedin.com/in/nkilloran/) - Software @ Xanadu
-* [Zachary Vernon](https://www.linkedin.com/in/zachary-vernon-8a9a419a/) - Hardware @ Xanadu
-* [Christian Weedbrook](https://www.linkedin.com/in/christianweedbrook/) - CEO @ Xanadu 
-
 ## Quantum Safe
 
 >  there’s no known quantum method to crack lattice-based encryption, which uses cryptographic algorithms built around lattices.“Lattice cryptography is the one that looks to be the favorite at the moment, simply because it’s the most practical to implement,” [source](https://www.csoonline.com/article/3235970/what-is-quantum-cryptography-it-s-no-silver-bullet-but-could-improve-security.html)
@@ -135,6 +110,30 @@
 
 >  During the so-called noisy intermediate-scale quantum era, when quantum devices will be plagued by high error rates that limit their functionality, quantum-inspired algorithms (quantum algorithms running on a classical computer) and hybrid approaches (mixing quantum and classical computing) could help businesses create significant value and prepare for the longer-term quantum leap
 
+## Quantum Startups
+* [Agnostic Labs](https://www.agnostiqlabs.com/) - leverages synthetic biology, machine learning, and quantum computing to create new proteins not found in nature for diverse applications in the pharmaceutical and chemical industries
+* [Beit](https://beit.tech/) -  design and implement an algorithm for solving an all relevant NP-complete class of problems using Quantum Computers effectively, i.e. getting speedups better than quadratic, guaranteed by theory. We focus on Hamiltonian cycle problem
+* [Kets](https://kets-quantum.com/) - Quantum mechanics to solve challenging problems in randomness generation and secure key distribution and enable ultra secure communications. Unique approach is to use integrated photonic technologies to offer practical, miniaturised and cost-effective solutions.
+* [Menten Ai](https://www.menten.ai/) - leverages synthetic biology, machine learning, and quantum computing to create new proteins not found in nature for diverse applications in the pharmaceutical and chemical industries.
+* [OTI Lumonics](https://otilumionics.com/quantum-computing/) - materials discovery platform 
+* [Orca Computing](https://www.orcacomputing.com/) - ORCA’s novel proprietary quantum memory technology allows quantum computers to be built using telecommunications components for the first-time. ORCA uses our patented quantum memory to store and retrieve single photons on demand.
+* [ProteinQure](https://www.proteinqure.com/) -  protein drug discovery. We partner with pharma to deliver experimentally validated novel chemical matter. 
+* [SB Quantum](https://sbquantum.com/) - a novel quantum magnetometer that unlocks greater specificity in its measurement of magnetic resonance lines. This powers a custom dashboard that allows our clients to inspect, explore and navigate based on information that is currently hidden fluctuations of the Earth’s magnetic field.
+* [Xanadu](https://www.xanadu.ai/) - build quantum computers for everyoner
+
+## Quantum Conferences
+[Quantum to Business](https://q2b.qcware.com/) - practical qunatum computing
+
+## Quantum People
+
+* [Scott Aaronson](https://www.scottaaronson.com/blog/) - Boson 
+* [Alba Cervera Lierta](https://www.linkedin.com/in/alba-cervera-lierta-phd-4506969b/) | [website](https://albacl.github.io/) - Researcher, Matter Lab
+* [Ish Dhand](https://www.linkedin.com/in/ishdhand/) - Architecture @ Xanadu 
+* [Rafal Janik](https://www.linkedin.com/in/rafal-janik-3a891763/) - ML @ Xanadu
+* [Nathan Killoran](https://www.linkedin.com/in/nkilloran/) - Software @ Xanadu
+* [Zachary Vernon](https://www.linkedin.com/in/zachary-vernon-8a9a419a/) - Hardware @ Xanadu
+* [Christian Weedbrook](https://www.linkedin.com/in/christianweedbrook/) - CEO @ Xanadu 
+
 ## References 
 
 (2020) [Power in Data in Quantum Machine Learning](https://arxiv.org/pdf/2011.01938.pdf)
@@ -205,12 +204,6 @@ computers](https://iopscience.iop.org/article/10.1088/2058-9565/aab859/pdf)
 (1930) The Physical Principles of Quantum Theory - Heisenberg 
 
 (1928) The Quantum Postulate and the Recent Development of Atomic Theory - Bohr
-
-## Blogs
-
-[Shtetl Optimized - Scott Aaronson Blog](https://www.scottaaronson.com/blog/)
-
-[Natural Intelligence - Sam Greydanus Blog on QML](https://greydanus.github.io/) 
 
 ## Notes
 
