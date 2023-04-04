@@ -1,7 +1,5 @@
 # Quantum Informatics Artificially Deep
 
-The only Quantum Informatics book you will never/ever need. At the same time!
-
 > Our provisional aim is the Interpretation of time as the possible horizon for any understanding whatsoever of Being.
 
 > So if it is said that 'Being' is the most universal concept, this cannot mean that it is the one which is clearest or that it needs no further discussion. It is rather the darkest of all. 
@@ -10,8 +8,7 @@ The only Quantum Informatics book you will never/ever need. At the same time!
 
 ![Double Slit](https://i2.wp.com/opencurve.info/wp-content/uploads/2020/05/double_slit.gif?resize=512%2C384)
 
-![Quantum Spend](/images/quantum_spend.png)
-[source](https://www.nap.edu/read/25196/chapter/9#180)
+
 
 [NRC on Quantum](https://nrc.canada.ca/en/research-development/research-collaboration/programs/economic-impact-quantum-technologies)
 > Canada is at the forefront of this global effort. 
@@ -21,15 +18,6 @@ The only Quantum Informatics book you will never/ever need. At the same time!
 * > It was projected that by 2030, Canada will be able to grow an $8.2 billion quantum technology industry, employing 16,000 people and generating $3.5 billion in returns for the government. 
 * > By 2040, when quantum technology is expected to reach 50% adoption, it could grow into a $142.4 billion industry, creating 229,000 jobs and generating $55 billion in government returns.
 * > The Canadian economy in 2040 is projected to be $4.2 trillion, putting quantum technology at approximately 3.4% of the economy in that year
-
-![Qubit Timeline](/images/qubit_timeline.png) 
-
-![Quantum Milestones](/images/quantum_milestones.png)
-[source](https://www.nap.edu/read/25196/chapter/9#171)
-
-![Quatum Use Cases](/images/quantum_use_cases.png)
-
-![Mckinsey Quantum](/images/mckinsey_quantum.png)
 
 
 #### Quantum Startups
