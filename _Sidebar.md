@@ -20,3 +20,4 @@
   * [Money](https://github.com/twoXes/twoXes/wiki/Money)
 * [Zero Knowledge](https://github.com/twoXes/twoXes/wiki/Zero-Knowledge) 
 * [Chess](https://github.com/twoXes/twoXes/wiki/Chess)
+* [Quantum](https://github.com/twoXes/twoXes/wiki/Quantum)
