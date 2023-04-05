@@ -59,3 +59,9 @@ system
 * No hand-rolled deployments: If you want to change the state you need to perform a Git operation such as creating a commit or opening a pull request
 
 Specifically for Kubernetes, GitOps says that you must not use `kubectl` to change the cluster state in an ad hoc manner. Instead, the desired state should be defined within GitOps tools at any moment.
+
+
+#### Important GitOps Admin
+
+* Git Commit Message Template
+* Git [Tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (lightweight vs annotated (prefer annotated)) 
