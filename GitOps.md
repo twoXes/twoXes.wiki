@@ -36,6 +36,10 @@ If a particular version of a file is in the Git directory, it’s considered **c
 
 ![image](https://user-images.githubusercontent.com/64801585/230106578-354b877d-f752-4bb0-989f-ad5ed92f88ca.png)
 
+#### Important git commoands 
+
+* `git log`
+* `git config --list`
 
 # GitOps
 
