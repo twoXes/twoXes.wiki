@@ -74,3 +74,7 @@ Specifically for Kubernetes, GitOps says that you must not use `kubectl` to chan
 * Prefer Merge or [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)?
 * Code Owner Setup 
 * Signed Commits [with GPG](https://docs.gitlab.com/ee/user/project/repository/gpg_signed_commits/) [with SSH](https://docs.gitlab.com/ee/user/project/repository/ssh_signed_commits/)
+
+#### Links
+
+- [GitOps Working Group](https://github.com/cncf/tag-app-delivery/tree/main/gitops-wg) 
