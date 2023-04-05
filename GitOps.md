@@ -70,6 +70,7 @@ Specifically for Kubernetes, GitOps says that you must not use `kubectl` to chan
   * Protected Branches 
   * Allowed to Merge list (example - role or group) 
   * Allowed to Push list
-* [Branch Workflows](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows)  (example [Trunk](https://trunkbaseddevelopment.com/) vs Long Running Branches
+* [Branch Workflows](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows)  (example [Trunk](https://trunkbaseddevelopment.com/) vs Long Running Branches)
+* Prefer Merge or [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)?
 * Code Owner Setup 
 * Signed Commits [with GPG](https://docs.gitlab.com/ee/user/project/repository/gpg_signed_commits/) [with SSH](https://docs.gitlab.com/ee/user/project/repository/ssh_signed_commits/)
