@@ -36,7 +36,7 @@ If a particular version of a file is in the Git directory, it’s considered **c
 
 ![image](https://user-images.githubusercontent.com/64801585/230106578-354b877d-f752-4bb0-989f-ad5ed92f88ca.png)
 
-#### Important git commoands 
+#### Important git commands 
 
 * `git log`
 * `git config --list`
@@ -65,3 +65,10 @@ Specifically for Kubernetes, GitOps says that you must not use `kubectl` to chan
 
 * Git Commit Message Template
 * Git [Tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (lightweight vs annotated (prefer annotated)) 
+* Branch Name Templates 
+* Branch Rules 
+  * Protected Branches 
+  * Allowed to Merge list (example - role or group) 
+  * Allowed to Push list
+* Code Owner Setup 
+* Signed Commits [with GPG](https://docs.gitlab.com/ee/user/project/repository/gpg_signed_commits/) [with SSH](https://docs.gitlab.com/ee/user/project/repository/ssh_signed_commits/)
