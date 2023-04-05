@@ -2,6 +2,7 @@
 * [Cloud](https://github.com/twoXes/twoXes/wiki/Cloud)
   * [Security](https://github.com/twoXes/twoXes/wiki/Security)
   * [Networking](https://github.com/twoXes/twoXes/wiki/Networking)
+  * [DataBases](https://github.com/twoXes/twoXes/wiki/DataBases)
   * [FinOps](https://github.com/twoXes/twoXes/wiki/FinOps)
   * [GitOps](https://github.com/twoXes/twoXes/wiki/GitOps)
   * [Containers](https://github.com/twoXes/twoXes/wiki/Containers)
