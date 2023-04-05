@@ -34,6 +34,9 @@ The basic Git workflow goes something like this:
 
 If a particular version of a file is in the Git directory, it’s considered **committed**. If it has been modified and was added to the staging area, it is **staged**. And if it was changed since it was checked out but has not been staged, it is **modified**.
 
+![image](https://user-images.githubusercontent.com/64801585/230106578-354b877d-f752-4bb0-989f-ad5ed92f88ca.png)
+
+
 # GitOps
 
 > GitOps takes the philosophies and approaches promised to those investing in a DevOps culture and provides a framework to start realizing the results. [source](https://www.redhat.com/en/topics/devops/what-is-gitops#:~:text=GitOps%20is%20a%20technique%20that,therefore%20be%20used%20for%20GitOps.)
