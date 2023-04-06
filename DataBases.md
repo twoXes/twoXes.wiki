@@ -12,5 +12,7 @@ MongoDB Atlas supports three types of sharding policy, enabling administrators t
 
 # Links
 
+- Mongo [Code](https://github.com/mongodb/mongo) | [website](https://www.mongodb.com/)
 - [MongoDB Atlas — Technical Overview & Benefits](https://medium.com/@nparsons08/mongodb-atlas-technical-overview-benefits-9e4cff27a75e)
 - [MongoDB Limitations & Thresholds](https://www.mongodb.com/docs/manual/reference/limits/) 
+- [Mongo Atlas Terraform Provider](https://github.com/mongodb/terraform-provider-mongodbatlas) 
