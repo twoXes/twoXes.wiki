@@ -64,6 +64,9 @@ Specifically for Kubernetes, GitOps says that you must not use `kubectl` to chan
 
 ![image](https://user-images.githubusercontent.com/64801585/230459602-c5ae6f9e-59a3-45dc-b694-d862d7864eee.png)
 
+![image](https://user-images.githubusercontent.com/64801585/230460175-f6589069-0c30-4b8c-a180-c9535b4e0c1f.png)
+
+
 
 
 #### Important GitOps Admin
