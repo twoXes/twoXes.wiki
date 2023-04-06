@@ -60,6 +60,11 @@ system
 
 Specifically for Kubernetes, GitOps says that you must not use `kubectl` to change the cluster state in an ad hoc manner. Instead, the desired state should be defined within GitOps tools at any moment.
 
+![image](https://user-images.githubusercontent.com/64801585/230459565-57d6177e-a49e-4744-9301-a12e7f98f10e.png)
+
+![image](https://user-images.githubusercontent.com/64801585/230459602-c5ae6f9e-59a3-45dc-b694-d862d7864eee.png)
+
+
 
 #### Important GitOps Admin
 
