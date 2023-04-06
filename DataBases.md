@@ -1,7 +1,15 @@
-# Mongo
+# Mongo Atlas
 
-Works on the concept of collections and documents rather than tables, rows, and columns. 
+Mongo works on the concept of collections and documents rather than tables, rows, and columns. 
 
 Documents = key:value 
 
-# PostGres
+MongoDB Atlas supports three types of sharding policy, enabling administrators to accommodate diverse query patterns:
+
+- **Range-based sharding**: Documents are partitioned across shards according to the shard key value. Documents with shard key values close to one another are likely to be co-located on the same shard. This approach is well suited for applications that need to optimize range-based queries.
+- **Hash-based sharding**: Documents are uniformly distributed according to an MD5 hash of the shard key value. Documents with shard key values close to one another are unlikely to be co-located on the same shard. This approach guarantees a uniform distribution of writes across shards, provided that the shard key has high cardinality, making it optimal for write-intensive workloads.
+- **Zones**: MongoDB Zones which allow precise control over where data is physically stored, accommodating a range of deployment scenarios. For example by geography, by hardware configuration, or by application.
+
+# Links
+
+- [MongoDB Atlas — Technical Overview & Benefits](https://medium.com/@nparsons08/mongodb-atlas-technical-overview-benefits-9e4cff27a75e)
