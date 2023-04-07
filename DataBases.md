@@ -12,6 +12,11 @@ MongoDB Atlas supports three types of sharding policy, enabling administrators t
 - **Hash-based sharding**: Documents are uniformly distributed according to an MD5 hash of the shard key value. Documents with shard key values close to one another are unlikely to be co-located on the same shard. This approach guarantees a uniform distribution of writes across shards, provided that the shard key has high cardinality, making it optimal for write-intensive workloads.
 - **Zones**: MongoDB Zones which allow precise control over where data is physically stored, accommodating a range of deployment scenarios. For example by geography, by hardware configuration, or by application.
 
+[Atlas Preconfigured Security Features](https://www.mongodb.com/docs/atlas/setup-cluster-security/#preconfigured-security-features)
+- Encryption in-transit - Atlas requires TLS/SSL to encrypt the connections to your databases.
+- Encryption at-rest - By default, Atlas encrypts all data stored on your Atlas database deployments
+- VPC - All Atlas projects with one or more M10+ dedicated clusters receive their own dedicated VPC. Atlas deploys all dedicated clusters inside this VPC.
+- IP Access List - Atlas only allows client connections to the database deployment from entries in the project's IP access list. To connect, you must add an entry to the IP access list.
 
 # Links
 
