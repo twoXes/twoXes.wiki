@@ -22,3 +22,4 @@ MongoDB Atlas supports three types of sharding policy, enabling administrators t
 - [MongoDB Limitations & Thresholds](https://www.mongodb.com/docs/manual/reference/limits/) 
 - [Awesome Mongo](https://github.com/ramnes/awesome-mongodb) 
 - [PyMongo](https://pymongo.readthedocs.io/en/stable/index.html)
+- [MongoDB + FastApi](https://www.mongodb.com/developer/languages/python/python-quickstart-fastapi/)
