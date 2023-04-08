@@ -13,6 +13,8 @@ MongoDB Atlas supports three types of sharding policy, enabling administrators t
 - **Zones**: MongoDB Zones which allow precise control over where data is physically stored, accommodating a range of deployment scenarios. For example by geography, by hardware configuration, or by application.
 
 [Atlas Preconfigured Security Features](https://www.mongodb.com/docs/atlas/setup-cluster-security/#preconfigured-security-features)
+---
+
 - Encryption in-transit - Atlas requires TLS/SSL to encrypt the connections to your databases.
 - Encryption at-rest - By default, Atlas encrypts all data stored on your Atlas database deployments
 - VPC - All Atlas projects with one or more M10+ dedicated clusters receive their own dedicated VPC. Atlas deploys all dedicated clusters inside this VPC.
