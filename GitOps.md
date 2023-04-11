@@ -78,7 +78,7 @@ Specifically for Kubernetes, GitOps says that you must not use `kubectl` to chan
   * Protected Branches 
   * Allowed to Merge list (example - role or group) 
   * Allowed to Push list
-* [Branch Workflows](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows)  (example [Trunk](https://trunkbaseddevelopment.com/) vs Long Running Branches)
+* [Branching Strategies/Workflows](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows)  (example [Trunk](https://trunkbaseddevelopment.com/) vs Long Running Branches)
 * Prefer Merge or [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)?
 * Code Owner Setup 
 * Signed Commits [with GPG](https://docs.gitlab.com/ee/user/project/repository/gpg_signed_commits/) [with SSH](https://docs.gitlab.com/ee/user/project/repository/ssh_signed_commits/)
@@ -88,3 +88,7 @@ Specifically for Kubernetes, GitOps says that you must not use `kubectl` to chan
 - [GitOps Working Group](https://github.com/cncf/tag-app-delivery/tree/main/gitops-wg) 
 - [OpenGitOps](https://github.com/open-gitops)
 - [Flux](https://fluxcd.io/flux/get-started/)
+- [Git Workflows](https://docs.gitlab.com/ee/topics/gitlab_flow.html)
+  * [Github Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
+  * [Gitlab Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
+  * [Trunk](https://trunkbaseddevelopment.com/)
