@@ -92,3 +92,4 @@ Specifically for Kubernetes, GitOps says that you must not use `kubectl` to chan
   * [Github Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
   * [Gitlab Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
   * [Trunk](https://trunkbaseddevelopment.com/)
+  * [Visualizing Git](https://git-school.github.io/visualizing-git/) 
