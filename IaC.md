@@ -11,6 +11,8 @@ Terraform
 - Examples - `examples` directory of using the module
 
 ```
+Example file structure:
+
 ├── README.md
 ├── main.tf
 ├── variables.tf
