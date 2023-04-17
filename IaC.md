@@ -34,3 +34,5 @@ Example file structure:
 ```
 
 [Recommended Module Composition](https://developer.hashicorp.com/terraform/language/modules/develop/composition)
+
+[Refactoring](https://developer.hashicorp.com/terraform/language/modules/develop/refactoring)
