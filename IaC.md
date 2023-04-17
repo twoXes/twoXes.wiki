@@ -32,3 +32,5 @@ Example file structure:
 │   ├── exampleB/
 │   ├── .../
 ```
+
+[Recommended Module Composition](https://developer.hashicorp.com/terraform/language/modules/develop/composition)
