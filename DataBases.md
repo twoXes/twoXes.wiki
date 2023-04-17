@@ -6,6 +6,24 @@ Documents = key:value
 
 When you ask MongoDB for data, it returns a pointer to the result set called a cursor, which we can do things to, such as counting or skipping ahead, before actually pulling down data.
 
+Cluster in MongoDB is either a: 
+* **Replica set** - the [replication](https://www.mongodb.com/basics/replication) of a group of MongoDB servers that hold copies of the same data
+* **Sharded Cluster** - aka horizontal scaling, where data is distributed across many servers.
+
+Mongo Replication
+---
+
+Mongo Replication = keeping multiple copies of data on physically isolated servers.
+
+With MongoDB, replication is achieved through a replica set. Writer operations are sent to the primary server (node), which applies the operations across secondary servers, replicating the data. 
+
+If the primary server fails (through a crash or system failure), one of the secondary servers takes over and becomes the new primary node via election. If that server comes back online, it becomes a secondary once it fully recovers, aiding the new primary node.
+
+Mongo use a [novel variation](https://www.usenix.org/conference/nsdi21/presentation/zhou#:~:text=MongoDB%20provides%20linearizability%20and%20tolerates,protocol%20that%20derives%20from%20Raft.) of the [raft protocol](https://thesecretlivesofdata.com/raft/) | [video](https://youtu.be/04ZI8HpFnCA)
+
+Mongo Sharding
+---
+
 MongoDB Atlas supports three types of sharding policy, enabling administrators to accommodate diverse query patterns:
 
 - **Range-based sharding**: Documents are partitioned across shards according to the shard key value. Documents with shard key values close to one another are likely to be co-located on the same shard. This approach is well suited for applications that need to optimize range-based queries.
