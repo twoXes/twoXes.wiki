@@ -7,5 +7,25 @@ Terraform
 - Readme - root modules and nested modules should have readme's 
 - Liscense 
 - `main.tf`, `variables.tf`, `outputs.tf` - Variables and outputs should have text descriptions 
-- Nested modules - should be in the `modules/` folder
+- Nested modules - should be in the `modules/` folder. Nested modules should be used to split complex behavior into multiple small modules that advanced users can carefully pick and choose. If the root module includes calls to nested modules, they should use relative paths like `./modules/consul-cluster` so that Terraform will consider them to be part of the same repository or package, rather than downloading them again separately
+- Examples - `examples` directory of using the module
+
+├── README.md
+├── main.tf
+├── variables.tf
+├── outputs.tf
+├── ...
+├── modules/
+│   ├── nestedA/
+│   │   ├── README.md
+│   │   ├── variables.tf
+│   │   ├── main.tf
+│   │   ├── outputs.tf
+│   ├── nestedB/
+│   ├── .../
+├── examples/
+│   ├── exampleA/
+│   │   ├── main.tf
+│   ├── exampleB/
+│   ├── .../
 
