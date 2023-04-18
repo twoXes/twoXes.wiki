@@ -40,3 +40,4 @@ Example file structure:
 # Links
 
 - [5 Lessons of Iac video](https://www.youtube.com/watch?v=RTEgE2lcyk4&ab_channel=HashiCorp) - "if you don't have tests in your IaC, its probably already broken" 
+- [Gruntwork Production Readiness Checklist](https://gruntwork.io/devops-checklist/)
