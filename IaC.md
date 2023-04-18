@@ -45,4 +45,6 @@ Example file structure:
     * deploy real infrastructure
     * validate it works 
     * undeploy infrastructure
+    * run these tests in a completely isolated sandbox environment
+  * automated this with [terratest](https://terratest.gruntwork.io/)
 - [Gruntwork Production Readiness Checklist](https://gruntwork.io/devops-checklist/)
