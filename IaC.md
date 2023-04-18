@@ -36,3 +36,7 @@ Example file structure:
 [Recommended Module Composition](https://developer.hashicorp.com/terraform/language/modules/develop/composition)
 
 [Refactoring](https://developer.hashicorp.com/terraform/language/modules/develop/refactoring)
+
+# Links
+
+- [5 Lessons of Iac video](https://www.youtube.com/watch?v=RTEgE2lcyk4&ab_channel=HashiCorp)
