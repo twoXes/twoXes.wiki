@@ -1,16 +1,14 @@
 # Mongo Atlas
 
-Mongo was created in 2007 with the intent of being a PaaS. MongoDB **stores** documents (objects) in a format called BSON, requiring a primary key (_id), often **queried** in JSON.
-
-Mongo works on the concept of collections and documents rather than tables, rows, and columns. 
-
-Documents = key:value 
-
-When you ask MongoDB for data, it returns a pointer to the result set called a cursor, which we can do things to, such as counting or skipping ahead, before actually pulling down data.
-
-Cluster in MongoDB is either a: 
-* **Replica set** - the [replication](https://www.mongodb.com/basics/replication) of a group of MongoDB servers that hold copies of the same data
-* **Sharded Cluster** - aka horizontal scaling, where data is distributed across many servers.
+* Mongo was created in 2007 with the intent of being a PaaS. 
+* MongoDB **stores** documents (objects) in a format called BSON, requiring a primary key (_id), often **queried** in JSON.
+* Mongo works on the concept of collections and documents rather than tables, rows, and columns. 
+* [Wired Tiger](https://www.mongodb.com/docs/manual/core/wiredtiger/) is the storage enginge. 
+* Documents = key:value 
+* When you ask MongoDB for data, it returns a pointer to the result set called a cursor, which we can do things to, such as counting or skipping ahead, before actually pulling down data.
+* Cluster in MongoDB is either a: 
+  * **Replica set** - the [replication](https://www.mongodb.com/basics/replication) of a group of MongoDB servers that hold copies of the same data
+  * **Sharded Cluster** - aka horizontal scaling, where data is distributed across many servers.
 
 Mongo Replication
 ---
