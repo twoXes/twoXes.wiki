@@ -5,6 +5,7 @@
 * Mongo works on the concept of collections and documents rather than tables, rows, and columns. 
   * Documents = key:value
 * [Wired Tiger](https://www.mongodb.com/docs/manual/core/wiredtiger/) is the storage enginge.  
+  * WiredTiger cache is the larger of 1/2 (RAM - 1GB) or 256MB
 * When you ask MongoDB for data, it returns a pointer to the result set called a cursor, which we can do things to, such as counting or skipping ahead, before actually pulling down data.
 * Cluster in MongoDB is either a: 
   * **Replica set** - the [replication](https://www.mongodb.com/basics/replication) of a group of MongoDB servers that hold copies of the same data
