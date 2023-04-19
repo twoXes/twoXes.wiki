@@ -1,5 +1,7 @@
 # Mongo Atlas
 
+Mongo was created in 2007 with the intent of being a PaaS. 
+
 Mongo works on the concept of collections and documents rather than tables, rows, and columns. 
 
 Documents = key:value 
