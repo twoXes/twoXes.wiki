@@ -1,6 +1,6 @@
 # Mongo Atlas
 
-Mongo was created in 2007 with the intent of being a PaaS. 
+Mongo was created in 2007 with the intent of being a PaaS. MongoDB **stores** documents (objects) in a format called BSON, requiring a primary key (_id), often **queried** in JSON.
 
 Mongo works on the concept of collections and documents rather than tables, rows, and columns. 
 
