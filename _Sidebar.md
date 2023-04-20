@@ -7,6 +7,7 @@
   * [FinOps](https://github.com/twoXes/twoXes/wiki/FinOps)
   * [GitOps](https://github.com/twoXes/twoXes/wiki/GitOps)
   * [Containers](https://github.com/twoXes/twoXes/wiki/Containers)
+  * [Serverless](https://github.com/twoXes/twoXes/wiki/Serverless)
   * [Policy as Code](https://github.com/twoXes/twoXes/wiki/Policy-As-Code)
   * [WAF](https://github.com/twoXes/twoXes/wiki/WAF)
   * [GCP](https://github.com/twoXes/twoXes/wiki/GCP)
