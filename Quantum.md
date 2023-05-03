@@ -262,7 +262,8 @@ observing the qandy
 > we may say the other general property does not exist at all
 (it is not even random), and it only becomes random if an observation is made.
 
-### [Option Pricing Using Quantum Computers](https://arxiv.org/pdf/1905.02666.pdf) - 2020
+[Option Pricing Using Quantum Computers](https://arxiv.org/pdf/1905.02666.pdf) (2020)
+---
 
 Recently developed applications of gate-based quantum computing for use in finance include:
   * portfolio optimization
@@ -297,6 +298,7 @@ industry
 > Rigetti and CBA addressed a common challenge in GAN training, where the process can fail to produce the optimal discriminative and generative networks because each is stuck in a suboptimal solution that can’t be improved without the other changing simultaneously — a phenomenon known as a local Nash equilibrium.
 
 [Quantum Computing Porfolio Rebalancing - Rigetti + Commonwealth Bank of Australia](https://medium.com/rigetti/advancing-quantum-computing-applications-for-finance-aeb32917eb0c)
+---
 
 > New experimental analysis released today from Rigetti Computing and the Commonwealth Bank of Australia paves the path forward for practical quantum computing in the financial services industry.
 
@@ -310,8 +312,8 @@ industry
 
 > his research tests a small-scale banking problem in a simulated environment, similar to demonstrating the viability of a wing design working in a wind tunnel. At this scale it would not outperform traditional computers for the same use case, however, it brings the industry one step closer to understanding how quantum advantage could be achieved for practical financial use cases.
 
- * [Portfolio rebalancing experiments using the Quantum Alternating Operator Ansatz](https://arxiv.org/pdf/1911.05296.pdf)
- 
+[Portfolio rebalancing experiments using the Quantum Alternating Operator Ansatz](https://arxiv.org/pdf/1911.05296.pdf)
+---
  
 > What other problems can quantum computers solve more quickly than classical computers? The short answer is that we don’t know. Coming up with good quantum algorithms seems to be hard. A pessimist might think that’s because there’s nothing quantum
 computers are good for other than the applications already discovered! We take a different view. Algorithm design for quantum computers is hard because designers face two
@@ -334,23 +336,7 @@ Perspective on the Current State-of-the-Art of Quantum Computing for Drug Discov
 
 Here, a less ambitious working definition is used: quantum benefit is reached if quantum computers can outperform classical computers in some industrially relevant process. An important part of that is the ability to give better results than DFT at a reasonable cost.
 
-## Concepts
 
-* Bell Equation 
-* Bosons 
-* Copenhagen Interpretation 
-* Decoherence
-* Fermions 
-* Hamiltonian 
-* Hilbert Space 
-* Lattice 
-* Many Worlds:
-  * > In this interpretation, the entire universe is described by quantum theory. Superpositions evolve forever according to the Schrödinger equation. Each time a suitable interaction takes place between any two quantum systems,the wave function of the universe splits, developing ever more “branches.” [source - Zurek Decoherence paper](https://arxiv.org/pdf/quant-ph/0306072.pdf)
-* Oracles 
-* Superposition 
-* Tunneling 
-* Wave Function 
-* Wave Particle Duality 
 
 
 
