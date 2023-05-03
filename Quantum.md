@@ -121,18 +121,10 @@
 * [SB Quantum](https://sbquantum.com/) - a novel quantum magnetometer that unlocks greater specificity in its measurement of magnetic resonance lines. This powers a custom dashboard that allows our clients to inspect, explore and navigate based on information that is currently hidden fluctuations of the Earth’s magnetic field.
 * [Xanadu](https://www.xanadu.ai/) - build quantum computers for everyoner
 
-## Quantum Conferences
-[Quantum to Business](https://q2b.qcware.com/) - practical qunatum computing
+# Quantum Programming 
 
-## Quantum People
+> Similar to the Pauli-X gate, the **Hadamard Gate** acts on a single qubit, and can be represented by a 2 x 2 matrix as well. In conclusion, applying the Hadamard Gate to a qubit that is in state |0> brings the qubit in a superposition state where the probability of measuring 0 is equal to the probability of measuring 1
 
-* [Scott Aaronson](https://www.scottaaronson.com/blog/) - Boson 
-* [Alba Cervera Lierta](https://www.linkedin.com/in/alba-cervera-lierta-phd-4506969b/) | [website](https://albacl.github.io/) - Researcher, Matter Lab
-* [Ish Dhand](https://www.linkedin.com/in/ishdhand/) - Architecture @ Xanadu 
-* [Rafal Janik](https://www.linkedin.com/in/rafal-janik-3a891763/) - ML @ Xanadu
-* [Nathan Killoran](https://www.linkedin.com/in/nkilloran/) - Software @ Xanadu
-* [Zachary Vernon](https://www.linkedin.com/in/zachary-vernon-8a9a419a/) - Hardware @ Xanadu
-* [Christian Weedbrook](https://www.linkedin.com/in/christianweedbrook/) - CEO @ Xanadu 
 
 ## References 
 
