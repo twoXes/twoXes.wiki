@@ -123,7 +123,10 @@
 
 # Quantum Programming 
 
-> Similar to the Pauli-X gate, the **Hadamard Gate** acts on a single qubit, and can be represented by a 2 x 2 matrix as well. In conclusion, applying the Hadamard Gate to a qubit that is in state |0> brings the qubit in a superposition state where the probability of measuring 0 is equal to the probability of measuring 1
+Gates
+---
+
+> Similar to the Pauli-X gate, the **Hadamard Gate** acts on a single qubit, and can be represented by a 2 x 2 matrix as well. In conclusion, applying the Hadamard Gate to a qubit that is in state |0> brings the qubit in a superposition state where the probability of measuring 0 is equal to the probability of measuring 1. Hence, in both cases (qubit |0> or qubit |1>) applying a Hadamard Gate gives an equal chance for the qubit to be 0 or 1' when measured.
 
 
 ## References 
