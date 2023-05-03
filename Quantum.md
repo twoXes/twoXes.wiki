@@ -339,7 +339,7 @@ Here, a less ambitious working definition is used: quantum benefit is reached if
 What is Quantum?
 ---
 
-* Hamiltonian
+* **Hamiltonian**
   * the function that represents the total energy of a system
     * the sum of its [kinetic energy](https://www.britannica.com/science/kinetic-energy) (that of motion) and its [potential energy](https://www.britannica.com/science/potential-energy) (that of position)
   * the rate of change in time of the condition of a dynamic physical system — one regarded as a set of moving particles.
