@@ -119,10 +119,14 @@
 * [Orca Computing](https://www.orcacomputing.com/) - ORCA’s novel proprietary quantum memory technology allows quantum computers to be built using telecommunications components for the first-time. ORCA uses our patented quantum memory to store and retrieve single photons on demand.
 * [ProteinQure](https://www.proteinqure.com/) -  protein drug discovery. We partner with pharma to deliver experimentally validated novel chemical matter. 
 * [SB Quantum](https://sbquantum.com/) - a novel quantum magnetometer that unlocks greater specificity in its measurement of magnetic resonance lines. This powers a custom dashboard that allows our clients to inspect, explore and navigate based on information that is currently hidden fluctuations of the Earth’s magnetic field.
-* [Xanadu](https://www.xanadu.ai/) - build quantum computers for everyoner
+* [Xanadu](https://www.xanadu.ai/) - build quantum computers for everyonere
+
+# Quantum Chemistry
+
+
 
 # Quantum Programming 
-
+ 
 Gates
 ---
 
@@ -209,6 +213,7 @@ computers](https://iopscience.iop.org/article/10.1088/2058-9565/aab859/pdf)
 ## Notes
 
 (2020) [Quantum Candies and Quantum Cryptography](https://arxiv.org/pdf/2011.02837.pdf)
+---
 
 > Quantum key distribution (QKD) protocols solve the key distribution problem
 by utilizing quantum objects that, due to the rules of quantum theory, cannot be
@@ -285,6 +290,7 @@ to price the typical portfolios seen in the financial
 industry
 
 [Quantum Computing for Gan Creation - Rigetti + Commonwealth Bank of Australia](https://www.nature.com/articles/s41534-019-0223-2)
+---
 
 > Financial institutions are exploring how GANs might solve problems such as identifying fraud, predicting network infrastructure issues, and developing robust trading and risk management strategies.
 
@@ -307,7 +313,6 @@ industry
  * [Portfolio rebalancing experiments using the Quantum Alternating Operator Ansatz](https://arxiv.org/pdf/1911.05296.pdf)
  
  
- 
 > What other problems can quantum computers solve more quickly than classical computers? The short answer is that we don’t know. Coming up with good quantum algorithms seems to be hard. A pessimist might think that’s because there’s nothing quantum
 computers are good for other than the applications already discovered! We take a different view. Algorithm design for quantum computers is hard because designers face two
 difficult problems not faced in the construction of algorithms for classical computers.
@@ -321,6 +326,13 @@ existing classical algorithm! Thus, it is possible that one may find an algorith
 makes use of truly quantum aspects of quantum mechanics, that is nevertheless not of
 widespread interest because classical algorithms with comparable performance characteristics exist. The combination of these two problems makes the construction of new
 quantum algorithms a challenging problem for the future. (p. 7) 
+
+Perspective on the Current State-of-the-Art of Quantum Computing for Drug Discovery Applications (2022) 
+---
+
+> To facilitate a quantum mechanical treatment, one must be able to represent the interactions among the electrons and nuclei of molecules as a linear Hermitian operator, the Hamiltonian, the eigensolutions of which represent the possible states of the system and the total energies associated with them.
+
+Here, a less ambitious working definition is used: quantum benefit is reached if quantum computers can outperform classical computers in some industrially relevant process. An important part of that is the ability to give better results than DFT at a reasonable cost.
 
 ## Concepts
 
