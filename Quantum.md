@@ -161,6 +161,8 @@ Directions](https://arxiv.org/pdf/2010.15559.pdf)
 
 (2019) [Quantum computing for finance: overview and prospects](https://arxiv.org/pdf/1807.03890.pdf)
 
+(2018) [Potential of Quantum Computing for Drug Discovery](https://drive.google.com/file/d/1sAXB2hRGwc01n8kNXahpP9DXqz6q_ATB/view)
+
 (2018) [Classification with Quantum Neural Networks on Near Term Processors](https://arxiv.org/pdf/1802.06002.pdf) | MNIST Classification in QNN - besides showing that NN are supreme to QNN on MNIST data, what is the point? No idea
 
 (2018) [Opportunities and challenges for quantum assisted machine learning in near-term quantum
