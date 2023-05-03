@@ -124,7 +124,7 @@
 
 # Quantum Programming 
 
-[QiR](https://devblogs.microsoft.com/qsharp/introducing-quantum-intermediate-representation-qir/) | [specification](https://github.com/qir-alliance/qir-spec)
+[QiR](https://devblogs.microsoft.com/qsharp/introducing-quantum-intermediate-representation-qir/) | [specification](https://github.com/qir-alliance/qir-spec) - a single intermediate representation that can express programs from all of the different quantum languages and can be converted into code for any of the different quantum computers. This allows language developers to write one compiler and quantum computer developers to write one code generator, while still allowing all languages to run on all computers. 
  
 Gates
 ---
