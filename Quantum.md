@@ -121,11 +121,10 @@
 * [SB Quantum](https://sbquantum.com/) - a novel quantum magnetometer that unlocks greater specificity in its measurement of magnetic resonance lines. This powers a custom dashboard that allows our clients to inspect, explore and navigate based on information that is currently hidden fluctuations of the Earth’s magnetic field.
 * [Xanadu](https://www.xanadu.ai/) - build quantum computers for everyonere
 
-# Quantum Chemistry
-
-
 
 # Quantum Programming 
+
+[QiR](https://devblogs.microsoft.com/qsharp/introducing-quantum-intermediate-representation-qir/) | [specification](https://github.com/qir-alliance/qir-spec)
  
 Gates
 ---
