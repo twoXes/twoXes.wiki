@@ -133,6 +133,8 @@ Gates
 
 (2022) [Quantum Algorithm Implementations for Beginners](https://arxiv.org/pdf/1804.03719.pdf)
 
+(2022) [Perspective on the Current State-of-the-Art of Quantum Computing for Drug Discovery Applications](https://pubs.acs.org/doi/10.1021/acs.jctc.2c00574)
+
 (2020) [Power in Data in Quantum Machine Learning](https://arxiv.org/pdf/2011.01938.pdf)
 
 (2020) [Long-Range Coherence and Multiple Steady States in a Lossy Qubit Array](https://arxiv.org/pdf/2004.07981.pdf)
