@@ -336,7 +336,14 @@ Perspective on the Current State-of-the-Art of Quantum Computing for Drug Discov
 
 Here, a less ambitious working definition is used: quantum benefit is reached if quantum computers can outperform classical computers in some industrially relevant process. An important part of that is the ability to give better results than DFT at a reasonable cost.
 
+What is Quantum?
+---
 
+* Hamiltonian
+  * the function that represents the total energy of a system
+    * the sum of its [kinetic energy](https://www.britannica.com/science/kinetic-energy) (that of motion) and its [potential energy](https://www.britannica.com/science/potential-energy) (that of position)
+  * the rate of change in time of the condition of a dynamic physical system — one regarded as a set of moving particles.
+  * 
 
 
 
