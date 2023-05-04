@@ -52,3 +52,7 @@ Example file structure:
 # Helm 
 
 [artifact.io](https://artifacthub.io/)
+
+`helm repo add bitnami https://charts.bitnami.com/bitnami`
+
+`helm install my-mysql bitnami/mysql --version 9.9.0`
