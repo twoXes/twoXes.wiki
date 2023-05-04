@@ -53,6 +53,23 @@ Example file structure:
 
 [artifact.io](https://artifacthub.io/)
 
-`helm repo add bitnami https://charts.bitnami.com/bitnami`
+* `helm repo add bitnami https://charts.bitnami.com/bitnami`
+* `helm install my-mysql bitnami/mysql --version 9.9.0`
+* `helm repo list`
 
-`helm install my-mysql bitnami/mysql --version 9.9.0`
+
+Helm charts are structured: 
+
+```
+mychart/
+  Chart.yaml
+  values.yaml
+  charts/
+  templates/
+  ...
+```
+
+Links
+---
+
+[Enterprise Helm Large Company Best Practices](https://www.reddit.com/r/kubernetes/comments/sovlwq/best_practices_for_managing_helm_charts_in_a/)
