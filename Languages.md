@@ -68,6 +68,8 @@ try stdout.print("{any}\n", .{triggy});
 
 .h extension is now reserved for C headers only. New headers have no extension and are in the std namespace. 
 
+C++ uses single quotation marks for a character and double quotation marks for a string
+
 
 
 
