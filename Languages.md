@@ -64,6 +64,11 @@ try stdout.print("{any}\n", .{triggy});
 :> {  122, 105, 103, 103, 121 }
 ```
 
+# C++
+
+.h extension is now reserved for C headers only. New headers have no extension and are in the std namespace. 
+
+
 
 
 
