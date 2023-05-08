@@ -8,6 +8,7 @@ Control Plane
 * **etcd** - storage for all data related to state of cluster.
 * **kube-scheduler** - selects available node in cluster to run container
 * **kube-controller-manager** - manages the controllers that carry out automation tasks on k8 clusters
+* **cloud-controller-manager**
 
 K8 Nodes
 --- 
