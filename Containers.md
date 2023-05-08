@@ -1,8 +1,29 @@
-Kubernetes
+# Kubernetes
+
+
+Control Plane
 ---
+
+* **kube-api-server** - serves the k8s api which is the interface to the control plane. 
+* **etcd** - storage for all data related to state of cluster.
+* **kube-scheduler** - selects available node in cluster to run container
+* **kube-controller-manager** - manages the controllers that carry out automation tasks on k8 clusters
+
+K8 Nodes
+--- 
+
+Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. Node components that manage containers on the machine and communicate with control plane: 
+
+* **kubelet** - 
+  * agent running on each node 
+  * communicating with the control plane
+  * ensures containers are run on the node as instructed by control plane
+  * reports container status/data back to control plane.  
+
 
 
 [Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
+---
 
 Namespaces are principal unit of security isolation & identity in Kubernetes control plane:
  
