@@ -14,11 +14,15 @@ K8 Nodes
 
 Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. Node components that manage containers on the machine and communicate with control plane: 
 
-* **kubelet** - 
-  * agent running on each node 
+* **kubelet** 
+  * **k8s agent** running on each node 
   * communicating with the control plane
   * ensures containers are run on the node as instructed by control plane
   * reports container status/data back to control plane.  
+* **container runtime** 
+  * not built into k8
+  * can be any runtime supported - example - Podman, Docker, containerd
+* **kube-proxy** - network proxy running on each node, providing networking between containers and services in the cluster.
 
 
 
