@@ -11,8 +11,6 @@
 Worker Node 
 ---
 
-![kubelet](https://github.com/twoXes/twoXes/blob/main/img/kubelet.png)
-
 * **kubelet** 
   * **k8s agent** running on each node 
   * communicating with the control plane
@@ -24,7 +22,7 @@ Worker Node
      * pull images 
      * create namespaces 
      * run containers 
-
+![kubelet](https://github.com/twoXes/twoXes/blob/main/img/kubelet.png)
 * **container runtime** 
   * not built into k8
   * can be any runtime supported - example - Podman, Docker, containerd
