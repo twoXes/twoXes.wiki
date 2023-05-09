@@ -107,13 +107,10 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
 
 # Links
 
-[KubeCTL commands docs](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands)
-
-[Kind](https://kind.sigs.k8s.io/) - for testing K8s 
-
-[MiniKube](https://minikube.sigs.k8s.io/docs/)
-
-[Micro K8s](https://microk8s.io/)
+- [KubeCTL commands docs](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands)
+- [Kind](https://kind.sigs.k8s.io/) - for testing K8s 
+- [MiniKube](https://minikube.sigs.k8s.io/docs/)
+- [Micro K8s](https://microk8s.io/)
 
 # Commands 
 
