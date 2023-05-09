@@ -50,6 +50,17 @@ K8s starts with 4 initial namespace:
 * **kube-system** - stores objects created by K8s system - usually not meant to be accessed. 
 * **kube-node-lease - used to detect failures by sending heartbeats.
 
+There are multiple categories in which K8s components can be namespaced. Some can only be in one namespace, others multiple, and components can never be in a namespace: 
+* Single NameSpace K8s Component examples:
+  * ConfigMaps
+  * Secrets 
+* Multi Namespace K8s Components examples: 
+  * Services
+  * Pods 
+* Cluster Wide K8s component examples (cannot be in a namespace): 
+  * Volumes
+  * Nodes 
+
 Namespaces are principal unit of security isolation & identity in Kubernetes control plane:
  
   * Enforce **Exclusivity** - every namespaced object may belong to only one namespace
@@ -62,15 +73,6 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
       *  Network Policies
       *  Extensions to Kubernetes, such as Istio policies.
 
-* Single NameSpace K8s Component examples:
-  * ConfigMaps
-  * Secrets 
-* Multi Namespace K8s Components examples: 
-  * Services
-  * Pods 
-* Cluster Wide K8s component examples (cannot be in a namespace): 
-  * Volumes
-  * Nodes 
 
 [Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
 ---
