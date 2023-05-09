@@ -14,7 +14,12 @@ Worker Node
   * **k8s agent** running on each node 
   * communicating with the control plane
   * ensures containers are run on the node as instructed by control plane
-  * reports container status/data back to control plane.  
+  * reports container status/data back to control plane. 
+  * watches for pod changes 
+  * configures container runtime to:
+     * pull images 
+     * create namespaces 
+     * run containers 
 * **container runtime** 
   * not built into k8
   * can be any runtime supported - example - Podman, Docker, containerd
