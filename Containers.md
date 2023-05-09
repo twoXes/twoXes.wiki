@@ -62,15 +62,13 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
       *  Network Policies
       *  Extensions to Kubernetes, such as Istio policies.
 
-Single NameSpace K8s Component examples:
+* Single NameSpace K8s Component examples:
   * ConfigMaps
   * Secrets 
-
-Multi Namespace K8s Components examples: 
+* Multi Namespace K8s Components examples: 
   * Services
   * Pods 
-
-Cluster Wide K8s component examples (cannot be in a namespace): 
+* Cluster Wide K8s component examples (cannot be in a namespace): 
   * Volumes
   * Nodes 
 
