@@ -5,13 +5,15 @@
 * **Node** - VM/server. Two types of nodes:
   * Worker node - where your application/workload runs
   * Control Plane node - manages your worker nodes
-* **Pods** - a group of one or more containers with shared storage, networking etc. Smallest unit in K8s.
+* **Pods** - a group of one or more containers with shared storage, networking etc. Smallest unit in K8s. Usually running one application in multiple containers. 
 * **Service** - static ip address & DNS name for a set of pods + a load balancer.  
 
-K8 Nodes
---- 
-Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. Node components that manage containers on the machine and communicate with control plane: 
+## K8 Nodes
 
+Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. 
+
+Worker Node 
+---
 * **kubelet** 
   * **k8s agent** running on each node 
   * communicating with the control plane
@@ -20,7 +22,9 @@ Nodes are the machines where containers managed by the cluster are run. A cluste
 * **container runtime** 
   * not built into k8
   * can be any runtime supported - example - Podman, Docker, containerd
-* **kube-proxy** - network proxy running on each node, providing networking between containers and services in the cluster.
+* **kube-proxy** - network proxy running on each node, providing networking between containers and services in the cluster, providing routing and filtering rules for ingress traffic to pods. 
+* **IpTables**
+* **Pods**
 
 Control Plane Node
 ---
@@ -29,6 +33,19 @@ Control Plane Node
 * **kube-scheduler** - selects available node in cluster to run container
 * **kube-controller-manager** - manages the controllers that carry out automation tasks on k8 clusters, via loop it watches cluster state and changes current state to desired state.
 * **cloud-controller-manager** - replaces controller-manager for a CSP
+* All in the kube system namespace
+
+## Pods 
+
+* Each pod gets its own IP address 
+  * each container runs on a different port 
+  * containers talk to each other via localhost
+* Each pod can have a shared storage volume attached 
+  * all containers share same volume 
+* When the last container dies, the pod dies 
+  * when replacement pod is created, the pod will have an IP address assigned 
+  * IP addresses are temporary for pods 
+
 
 [Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
 ---
