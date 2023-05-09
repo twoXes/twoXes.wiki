@@ -2,16 +2,14 @@
 
 * **Cluster**
 * **Namespace** - isolate different workloads on the same cluster
-* **Node** - VM/server. Two types of nodes:
+* **Node** - VM/server. Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. Two types of nodes:
   * Worker node - where your application/workload runs
   * Control Plane node - manages your worker nodes
 * **Pods** - a group of one or more containers with shared storage, networking etc. Smallest unit in K8s. Usually running one application in multiple containers. 
 * **Service** - static ip address & DNS name for a set of pods + a load balancer.  
 
 ## K8 Nodes
-
-Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. 
-
+ 
 Worker Node 
 ---
 * **kubelet** 
