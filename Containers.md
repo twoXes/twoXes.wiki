@@ -42,9 +42,12 @@ Control Plane Node
   * when replacement pod is created, the pod will have an IP address assigned 
   * IP addresses are temporary for pods 
 
+## Namespaces 
 
-[Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
----
+K8s starts with 4 initial namespace: 
+* **default** - where all pods and services run unless a namespace is specified 
+* **kube-public** - for resources that are publicly visible and readable 
+* **kube-system** - stores objects created by K8s system
 
 Namespaces are principal unit of security isolation & identity in Kubernetes control plane:
  
@@ -52,11 +55,14 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
     * 2 objects of different Kinds (for example, a Service and an Endpoint) may share same name
     * No two objects of same Kind may share same name within a namespace
   * Allow **Grouping**
-    *  Exclusive grouping makes them anatural target for sets of related resources.
+    *  Exclusive grouping makes them a natural target for sets of related resources.
     * Example: namespaces are default target for various policies such as:
       *  Role Bindings
       *  Network Policies
       *  Extensions to Kubernetes, such as Istio policies.
+
+[Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
+---
 
 **Hiearchal NameSpace Controller**: 
 
@@ -77,3 +83,7 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
 * The set of all namespaces that descend from any namespace, along with that namespace, is called a **subtree**. 
 * Namespaces without children are called **leaves.**
 * The set of all trees in the cluster is known as **the forest of namespaces.**
+
+# Commands 
+
+* `kubectl get namespace`
