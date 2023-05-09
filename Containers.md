@@ -29,7 +29,6 @@ Control Plane Node
 * **kube-scheduler** - selects available node in cluster to run container
 * **kube-controller-manager** - manages the controllers that carry out automation tasks on k8 clusters
 * **cloud-controller-manager**
-Pods - a group of one or more containers with shared storage, networking etc. 
 
 [Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
 ---
