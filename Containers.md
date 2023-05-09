@@ -7,8 +7,6 @@
   * Control Plane node - manages your worker nodes
 * **Pods** - a group of one or more containers with shared storage, networking etc. Smallest unit in K8s. Usually running one application in multiple containers. 
 * **Service** - static ip address & DNS name for a set of pods + a load balancer.  
-
-## K8 Nodes
  
 Worker Node 
 ---
