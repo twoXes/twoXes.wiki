@@ -1,25 +1,15 @@
 # Kubernetes
 
-* Cluster
-* namespace - isolate different workloads on the same cluster
-* Node - VM/server. Two types of nodes:
+* **Cluster**
+* **Namespace** - isolate different workloads on the same cluster
+* **Node** - VM/server. Two types of nodes:
   * Worker node - where your application/workload runs
   * Control Plane node - manages your worker nodes
-* Pods - a group of one or more containers with shared storage, networking etc. Smallest unit in K8s.
-* Service - static ip address & DNS name for a set of pods + a load balancer.  
-
-Control Plane
----
-
-* **kube-api-server** - serves the k8s api which is the interface to the control plane. 
-* **etcd** - storage for all data related to state of cluster.
-* **kube-scheduler** - selects available node in cluster to run container
-* **kube-controller-manager** - manages the controllers that carry out automation tasks on k8 clusters
-* **cloud-controller-manager**
+* **Pods** - a group of one or more containers with shared storage, networking etc. Smallest unit in K8s.
+* **Service** - static ip address & DNS name for a set of pods + a load balancer.  
 
 K8 Nodes
 --- 
-
 Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. Node components that manage containers on the machine and communicate with control plane: 
 
 * **kubelet** 
@@ -32,6 +22,13 @@ Nodes are the machines where containers managed by the cluster are run. A cluste
   * can be any runtime supported - example - Podman, Docker, containerd
 * **kube-proxy** - network proxy running on each node, providing networking between containers and services in the cluster.
 
+Control Plane Node
+---
+* **kube-api-server** - serves the k8s api which is the interface to the control plane. 
+* **etcd** - storage for all data related to state of cluster.
+* **kube-scheduler** - selects available node in cluster to run container
+* **kube-controller-manager** - manages the controllers that carry out automation tasks on k8 clusters
+* **cloud-controller-manager**
 Pods - a group of one or more containers with shared storage, networking etc. 
 
 [Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
