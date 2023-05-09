@@ -1,5 +1,12 @@
 # Kubernetes
 
+* Cluster
+* namespace - isolate different workloads on the same cluster
+* Node - VM/server. Two types of nodes:
+  * Worker node - where your application/workload runs
+  * Control Plane node - manages your worker nodes
+* Pods - a group of one or more containers with shared storage, networking etc. Smallest unit in K8s.
+* Service - static ip address & DNS name for a set of pods + a load balancer.  
 
 Control Plane
 ---
@@ -25,7 +32,7 @@ Nodes are the machines where containers managed by the cluster are run. A cluste
   * can be any runtime supported - example - Podman, Docker, containerd
 * **kube-proxy** - network proxy running on each node, providing networking between containers and services in the cluster.
 
-
+Pods - a group of one or more containers with shared storage, networking etc. 
 
 [Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
 ---
