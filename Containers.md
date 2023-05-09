@@ -27,8 +27,8 @@ Control Plane Node
 * **kube-api-server** - serves the k8s api which is the interface to the control plane. 
 * **etcd** - storage for all data related to state of cluster.
 * **kube-scheduler** - selects available node in cluster to run container
-* **kube-controller-manager** - manages the controllers that carry out automation tasks on k8 clusters
-* **cloud-controller-manager**
+* **kube-controller-manager** - manages the controllers that carry out automation tasks on k8 clusters, via loop it watches cluster state and changes current state to desired state.
+* **cloud-controller-manager** - replaces controller-manager for a CSP
 
 [Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
 ---
