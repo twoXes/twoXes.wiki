@@ -13,6 +13,7 @@ Worker Node
 * **kubelet** 
   * **k8s agent** running on each node 
   * communicating with the control plane
+  * uses PodSpec files to determine what images to pull and containers to run 
   * ensures containers are run on the node as instructed by control plane
   * reports container status/data back to control plane. 
   * watches for pod changes 
@@ -20,6 +21,7 @@ Worker Node
      * pull images 
      * create namespaces 
      * run containers 
+
 * **container runtime** 
   * not built into k8
   * can be any runtime supported - example - Podman, Docker, containerd
