@@ -10,6 +10,9 @@
  
 Worker Node 
 ---
+
+![kubelet](https://github.com/twoXes/twoXes/blob/main/img/kubelet.png)
+
 * **kubelet** 
   * **k8s agent** running on each node 
   * communicating with the control plane
