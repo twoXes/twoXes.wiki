@@ -47,7 +47,8 @@ Control Plane Node
 K8s starts with 4 initial namespace: 
 * **default** - where all pods and services run unless a namespace is specified 
 * **kube-public** - for resources that are publicly visible and readable 
-* **kube-system** - stores objects created by K8s system
+* **kube-system** - stores objects created by K8s system - usually not meant to be accessed. 
+* **kube-node-lease - used to detect failures by sending heartbeats.
 
 Namespaces are principal unit of security isolation & identity in Kubernetes control plane:
  
@@ -60,6 +61,18 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
       *  Role Bindings
       *  Network Policies
       *  Extensions to Kubernetes, such as Istio policies.
+
+Single NameSpace K8s Component examples:
+  * ConfigMaps
+  * Secrets 
+
+Multi Namespace K8s Components examples: 
+  * Services
+  * Pods 
+
+Cluster Wide K8s component examples (cannot be in a namespace): 
+  * Volumes
+  * Nodes 
 
 [Hiearchal NameSpaces](https://github.com/kubernetes-sigs/multi-tenancy/blob/master/incubator/hnc/docs/user-guide/concepts.md#basic)
 ---
