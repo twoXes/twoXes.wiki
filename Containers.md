@@ -213,10 +213,10 @@ deprecated: Whether this chart is deprecated (optional, boolean)
 annotations:
   example: A list of annotations keyed by name (optional).
 
+```
+
 ![Template Directive](https://github.com/twoXes/twoXes/blob/main/img/templateDirective.png)
 
-
-```
 Commands
 ---
 
