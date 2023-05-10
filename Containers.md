@@ -156,6 +156,16 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
 
 # Helm
 
+Helm Charts are structured like this: 
+
+```
+mychart/
+  Chart.yaml
+  values.yaml
+  charts/
+  templates/
+  ...
+```
 
 ```yaml 
 
