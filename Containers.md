@@ -6,7 +6,7 @@
   * Worker node - where your application/workload runs
   * Control Plane node - manages your worker nodes
 * **Pods** - a group of one or more containers with shared storage, networking etc. Smallest unit in K8s. Usually running one application in multiple containers. 
-* **Service** - static ip address & DNS name for a set of pods + a load balancer.  
+* **Service** - static ip address & DNS name for a set of pods + and acts as a load balancer. Allows you to persist an IP address even if a pod dies. 
  
 Worker Node 
 ---
@@ -49,6 +49,25 @@ Control Plane Node
 * When the last container dies, the pod dies 
   * when replacement pod is created, the pod will have an IP address assigned 
   * IP addresses are temporary for pods 
+
+## Services 
+
+Service types: 
+* **ClusterIp** - default, randomly forward traffic to any podset with target port
+    * used for internal traffic.  External traffic will not reach the service
+* **headless* - sends traffic to a very specific pod, (example stateful pods such as DBs) 
+* **NodePort** - external service, allows you to use worker node IP address - a way of opening a port on the node
+* **LoadBalancer** - similar to NodePort except leverages CSP load balancer 
+* **ExternalName** - does not have selectors, uses DNS names instead - use case when you have a managed service DB
+
+- A pod without a service will have a dynamic IP address. 
+- allows you to set traffic policies to determine how ingress traffic is routed. Two types of traffic policies:
+  * **External Traffic Policy** - how traffic from external sources is routed. Has two possibilities: 
+    * Cluster - route external traffic to all ready endpoints 
+    * Local - route external traffic only to ready local-node endpoints  
+  * **Internal Traffic Policy** - how traffic from internal sources is routed 
+    * Cluster - route internal traffic to all ready endpoints 
+    * Local - route internal traffic only to ready local-node endpoints 
 
 ## Namespaces 
 
