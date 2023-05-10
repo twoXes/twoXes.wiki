@@ -156,6 +156,10 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
 
 # Helm
 
+A Helm chart can either be an application or a library.
+* **Application Chart** - collection of templates that can be packaged into versioned archives for deployment
+* **Library Chart** - utilities for the chart developer. A dependency of application charts injected into the rendering pipeline. Do not define templates thus cannot be deployed  
+
 Helm Charts are structured like this: 
 
 ```
@@ -166,7 +170,10 @@ mychart/
   templates/
 ```
 
-- The `templates/` directory is for template files. When Helm evaluates a chart, it will send all of the files in the `templates/` directory through the template rendering engine. It then collects the results of those templates and sends them on to Kubernetes.
+- The `templates/` directory is for template files. 
+  * The templated directory contains all the Kubernetes manifest files that form an application. 
+  * These manifest files can be templated to access values from values.yaml file.
+  * When Helm evaluates a chart, it will send all of the files in the `templates/` directory through the template rendering engine. It then collects the results of those templates and sends them on to Kubernetes. 
 - The `values.yaml` file contains the default values for a chart. These values may be overridden by users during helm install or helm upgrade
 - The `Chart.yaml` file contains a description of the chart
 - The `charts/` directory may contain other charts (which we call subcharts). 
@@ -207,3 +214,7 @@ annotations:
   example: A list of annotations keyed by name (optional).
 ```
 
+Commands
+---
+
+- `helm create mychart`
