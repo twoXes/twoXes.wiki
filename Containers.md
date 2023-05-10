@@ -70,6 +70,24 @@ Service types:
     * Cluster - route internal traffic to all ready endpoints 
     * Local - route internal traffic only to ready local-node endpoints 
 
+```yaml
+
+# manifest for a service creation 
+# selecting all pods with the selector MyApp
+# 
+apiVersion: v1
+kind: Service
+metadata:
+  name: my-service
+spec:
+  selector:
+    app.kubernetes.io/name: MyApp
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 9376
+```
+
 ## Namespaces 
 
 K8s starts with 4 initial namespace: 
