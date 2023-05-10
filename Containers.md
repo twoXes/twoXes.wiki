@@ -55,7 +55,7 @@ Control Plane Node
 Service types: 
 * **ClusterIp** - default, randomly forward traffic to any podset with target port
     * used for internal traffic.  External traffic will not reach the service
-* **headless* - sends traffic to a very specific pod, (example stateful pods such as DBs) 
+* **Headless** - sends traffic to a very specific pod, (example stateful pods such as DBs) 
 * **NodePort** - external service, allows you to use worker node IP address - a way of opening a port on the node
 * **LoadBalancer** - similar to NodePort except leverages CSP load balancer 
 * **ExternalName** - does not have selectors, uses DNS names instead - use case when you have a managed service DB
