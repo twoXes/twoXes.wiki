@@ -74,7 +74,7 @@ Service types:
 
 # manifest for a service creation 
 # selecting all pods with the selector MyApp
-# 
+
 apiVersion: v1
 kind: Service
 metadata:
