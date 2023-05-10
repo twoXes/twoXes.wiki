@@ -221,3 +221,5 @@ Commands
 ---
 
 - `helm create mychart`
+- `helm package mychart`
+- `helm install mychart <directory>`
