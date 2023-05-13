@@ -1,6 +1,28 @@
 # Kubernetes
 
-* **Cluster**
+ 
+
+     * Node Components:
+
+     * [kube-proxy](https://kubernetes.io/docs/concepts/overview/components/#kube-proxy):
+       * network proxy that runs on each node in your cluster
+       * maintains network rules on nodes 
+       * These network rules allow network communication to your Pods from network sessions inside or outside of your cluster.
+        * implments part of the [Kubernetes Service](https://kubernetes.io/docs/concepts/services-networking/service/) concept.
+          * In Kubernetes, a [Service](https://youtu.be/T4Z7visMM4E) is an abstraction which defines a logical set of Pods and a policy by which to access them (sometimes this pattern is called a micro-service)
+          * With Kubernetes you don't need to modify your application to use an unfamiliar service discovery mechanism.
+          * Kuebernets can: 
+            * gives Pods their own IP addresses 
+            * give a single DNS name for a set of Pods
+            * load-balance across them
+      * [container run-time](https://kubernetes.io/docs/concepts/overview/components/#container-runtime) - responsible for running containers 
+        * Kubernetes supports:
+          * [docker](https://www.docker.com/) - until [version 1.2.0](https://kubernetes.io/blog/2020/12/02/dont-panic-kubernetes-and-docker/)
+          * [containerd](https://containerd.io/)
+          * [cri-o](https://cri-o.io/)
+
+
+* **Cluster** - A Kubernetes cluster consists of **a set of worker machines, called [nodes (https://kubernetes.io/docs/concepts/architecture/nodes/),** that run containerized applications and control nodes that manage worker nodes. Every cluster has at least one worker node.
 * **Namespace** - isolate different workloads on the same cluster
 * **Node** - VM/server. Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. Two types of nodes:
   * Worker node - where your application/workload runs
@@ -11,14 +33,15 @@
 Worker Node 
 ---
 
-* **kubelet** 
-  * **k8s agent** running on each node 
-  * communicating with the control plane
-  * uses PodSpec files to determine what images to pull and containers to run 
-  * ensures containers are run on the node as instructed by control plane
-  * reports container status/data back to control plane. 
-  * watches for pod changes 
-  * configures container runtime to:
+* **[kubelet](https://kubernetes.io/docs/concepts/overview/components/#kubelet)** 
+    * runs on each node in the cluster
+    * makes sure that containers are running in a pod
+    * takes **PodSpecs** and ensures that the containers described in specs are running and healthy
+    * communicating with the control plane
+    * ensures containers are run on the node as instructed by control plane
+    * reports container status/data back to control plane. 
+    * watches for pod changes 
+    * configures container runtime to:
      * pull images 
      * create namespaces 
      * run containers 
@@ -32,11 +55,48 @@ Worker Node
 
 Control Plane Node
 ---
-* **kube-api-server** - serves the k8s api which is the interface to the control plane. 
-* **etcd** - storage for all data related to state of cluster.
-* **kube-scheduler** - selects available node in cluster to run container
-* **kube-controller-manager** - manages the controllers that carry out automation tasks on k8 clusters, via loop it watches cluster state and changes current state to desired state.
-* **cloud-controller-manager** - replaces controller-manager for a CSP
+* **[kube-apiserver](https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/)** - serves the k8s api which is the interface to the control plane. 
+          * Exposes the Kubernetes API.The resources available to those applications
+          * The policies around how those applications behave, such as restart policies, upgrades, and fault-tolerance
+          * Designed to scale horizontally—that is, it scales by deploying more instances. 
+          * You can run several instances of kube-apiserver and balance traffic between those instances.
+          * services REST operations 
+          * provides the frontend to the cluster's shared state through which all other components interact.
+* **[etcd](https://etcd.io/)** - storage for all data related to state of cluster.
+* **[kube-scheduler](https://kubernetes.io/docs/concepts/overview/components/#kube-scheduler)** - selects available node in cluster to run container. Watches for newly created Pods with no assigned node, and selects a node for them to run on. Factors include:
+          * individual and collective resource requirements
+          * hardware/software/policy constraints
+          * affinity and anti-affinity specifications
+          * data locality
+          * inter-workload interference
+          * deadlines 
+* **[kube-controller manager](https://kubernetes.io/docs/concepts/overview/components/#kube-controller-manager)** - manages the controllers that carry out automation tasks on k8 clusters, via loop it watches cluster state and changes current state to desired state.
+          * runs controller processes
+            * a control loop is a non-terminating loop that regulates the state of a system.
+            * In Kubernetes, controllers are control loops that watch the state of your cluster, then make or request changes where needed.
+            * Each controller tries to move the current cluster state closer to the desired state.
+            * As a tenet of its design, Kubernetes uses lots of controllers that each manage a particular aspect of cluster state.
+            * It's useful to have simple controllers rather than one, monolithic set of control loops that are interlinked.
+            * Logically, each controller is a separate process, but to reduce complexity, they are all compiled into a single binary and run in a single process.
+            * A controller tracks at least one Kubernetes resource type (object). 
+            * These [objects](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/#kubernetes-objects) have a spec field that represents the desired state. 
+              * Kubernetes objects are persistent entities in the Kubernetes system
+              * Kubernetes uses these entities to represent the state of your cluster.
+              * The Kubernetes control plane continually and actively manages every object's actual state to match the desired state you supplied
+              * Objects can describe:
+                * What containerized applications are running (and on which nodes)
+                * The resources available to those applications
+                * The policies around how those applications behave, such as restart policies, upgrades, and fault-tolerance
+              * A Kubernetes object is a "record of intent"--once you create the object, the Kubernetes system will constantly work to ensure that object exists.
+              * By creating an object, you're effectively telling the Kubernetes system what you want your cluster's workload to look like; this is your cluster's desired state.
+              * Almost every Kubernetes object includes two nested object fields that govern the object's configuration: 
+                * **object spec** - a description of the characteristics you want the resource to have: its desired state.
+                * **object status** - The status describes the current state of the object, supplied and updated by the Kubernetes system and its components.
+* [cloud-controller manager](https://kubernetes.io/docs/concepts/overview/components/#cloud-controller-manager) - embeds cloud-specific control logic. 
+           * lets you link your cluster into your cloud provider's API
+           * separates out the components that interact with that cloud platform from components that just interact with your cluster.
+           * only runs controllers that are specific to your cloud provider.
+           * on-prem and local clusters do not have a cloud controller manager.
 * All in the kube system namespace
 
 ## Pods 
