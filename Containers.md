@@ -3,7 +3,7 @@
 
 * **Cluster** - A Kubernetes cluster consists of:
   * a set of worker machines [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) that run containerized applications. Every cluster has at least one worker node.
-  * control nodes that manage worker nodes. 
+  * control plane nodes that manage worker nodes. 
 * **Namespace** - isolate different workloads on the same cluster
 * **Node** - VM/server. Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. Two types of nodes:
   * Worker node - where your application/workload runs
