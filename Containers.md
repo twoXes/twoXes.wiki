@@ -102,7 +102,9 @@ Control Plane Node
 
 * A Service in Kubernetes is an abstraction which defines a logical set of Pods and a policy by which to access them.
 * The set of Pods targeted by a Service is usually determined by a label selector.
-* Service types: 
+
+Service types
+--- 
 * **ClusterIp** - default, randomly forward traffic to any podset with target port
     * used for internal traffic.  External traffic will not reach the service
 ![ClusterIp](https://github.com/twoXes/twoXes/blob/main/img/clusterIp.png)
