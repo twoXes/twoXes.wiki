@@ -89,7 +89,7 @@ Control Plane Node
 
 ## Pods 
 
-* Each pod gets its own IP address 
+* Each Pod in a Kubernetes cluster has a unique IP address
   * each container runs on a different port 
   * containers talk to each other via localhost
 * Each pod can have a shared storage volume attached 
