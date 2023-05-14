@@ -102,18 +102,16 @@ Control Plane Node
 
 * A Service in Kubernetes is an abstraction which defines a logical set of Pods and a policy by which to access them.
 * The set of Pods targeted by a Service is usually determined by a label selector.
+* Although each Pod has a unique IP address, those IPs are not exposed outside the cluster without a Service.
 
 **Service types**
 
-* **ClusterIp** - default, randomly forward traffic to any podset with target port
-    * used for internal traffic.  External traffic will not reach the service
-![ClusterIp](https://github.com/twoXes/twoXes/blob/main/img/clusterIp.png)
-* **Headless** - sends traffic to a very specific pod, (example stateful pods such as DBs) 
-* **NodePort** - external service, allows you to use worker node IP address - a way of opening a port on the node
-* **LoadBalancer** - similar to NodePort except leverages CSP load balancer 
-* **ExternalName** - does not have selectors, uses DNS names instead - use case when you have a managed service DB
+* ![ClusterIp](https://github.com/twoXes/twoXes/blob/main/img/clusterIp.png) (default) - Exposes the Service on an internal IP in the cluster. This type makes the Service only reachable from within the cluster. Randomly forward traffic to any podset with target port. Used for internal traffic.  External traffic will not reach the service
+* NodePort - Exposes the Service on the same port of each selected Node in the cluster using NAT. Makes a Service accessible from outside the cluster using <NodeIP>:<NodePort>. Superset of ClusterIP.
+* LoadBalancer - Creates an external load balancer in the current cloud (if supported) and assigns a fixed, external IP to the Service. Superset of NodePort.
+* ExternalName - Maps the Service to the contents of the externalName field (e.g. foo.bar.example.com), by returning a CNAME record with its value. No proxying of any kind is set up. This type requires v1.7 or higher of kube-dns, or CoreDNS version 0.0.8 or higher.
 
-- A pod without a service will have a dynamic IP address. 
+A pod without a service will have a dynamic IP address. 
 - allows you to set traffic policies to determine how ingress traffic is routed. Two types of traffic policies:
   * **External Traffic Policy** - how traffic from external sources is routed. Has two possibilities: 
     * Cluster - route external traffic to all ready endpoints 
