@@ -176,6 +176,9 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
 * Namespaces without children are called **leaves.**
 * The set of all trees in the cluster is known as **the forest of namespaces.**
 
+![image](https://github.com/twoXes/twoXes/assets/64801585/ee3781c7-1e1d-4861-99e6-206468a4309b)
+
+
 # Links
 
 - [KubeCTL commands docs](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands)
