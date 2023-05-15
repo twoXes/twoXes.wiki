@@ -182,8 +182,15 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
 * Namespaces without children are called **leaves.**
 * The set of all trees in the cluster is known as **the forest of namespaces.**
 
+Monitoring
+---
 
-
+Common monitoring in K8s:
+* node health
+* cluster cpu/memory capacity
+* pod health checks 
+* networking 
+* application logs 
 
 # Links
 
@@ -191,6 +198,7 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
 - [Kind](https://kind.sigs.k8s.io/) - for testing K8s 
 - [MiniKube](https://minikube.sigs.k8s.io/docs/)
 - [Micro K8s](https://microk8s.io/)
+- [Learn k8s - how many clusters?](https://learnk8s.io/how-many-clusters)
 
 # Commands 
 
