@@ -33,7 +33,7 @@ Worker Node
      * create namespaces 
      * run containers 
 ![kubelet](https://github.com/twoXes/twoXes/blob/main/img/kubelet.png)
-* **container runtime** 
+* **[container runtime](https://kubernetes.io/docs/setup/production-environment/container-runtimes/)** 
   * not built into k8
   * can be any runtime supported - example - Podman, [docker](https://www.docker.com/) - until [version 1.2.0](https://kubernetes.io/blog/2020/12/02/dont-panic-kubernetes-and-docker/), [containerd](https://containerd.io/), [cri-o](https://cri-o.io/)
 * **[kube-proxy](https://kubernetes.io/docs/concepts/overview/components/#kube-proxy)** - network proxy running on each node, providing networking between containers and services in the cluster, providing routing and filtering rules for ingress traffic to pods. 
