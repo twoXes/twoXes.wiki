@@ -203,9 +203,10 @@ Common monitoring in K8s:
 # Commands 
 
 * `kubectl get namespace`
-* `kubectl get pods`
+* `kubectl get pod <podname> -o yaml > <outputfile.yaml>`
 * `kubectl describe pod <name>`
 * `kubectl logs <podname> -c <container-name>`
+
 
 # Helm
 
