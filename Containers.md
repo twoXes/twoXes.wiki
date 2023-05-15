@@ -206,6 +206,7 @@ Common monitoring in K8s:
 * `kubectl get pod <podname> -o yaml > <outputfile.yaml>`
 * `kubectl describe pod <name>`
 * `kubectl logs <podname> -c <container-name>`
+* `kubectl describe nodes | grep 'Name:\|Allocated' -A 5 | grep 'Name:\|cpu'` (see scheduled resource utilization) 
 
 
 # Helm
