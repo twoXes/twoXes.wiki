@@ -1,5 +1,11 @@
 # Kubernetes
 
+- It's important to keep in mind that Kubernetes is designed for sharing, and not for isolation and security.
+- Clusters have limits: 
+  - No more than 110 pods per node
+  - No more than 5,000 nodes
+  - No more than 150,000 total pods
+  - No more than 300,000 total containers
 
 * **Cluster** - A Kubernetes cluster consists of:
   * a set of worker machines [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) that run containerized applications. Every cluster has at least one worker node.
@@ -176,7 +182,7 @@ Namespaces are principal unit of security isolation & identity in Kubernetes con
 * Namespaces without children are called **leaves.**
 * The set of all trees in the cluster is known as **the forest of namespaces.**
 
-![image](https://github.com/twoXes/twoXes/assets/64801585/ee3781c7-1e1d-4861-99e6-206468a4309b)
+
 
 
 # Links
