@@ -2,8 +2,8 @@
 
 * **Cluster** - 
   * A Kubernetes cluster consists of:
-    * a set of worker machines [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) that run containerized applications. Every cluster has at least one worker node.
-    * A control plane nodes that manage worker nodes. 
+    * a set of **worker machines [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/)** that run containerized applications. Every cluster has at least one worker node.
+    * **Control plane nodes** that manage worker nodes. 
   * Clusters have limits: 
     * No more than 110 pods per node
     * No more than 5,000 nodes
