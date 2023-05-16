@@ -23,14 +23,13 @@ Worker Node
     * runs on each node in the cluster
     * makes sure that containers are running in a pod
     * takes **PodSpecs** and ensures that the containers described in specs are running and healthy
-    * communicating with the control plane
-    * ensures containers are run on the node as instructed by control plane
+    * communicating with the control plane, making sure containers are running as instructed by control plane
     * reports container status/data back to control plane. 
     * watches for pod changes 
     * configures container runtime to:
-     * pull images 
-     * create namespaces 
-     * run containers 
+      * pull images 
+      * create namespaces 
+      * run containers 
 ![kubelet](https://github.com/twoXes/twoXes/blob/main/img/kubelet.png)
 * **[container runtime](https://kubernetes.io/docs/setup/production-environment/container-runtimes/)** 
   * not built into k8
