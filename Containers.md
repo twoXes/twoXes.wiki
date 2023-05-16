@@ -187,10 +187,11 @@ Monitoring
 
 Common monitoring in K8s:
 * node health
-* cluster cpu/memory capacity
+* cluster cpu/memory capacity (Disk Pressure) 
 * pod health checks 
 * networking 
 * application logs 
+Crash Loops
 
 Security
 ---
