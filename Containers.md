@@ -192,6 +192,13 @@ Common monitoring in K8s:
 * networking 
 * application logs 
 
+Security
+---
+
+> While IAM is used to authenticate individuals, it still relies on the native Kubernetes role-based access controls (RBACs) for management, which may need to be adjusted. A cluster's creator will automatically be granted master permissions in its RBAC configuration, as a result granting limitless administrative permissions. To prevent bad actors from taking advantage of these permissions, security teams should only enable this role for cluster creation and delete it after the configuration map is defined. [source](https://www.darkreading.com/attacks-breaches/combating-kubernetes-the-newest-iam-challenge-)
+
+> Organizations should establish a creator role with the least access necessary to configure a cluster. Further, as stated above, since the role's only purpose is to set up the cluster, it should be deleted after the cluster is developed.
+
 # Links
 
 - [KubeCTL commands docs](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands)
