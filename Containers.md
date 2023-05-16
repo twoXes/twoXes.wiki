@@ -191,7 +191,7 @@ Common monitoring in K8s:
 * pod health checks 
 * networking 
 * application logs 
-Crash Loops
+* Crash Loops
 
 Security
 ---
