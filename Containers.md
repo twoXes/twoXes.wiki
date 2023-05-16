@@ -199,6 +199,7 @@ Common monitoring in K8s:
 - [MiniKube](https://minikube.sigs.k8s.io/docs/)
 - [Micro K8s](https://microk8s.io/)
 - [Learn k8s - how many clusters?](https://learnk8s.io/how-many-clusters)
+- [K8 Rbac compromised for cryptominin](https://www.bleepingcomputer.com/news/security/kubernetes-rbac-abused-to-create-persistent-cluster-backdoors/)
 
 # Commands 
 
