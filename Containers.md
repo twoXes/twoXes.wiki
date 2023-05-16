@@ -1,17 +1,16 @@
 # Kubernetes
 
-* **Cluster** - A Kubernetes cluster consists of:
-  * a set of worker machines [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) that run containerized applications. Every cluster has at least one worker node.
-  * control plane nodes that manage worker nodes. 
+* **Cluster** - 
+  * A Kubernetes cluster consists of:
+    * a set of worker machines [nodes](https://kubernetes.io/docs/concepts/architecture/nodes/) that run containerized applications. Every cluster has at least one worker node.
+    * A control plane nodes that manage worker nodes. 
   * Clusters have limits: 
     * No more than 110 pods per node
     * No more than 5,000 nodes
     * No more than 150,000 total pods
     * No more than 300,000 total containers
 * **Namespace** - isolate different workloads on the same cluster
-* **Node** - VM/server. Nodes are the machines where containers managed by the cluster are run. A cluster can have any number of nodes. Two types of nodes:
-  * Worker node - where your application/workload runs
-  * Control Plane node - manages your worker nodes
+* **Node** - VM/server. Nodes are the machines where containers managed by the cluster are run. 
 * **Pods** - a group of one or more containers with shared storage, networking etc. Smallest unit in K8s. Usually running one application in multiple containers. 
 * **Service** - static ip address & DNS name for a set of pods + and acts as a load balancer. Allows you to persist an IP address even if a pod dies. 
 
