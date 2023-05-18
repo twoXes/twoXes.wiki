@@ -214,6 +214,7 @@ Security
 * `kubectl describe pod <name>`
 * `kubectl logs <podname> -c <container-name>`
 * `kubectl describe nodes | grep 'Name:\|Allocated' -A 5 | grep 'Name:\|cpu'` (see scheduled resource utilization) 
+* `kubectl cluster-info`
 
 
 # Helm
