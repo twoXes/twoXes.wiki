@@ -102,6 +102,18 @@ Control Plane Node
   * when replacement pod is created, the pod will have an IP address assigned 
   * IP addresses are temporary for pods 
 
+Taints & Tolerations
+---
+
+Taints and tolerations allow you to ensure that pods are not placed on inappropriate nodes. 
+
+**Taints** are added to nodes. When you taint a node it will repel all pods except those that have a toleration for the taint. Most K8s distributions will automatically taint the master node so that one of the pods that manages the control plane is scheduled onto them. This ensures that master nodes are dedicated to run control plane pods.  A taint provide three effects: 
+* **NoSchedule** - K8s scheduler will only allow scheduling pods that have tolerations for tainted nodes 
+*  **PreferNoSchedule** - K8s scheduler will try to avoid scheduling pods that dont have toleration 
+* **NoExecute** - K8s will evict running pods from nodes if pods dont have tolerations for tainted nodes. 
+
+Tolerations are defined in the PodSpec. 
+
 ## Services 
 
 * A Service in Kubernetes is an abstraction which defines a logical set of Pods and a policy by which to access them.
@@ -286,3 +298,20 @@ Commands
 - `helm create mychart`
 - `helm package mychart`
 - `helm install mychart <directory>`
+
+# Istio 
+
+An istio service mesh is split into:
+* data plane - envoy proxies set up as a side carry
+  * Control all network communucation between services
+  * Collect and report telemetry on all mesh traffic. 
+* control plane 
+
+Traffic management
+---
+
+Security
+---
+
+Observability 
+---
