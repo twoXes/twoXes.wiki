@@ -302,16 +302,50 @@ Commands
 # Istio 
 
 An istio service mesh is split into:
-* data plane - envoy proxies set up as a side carry
+* data plane - envoy proxies set up as a side car. 
   * Control all network communucation between services
   * Collect and report telemetry on all mesh traffic. 
-* control plane 
+* control plane  - now known as Istiod providing:
+  * service discovery
+  * configuration
+  * certificate management - acts as certificat authority and generates certificates to allow secure mTLS
+  * security:
+    * service-to-service authentication 
+    * end-user authentication with built-in identity and credential management
+    * upgrade unencrypted traffic in a service mesh 
+    * enforce policies  based on service identity 
+    * authorization
 
 Traffic management
 ---
 
+* Control the flow of traffic and API calls between services. 
+* Relies on Envoy proxies deployed with your services. 
+* All traffic that your mesh services send and receive (data plane traffic) are proxied through Envoy.
+
+Parts of Istio traffic management: 
+* **virtual services** - lets you configure how requests are routed to a service. 
+  * consists of routing rules that are evaluated in order
+  * strongly decouple where clients send requests from the destination workloads that implement the request  
+  * without virtual services, Istio distributes traffic using least requests load balancing 
+  * a typical use case is to send traffic to different versions of a service. This allows for [canary deployments](https://istio.io/latest/blog/2017/0.1-canary/) 
+* **destination rules**
+* **gateways**
+* **service entries**  
+* **sidecars**
+
 Security
 ---
 
+The goals of Istio security are:
+* security by default - no changes needed to application code or infrastructure  
+* defense in depth - integrate  with existing security system
+* zero-trust network
+
 Observability 
 ---
+
+Gateway 
+--- 
+
+A gateway makes an application accessible from outside of a Kubernetes cluster. 
