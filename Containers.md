@@ -136,6 +136,14 @@ A pod without a service will have a dynamic IP address.
     * Cluster - route internal traffic to all ready endpoints 
     * Local - route internal traffic only to ready local-node endpoints 
 
+## Ingress 
+
+Kubernetes ingress defines how traffic from the internet access internal K8s cluster services (via HTTP or HTTPS).  
+
+Typically Ingress lists a set of routing rules within an Ingress resource which the controller uses to execute the rules. 
+
+An ingress controller is responsible for fulfulling the Ingress, usually with a load balancer. 
+
 
 ## Namespaces 
 
@@ -348,4 +356,8 @@ Observability
 Gateway 
 --- 
 
-A gateway makes an application accessible from outside of a Kubernetes cluster. 
+* A gateway makes an application accessible from outside of a Kubernetes cluster. 
+* It is a load balancer operating at the edge of the mesh receiving incoming or outgoing HTTP/TCP connections.
+* The specification describes a set of ports that sould be exposed, protocol of use, etc. 
+* A `virtual service` can then be bound to a gateway to control the forwarding of traffic arriving at a particular port. 
+
