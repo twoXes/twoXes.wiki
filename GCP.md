@@ -558,7 +558,20 @@ CIS GCP Policy Checklist
 | App Engine applications enforce HTTPS connections | | 
 | Compute instances have Confidential Computing enabled  | |
 
+Anthos
 ---
+
+* Anthos is built around the concept of the **fleet** - a logical grouping of K8s clusters that can be managed together. 
+* Within a fleet of clusters, some K8s objects such as namespaces in different clusters are treated as if they were the same thing when they have the same name. 
+* The fleet sameness principle provides guidance around how to set up namespaces, services and identities. 
+* Each fleet is associated with a specific GCP project, known as your fleet host project, which you use to manage and view your fleet, but can include clusters from other projects. 
+* You could have fleet for environments or a fleet for lines of business. Clusters that have large amounts of cross-service communication benefit the most from being managed together in a fleet. 
+* Anthos Config Management monitors a central git repository containing your configuration and automatically applies any changes to its specified target clusters, wherever they happen to be running. 
+* Fleets have a deployment called the [Connect Agent](https://cloud.google.com/anthos/fleet-management/docs/connect-agent) - establishing a connection between clusters outside Google cloud and the Google Cloud fleet host project. 
+* Two options for setting up Anthos on-prem:
+  * [VMware](https://cloud.google.com/anthos/clusters/docs/on-prem/latest/overview)
+  * [Bare Metal](https://cloud.google.com/anthos/clusters/docs/bare-metal/latest/concepts/about-bare-metal)
+:
 
  FinOps/Billing
 ---

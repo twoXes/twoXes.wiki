@@ -129,9 +129,10 @@ Principle of Least Privilege
 - regularly reeevaluate accounts and privileges (monthly or minimum quarterly)  avoid privilege creep 
 - time limited privileges 
 
-Machine Identity
+Defense In-Depth 
 ---
- 
+
+[GKE defense in-depth example](https://cloud.google.com/service-mesh/docs/security/egress-gateways-best-practices#defense-in-depth_architecture)
 
 Entitlement Management
 ---

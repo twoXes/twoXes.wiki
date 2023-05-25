@@ -218,6 +218,15 @@ Security
 
 > Organizations should establish a creator role with the least access necessary to configure a cluster. Further, as stated above, since the role's only purpose is to set up the cluster, it should be deleted after the cluster is developed.
 
+* Assign permissions at the namespace level. Use RoleBindings insteard of ClusterRoleBinding to give user rights only within specific namespaces.
+* A Role sets permissions within a particular namespace. A ClusterRole is non-namespaced. To define a role cluster-wide, use a ClusterRole.
+
+RBAC objects: 
+* Role
+* ClusterRole
+* RoleBinding - grants the permissions defined in a role to a user or set of users. It holds a list of subjects (users, groups, service accounts), and a reference the role being granted
+* ClusterRoleBinding - same as role binding but effects made cluster wide in all namespaces.  
+
 # Links
 
 - [KubeCTL commands docs](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands)
