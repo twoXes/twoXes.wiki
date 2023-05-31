@@ -370,3 +370,7 @@ Gateway
 * The specification describes a set of ports that sould be exposed, protocol of use, etc. 
 * A `virtual service` can then be bound to a gateway to control the forwarding of traffic arriving at a particular port. 
 
+Ambient mesh
+---
+
+[ZTunnel](https://github.com/istio/ztunnel)
