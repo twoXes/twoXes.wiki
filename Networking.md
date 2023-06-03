@@ -1,9 +1,11 @@
 NIC
 ---
 
-The Network Interface Card gives the host a unique identifier.
+All networks transmit data by breaking whatever is moving across the physical layer (files, print jobs, Web pages, and so forth) into discrete chunks called **frames**. A frame is basically a container for a chunk of data moving across a network.
 
-All networks transmit data by breaking whatever is moving across the physical layer (files, print jobs, Web pages, and so forth) into discrete chunks called **frames**. A frame is basically a container for a chunk of data moving across a network. The NIC creates and sends, as well as receives and reads, these frames. 
+ The NIC creates and sends, as well as receives and reads, these frames. 
+
+The Network Interface Card gives the host a unique identifier.
 
 The 48bit media access control address (**MAC address**) does the job of unique identification. 
 * No two NICs ever share the same MAC address—ever. 
