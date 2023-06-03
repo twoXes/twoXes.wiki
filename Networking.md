@@ -1,3 +1,23 @@
+NIC
+---
+
+The Network Interface Card gives the host a unique identifier.
+
+All networks transmit data by breaking whatever is moving across the physical layer (files, print jobs, Web pages, and so forth) into discrete chunks called **frames**. A frame is basically a container for a chunk of data moving across a network. The NIC creates and sends, as well as receives and reads, these frames. 
+
+The 48bit media access control address (**MAC address**) does the job of unique identification. 
+* No two NICs ever share the same MAC address—ever. 
+* Any company that makes NICs must contact the Institute of Electrical and Electronics Engineers (IEEE) and request a block of MAC addresses, which the company then burns into the ROMs on its NICs. 
+* The Mac addrress is often represented in HEX 
+* It takes 12 hex characters to represent 48 bits 
+* Example Mac address - 00–40–05–60–7D–49 - 
+  * the first six digits represent the manufacturer (organizationally unique identifier (OUI)) 
+  * the last six digits are the manufacturer’s unique serial number for that NIC - aka the device ID
+* every frame sent on a network is received by every NIC, but only the NIC with the matching MAC address will process that particular frame
+*  Networks use frames to restrict the amount of data a NIC can send at once, giving all NICs a chance to send data over the network in a reasonable span of time.
+* If it doesn’t already know the MAC address, a NIC may send a broadcast onto the network to ask for it. The MAC address of FF-FF-FF-FF-FF-FF is the broadcast address—if a NIC sends a frame using the broadcast address, every single NIC on the network will process that frame. That broadcast frame’s data will contain a request for a system’s MAC address. The system with the MAC address your system is seeking will read the request in the broadcast packet and respond with its MAC address.
+
+
 TPC
 ---
 
