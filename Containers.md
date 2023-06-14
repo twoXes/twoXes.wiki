@@ -318,6 +318,10 @@ Commands
 
 # Istio 
 
+## Envoy 
+
+Underlying Istio is Envoy. Envoy is an L7/L4 proxy. 
+
 An istio service mesh is split into:
 * data plane - envoy proxies set up as a side car. 
   * Control all network communucation between services

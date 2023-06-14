@@ -731,7 +731,9 @@ Dashboards/Reporting/Forecasting
 |resourcemanager.projects.get| |
 |resourcemanager.projects.list| |
 
-
+# GCP Networking 
+ 
+ [RFC 1918](https://datatracker.ietf.org/doc/html/rfc1918) describes *address allocation for private internets* which is the mechanism for much of CSP networking.
 
 Building Secure and Reliable Systems Book
 ---
