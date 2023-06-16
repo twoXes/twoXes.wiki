@@ -18,6 +18,30 @@ You cannot define custom roles at the folder level. If you need to use a custom 
 
 ![image](https://user-images.githubusercontent.com/64801585/219258989-eb64ba6f-0822-4224-83f5-ba82ea6f6623.png)
 
+
+## GKE 
+
+* **Standard Mode** - don't scale down to zero because sometimes system pods do not recover. The only way to shutdown completely is to kill the cluster. If not killing the cluster - the control plane remains alive (with a cost of the control plane still being up). A standard cluster is not meant to scale down to zero as a result. 
+* **AutoPilot** - can scale down to zero with no costs.
+
+## Secrets 
+
+[Container Storage Interface](https://github.com/container-storage-interface/spec/blob/master/spec.md) is a container orchestration agnostic standard form
+  * provisioning and deprovisioning volumes
+  * attaching/detaching volumes from a node
+  * mounting/unmounting volume from a node  
+  * more 
+
+* [Secret Store CSI Driver](https://github.com/kubernetes-sigs/secrets-store-csi-driver) - allows Kubernetes to mount multiple secrets, keys, and certs stored in enterprise-grade external secrets stores into their pods as a volume. Once the Volume is attached, the data is mounted into the container file system. 
+  * `secrets-store.csi.k8s.io`
+  * Similar to Kubernetes secrets, on pod start and restart, the Secrets Store CSI driver communicates with the provider using gRPC to retrieve the secret content from the external Secrets Store specified in the SecretProviderClass custom resource. 
+  * Then the volume is mounted in the pod as tmpfs and the secret contents are written to the volume.
+  * The Secrets Store CSI Driver is a [daemonset](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) that facilitates communication with every instance of Kubelet.
+On pod delete, the corresponding volume is cleaned up and deleted.
+* [Google Secret Manager Provider for Secret Store CSI Driver] - will become an officially supported product for GKE when merged into AutoPilot. 
+
+This should all be automated at cluster creation via Terraform and Helm to create the resources. 
+
 **Service Account Impersonation** - 
 
 ---

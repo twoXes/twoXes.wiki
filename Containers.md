@@ -320,7 +320,16 @@ Commands
 
 ## Envoy 
 
-Underlying Istio is Envoy. Envoy is an L7/L4 proxy. 
+Underlying Istio is Envoy. 
+
+Envoy is an L7/L4 proxy writtin in C++. 
+
+At L7 possible protocols are set in the `protocol.h` file:
+* Http 1.0
+* Http 1.1
+* Http 2 
+* Http 3 
+
 
 An istio service mesh is split into:
 * data plane - envoy proxies set up as a side car. 
