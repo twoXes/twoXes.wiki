@@ -316,7 +316,7 @@ Commands
 - `helm package mychart`
 - `helm install mychart <directory>`
 
-# Istio 
+# Service Mesh 
 
 ## Envoy 
 
@@ -330,6 +330,24 @@ At L7 possible protocols are set in the `protocol.h` file:
 * Http 2 
 * Http 3 
 
+
+* Anything in front of Envoy is downstream
+  * request come from downstream
+* Anything in back of Envoy is upstream 
+  * responses come from upstream 
+
+* **Clusters** are groups of hosts/endpoints. A cluster has a load balancing policy. 
+* **Listeners** - listen on a port for downstream clients. **Network filters** are applied to listeners.
+  * [TCP](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/listeners/listeners#tcp)
+  * [UDP](://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/listeners/listeners#tcp)
+* **Network Filters** map listeners to Clusters.
+* **Connection Pool** each host in a cluster gets 1 or more connections pools. Each protocol gets a pool and are per worker threads. out
+* **Threading model**  - single process multi-threaded model 
+  * each thread is bound to single connection 
+  * no coordination between threads - threads do not know anything about what is happening with other threads.
+
+
+## Istio 
 
 An istio service mesh is split into:
 * data plane - envoy proxies set up as a side car. 
