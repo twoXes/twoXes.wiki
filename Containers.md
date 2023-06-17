@@ -320,8 +320,6 @@ Commands
 
 ## Envoy 
 
-Underlying Istio is Envoy. 
-
 Envoy is an L7/L4 proxy writtin in C++. 
 
 At L7 possible protocols are set in the `protocol.h` file:
@@ -338,8 +336,10 @@ At L7 possible protocols are set in the `protocol.h` file:
 
 * **Clusters** are groups of hosts/endpoints. A cluster has a load balancing policy. 
 * **Listeners** - listen on a port for downstream clients. **Network filters** are applied to listeners.
+  * the address and port Envoy proxy listens on is a listener 
   * [TCP](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/listeners/listeners#tcp)
   * [UDP](://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/listeners/listeners#tcp)
+* **Routes** - attached to listers are routes - a set of rules that map virtual hosts to clusters. 
 * **Network Filters** map listeners to Clusters.
 * **Connection Pool** each host in a cluster gets 1 or more connections pools. Each protocol gets a pool and are per worker threads. out
 * **Threading model**  - single process multi-threaded model 
