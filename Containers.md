@@ -413,6 +413,20 @@ Istio Telemetry provides:
   * [Envoy Access Logging](https://www.envoyproxy.io/docs/envoy/latest/configuration/observability/access_log/usage) seems to be a superset of [Istio Acccess Logs](https://istio.io/latest/docs/tasks/observability/logs/access-log/)
 
 
+Layer 7 Metrics:
+* Request Count 
+* Request Duration (milliseconds) 
+* Request Size (bytes)
+* Response Size (bytes)
+* gRPC message Request/Response count
+
+Layer 4 Metrics: 
+* Tcp Bytes sent    
+* Tcp Bytes recevied 
+* Tcp connections open   
+* Tcp connections closed 
+
+
 ## Istio Security
 
 
