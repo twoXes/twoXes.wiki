@@ -315,10 +315,9 @@ Commands
 - `helm create mychart`
 - `helm package mychart`
 - `helm install mychart <directory>`
+ 
 
-# Service Mesh 
-
-## Envoy 
+# Envoy 
 
 Envoy is an L7/L4 proxy writtin in C++. 
 
@@ -356,7 +355,7 @@ When a filter needs to acquire a connection to a host in upstream cluster, clust
 * **Random** - a healthy host is selected at random. Random performs better than round robin with no health check policy configured. 
 * **Panic Threshold** - Envoy generally only considers healthy hosts, if the percentage of healthy hosts in the cluster becomes too low - Envoy will disregard health status and balance among all hosts. The default is 50%. 
 
-## Istio 
+# Istio 
 
 An istio service mesh is split into:
 * data plane - envoy proxies set up as a side car. 
@@ -373,64 +372,58 @@ An istio service mesh is split into:
     * enforce policies  based on service identity 
     * authorization
 
-### Traffic management
+## Traffic management
 
 * Control the flow of traffic and API calls between services. 
 * Relies on Envoy proxies deployed with your services. 
 * All traffic that your mesh services send and receive (data plane traffic) are proxied through Envoy.
 
-#### Virtual Services 
+### Virtual Services 
 
 Virtual services let you configure how requests are routed to a service. 
-  * Without virtual services, Istio distributes traffic using least requests load balancing
-    * least request load balancing = each request routed to host with fewer active requests from a random selection of two hosts from the pool. 
+  * **Without virtual services**, Istio distributes traffic using least requests load balancing
     * least request ensures most heavily loaded host will not receive requests until no more loaded than any other host. 
-  * With virtual service you can specify traffic behavior for one or most hostnames - for example making better load balancing decisions based on what you know about workloads (example usecase - A/B testing)
-* consists of routing rules that are evaluated in order
-  * strongly decouple where clients send requests from the destination workloads that implement the request  
+  * **With virtual services** you can specify traffic behavior for one or most hostnames - for example making better load balancing decisions based on what you know about workloads (example usecase - A/B testing
+
+Virtual Services consists of routing rules that are evaluated in order strongly decoupling where clients send requests from the destination workloads that implement the request  
  
+A typical use case is to send traffic to different versions of a service. This allows for many deployment types including A/B testing & [canary deployments](https://istio.io/latest/blog/2017/0.1-canary/) 
 
- * a typical use case is to send traffic to different versions of a service. This allows for [canary deployments](https://istio.io/latest/blog/2017/0.1-canary/) 
-* **destination rules**
-* **gateways**
-* **service entries**  
-* **sidecars**
+### Istio Ingress Gateway
 
-Istio Ingress Gateway
----
 
 Istio gateway [is based](https://www.istioworkshop.io/09-traffic-management/01-ingress-gateway/#:~:text=Istio%20Gateway%20is%20based%20on,in%20the%20service%20mesh%20network.) on envoy proxy. 
 
-Gateway configurations are applied to standalone Envoy proxies that are running at the edge of the mesh, rather than sidecar Envoy proxies running alongside service workloads. 
+* Gateway configurations are applied to standalone Envoy proxies that are running at the edge of the mesh, rather than sidecar Envoy proxies running alongside service workloads. 
+* Receive incoming or outgoing HTTP/TCP connections. Exposes services withing the mesh to the external world. 
 
-An Istio Gateway describes a load balancer operating at the edge of the mesh receiving incooming or outgoing HTTP/TCP connections. Exposes services withing the mesh to the external world. 
+## Istio Observability 
 
 
+Istio Telemetry provides:
+* **Metrics** - four golden signals (latency, traffic, errors, saturation) and mesh control plane metrics 
+  * metrics for all service traffic in, out and within the mesh. 
+  * Envoy generated metrics provide monitoring of the mesh at the granularity of Envoy resources (for instance listeners and clusters)
+  * By default, Istio enables only a small subset of Envoy generated statistics
+  * [Standard Istio metrics](https://istio.io/latest/docs/reference/config/metrics/) are exported to Prometheus by default 
+* **Traces** - per service, details on call flows and service dependencies within mesh
+  * Istio supports distributed tracing through Envoy proxies. These proxies automatically generate trace spans on behalf of the applications they proxy. 
+  * Istio supports many tracing backends - Zipkin, Jaegar, Lightstep, DataDog
+* **Access logs** - record of each request including source and destination metadata 
+  * [Envoy Access Logging](https://www.envoyproxy.io/docs/envoy/latest/configuration/observability/access_log/usage) seems to be a superset of [Istio Acccess Logs](https://istio.io/latest/docs/tasks/observability/logs/access-log/)
 
-Security
----
+
+## Istio Security
+
 
 The goals of Istio security are:
 * security by default - no changes needed to application code or infrastructure  
 * defense in depth - integrate  with existing security system
 * zero-trust network
 
-Observability 
----
 
-Istio Telemetry provides:
-* Metrics - four golden signals (latency, traffic, errors, saturation) and mesh control plane metrics 
-  * metrics for all service traffic in, out and within the mesh. 
-  * Envoy generated metrics provide monitoring of the mesh at the granularity of Envoy resources (for instance listeners and clusters)
-  * By default, Istio enables only a small subset of Envoy generated statistics
-  * [Standard Istio metrics](https://istio.io/latest/docs/reference/config/metrics/) are exported to Prometheus by default 
-* Traces - per service, details on call flows and service dependencies within mesh
-  * Istio supports distributed tracing through Envoy proxies. These proxies automatically generate trace spans on behalf of the applications they proxy. 
-  * Istio supports many tracing backends - Zipkin, Jaegar, Lightstep, DataDog
-* Access logs - record of each request including source and destination metadata 
-  * [Envoy Access Logging](https://www.envoyproxy.io/docs/envoy/latest/configuration/observability/access_log/usage) in [Istio](https://istio.io/latest/docs/tasks/observability/logs/access-log/)
 
-Ambient mesh
+## Istio Ambient mesh
 ---
 
 [ZTunnel](https://github.com/istio/ztunnel)
