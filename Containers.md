@@ -321,6 +321,13 @@ Commands
 
 Envoy is an L7/L4 proxy writtin in C++. 
 
+Envoy's life of a request is: 
+* A TCP connection from downstream is accepted by an Envoy Listener running on a worker thread 
+ * **[Listeners](https://www.envoyproxy.io/docs/envoy/v1.26.2/intro/arch_overview/listeners/listeners#arch-overview-listeners)** - listen on a port for downstream clients - the address and port Envoy proxy listens on is a listener. The types of listeners:  
+  * [TCP](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/listeners/listeners#tcp)
+  * [UDP](://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/listeners/listeners#tcp)
+
+
 At L7 possible protocols are set in the `protocol.h` file:
 * Http 1.0
 * Http 1.1
@@ -399,7 +406,6 @@ Istio gateway [is based](https://www.istioworkshop.io/09-traffic-management/01-i
 
 ## Istio Observability 
 
-
 Istio Telemetry provides:
 * **Metrics** - four golden signals (latency, traffic, errors, saturation) and mesh control plane metrics 
   * metrics for all service traffic in, out and within the mesh. 
@@ -412,30 +418,27 @@ Istio Telemetry provides:
 * **Access logs** - record of each request including source and destination metadata 
   * [Envoy Access Logging](https://www.envoyproxy.io/docs/envoy/latest/configuration/observability/access_log/usage) seems to be a superset of [Istio Acccess Logs](https://istio.io/latest/docs/tasks/observability/logs/access-log/)
 
+### Standard Istio Metrics 
 
-Layer 7 Metrics:
+**Layer 7 Metrics**
 * Request Count 
 * Request Duration (milliseconds) 
 * Request Size (bytes)
 * Response Size (bytes)
 * gRPC message Request/Response count
 
-Layer 4 Metrics: 
+**Layer 4 Metrics**
 * Tcp Bytes sent    
 * Tcp Bytes recevied 
 * Tcp connections open   
 * Tcp connections closed 
 
-
 ## Istio Security
-
 
 The goals of Istio security are:
 * security by default - no changes needed to application code or infrastructure  
 * defense in depth - integrate  with existing security system
 * zero-trust network
-
-
 
 ## Istio Ambient mesh
 ---
