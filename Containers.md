@@ -322,11 +322,18 @@ Commands
 Envoy is an L7/L4 proxy writtin in C++. 
 
 Envoy's life of a request is: 
-* A TCP connection from downstream is accepted by an Envoy Listener running on a worker thread 
+* A TCP connection from downstream is accepted by an Envoy Listener running on a [worker thread](https://www.envoyproxy.io/docs/envoy/v1.26.2/intro/arch_overview/intro/threading_model#arch-overview-threading) 
  * **[Listeners](https://www.envoyproxy.io/docs/envoy/v1.26.2/intro/arch_overview/listeners/listeners#arch-overview-listeners)** - listen on a port for downstream clients - the address and port Envoy proxy listens on is a listener. The types of listeners:  
   * [TCP](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/listeners/listeners#tcp)
   * [UDP](://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/listeners/listeners#tcp)
-
+ * **Threading model**  - single process multi-threaded model 
+  * each thread is bound to single connection - once a connection is accepted by a listener, the connection spends the rest of its lifetime bound to a single worker thread. 
+  * no coordination between threads - threads do not know anything about what is happening with other threads.
+  * a single primary thread controls coordination and a number of worker threads perform listening, filtering and forwarding. 
+  * Envoy is generally 100% non-blocking. 
+  * For most workloads the configured number of worker threads should be equal to the number of hardware threads on the machine. 
+  * all worker threads independently attempt to accept connections on each listener and rely on the kernal to perform balancing between threads. 
+     * [connection_balance_config](https://www.envoyproxy.io/docs/envoy/v1.26.2/api-v3/config/listener/v3/listener.proto#envoy-v3-api-field-config-listener-v3-listener-connection-balance-config) currently only applicable to TCP listeners. Default is to not attempt to balance active connecitons between worker threads. 
 
 At L7 possible protocols are set in the `protocol.h` file:
 * Http 1.0
