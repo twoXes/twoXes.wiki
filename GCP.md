@@ -1,3 +1,66 @@
+GCP traffic begins with [Maglev](https://cloud.google.com/blog/products/networking/google-cloud-networking-in-depth-cloud-load-balancing-deconstructed). The Maglev[paper](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/44824.pdf) describes a software based network load balancer running on linux servers distributing packets evenly via Equal Cost Multi-path algorithm.
+
+* Maglev is a userspace application running on commodity Linux servers. 
+* Since the Linux kernel network stack is rather computationally expensive, Maglev bypasses the kernel entirely for packet processing. 
+* To reduce the number of expensive boundary-crossing operations, packets are proccessed in batches whenever possible.
+* Packet threads do not share any data with each other 
+* Packet threads are pinned to a dedicated CPU core to ensure performance. 
+* When Maglev is started, it pre-allocates a packet pool that is shared between the NIC and the forwarder.
+* Maglev uses an altered version of consistent hashing (rendevous hashing) with consistent hashing consisting of generating a large lookup table with each backend taking a number of entires in the table. 
+  * in consistent hashing each backend will receive an almost equal number of connections 
+  * in consistent hashing when the set of backends changes, a connection will likely be sent to the same backend as before. 
+  * Maglev hashing adds to this by assigning a preference list of all the lookup table positions to each backend. All backends take turns filling their most-preferred table positions that are still empty until the lookup table is entirely filled in. 
+
+For Googles giant workload software loadbalancers allow for a *"scale-out model"* 
+* capacity of the load balancer can be improved by increasing the number of machines in the system
+  * ECMP forwarding traffic evenly across all machines. 
+* Scale out improves availablity and reliability 
+
+
+How Maglev Works  
+--- 
+
+* Every google service has a virtual ip address, served by multiple service endpoints behind Maglev. 
+* Maglev associates each VIP with a set of service endpoints and announces it to the router over BGP
+* Aggregations of the VIP networks are announced to the Internet to make them globally accessible.
+* Maglev handles both IPv4 and IPv6 traffic      
+* When a user tries to access a Google service served on www.google.com, her browser first issues a DNS query, which gets a response (possibly cached) from one of
+Google’s authoritative DNS servers.
+* The DNS server assigns the user to a nearby frontend location taking into account both her geolocation and the current load at each location, and returns a VIP belonging to the selected location in response
+* The browser will then try to establish a new connection with the VIP.
+* When the router receives a VIP packet, it forwards the packet to one of the Maglev machines in the cluster through ECMP, since all Maglev machines announce
+the VIP with the same cost
+* When the Maglev machine receives the packet, it selects an endpoint from the set of service endpoints associated with the VIP, and encapsulates the packet using Generic Routing Encapsulation(GRE) with the outer IP header destined to the endpoint.
+* When the packet arrives at the selected service endpoint, it is decapsulated and consumed.
+* The response, when ready, is put into an IP packet with the source address being the VIP and the destination address being the IP of the users
+* Direct Server Return (DSR) send responses directly to the router so that Maglev does not need to handle returning packets, which are typically larger in size.
+
+The forwarder is a critical component of Maglev, as it needs to handle a huge number of packets quickly and reliably.
+The Maglev forwarder needs to process packets as fast as possible in order to cost-effectively scale the serving capacity to the demands of Google’s traffic...it forward packets at line rate – typically 10Gbps in Google’s clusters today. This translates to 813Kpps (packets per second) for 1500-byte IP packets.
+  * The forwarder receives packets from the NIC (Network Interface Card), rewrites them with proper GRE/IP headers and then sends them back to the NIC. The Linux kernel is not involved in this process
+  * Packets received by the NIC are first processed by the steering module of the forwarder, which calculates the 5-tuple hash (based on source ip, destination IP, source port, destination port, and protocol) of the packets and assigns them to different receiving queues depending on the hash value. 
+  * Each receiving queue is attached to a packet rewriter thread. The packet thread first tries to match each packet to a configured VIP
+  * Then it recomputes the 5-tuple hash of the packet and looks up the hash value in the connection tracking table
+  * The connection table stores backend selection results for recent connections. If a match is found and the selected backend is still healthy, the result is simply reused. Otherwise the thread consults the consistent hashing module and selects a new backend for the packet; it also adds an entry to the connection
+table for future packets with the same 5-tuple.
+      * Maglev’s connection tracking table uses a fixed-size hash table mapping 5-tuple hash values of packets to backends. If the hash value of a packet does not exist in the table, Maglev will assign a backend to the packet and store the assignment in the table. Otherwise Maglev will simply reuse the previously assigned backend. This guarantees that packets belonging to the same connection are always sent to the same backend, as long as the backend is still able to serve them.
+  * A packet is dropped if no backend is available.
+  * The forwarder maintains one connection table per packet thread to avoid access contention. 
+  * After a backend is selected, the packet thread encapsulates the packet with proper GRE/IP headers and sends it to the attached transmission queue.
+  * The muxing module then polls all transmission queues and passes the packets to the NIC.
+
+Network Endpoint Groups
+---
+
+A group of Ip address and port pairs for containers. 
+
+NEGs enable you to directly specify a container endpoint as opposed to first directing traffic to the node on which it resides and then redirecting to the container using kube-proxy.
+
+As a result, you can deliver lower latency, greater throughput and higher fidelity health checks for your services using NEGs.
+
+Going from instance based load balancing to "service based load balancing."
+
+## Security 
 Much of life on GCP begins with the Security Foundations [Blueprint](https://cloud.google.com/architecture/security-foundations) which comes with an example organizational [foundation](https://cloud.google.com/architecture/security-foundations/using-example-terraform).
 
 Buried within 1000s of github repos is the important [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) which are further expounded terraform scripts for creating a secure cloud foundation. This includes [Terraform BluePrints](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints) and further [Terraform Example Foundations](https://github.com/terraform-google-modules/terraform-example-foundation). There are only 3000 sometimes conflicting ways to do things so there is no way to be confused for instance by the [terraform docs samples](https://github.com/terraform-google-modules/terraform-docs-samples). This is often checked against [google policies](https://github.com/GoogleCloudPlatform/policy-library) | [examples](https://github.com/GoogleCloudPlatform/policy-library/tree/master/samples)

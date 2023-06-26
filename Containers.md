@@ -362,6 +362,8 @@ At L7 possible protocols are set in the `protocol.h` file:
 Envoy Supported Load Balancers
 ---
 
+
+
 When a filter needs to acquire a connection to a host in upstream cluster, cluster manager uses a load balancing policy to determine which host is selected. 
 
 * **Round Robin** - each healthy upstream host is selected in round robin order
