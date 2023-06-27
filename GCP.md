@@ -1,13 +1,13 @@
 GCP Front End is:
 * Cloud Load Balancer 
-* *Cloud CDN* 
+* Cloud CDN 
 * Google Cloud Armor 
 
 ## Load Balancer
 
 ![Global Load Balancer](https://github.com/twoXes/twoXes/blob/main/img/globalLB.png)
 
-GCP traffic begins with [Maglev](https://cloud.google.com/blog/products/networking/google-cloud-networking-in-depth-cloud-load-balancing-deconstructed). The Maglev[paper](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/44824.pdf) describes a software based network load balancer running on linux servers distributing packets evenly via Equal Cost Multi-path algorithm.
+GCP traffic begins with [Maglev](https://cloud.google.com/blog/products/networking/google-cloud-networking-in-depth-cloud-load-balancing-deconstructed). The Maglev [paper](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/44824.pdf) describes a software based network load balancer running on linux servers distributing packets evenly via [Equal Cost Multi-path algorithm](https://avinetworks.com/glossary/equal-cost-multi-path-routing-ecmp/).
 
 * Maglev is a userspace application running on commodity Linux servers. 
 * Since the Linux kernel network stack is rather computationally expensive, Maglev bypasses the kernel entirely for packet processing. 
@@ -20,10 +20,9 @@ GCP traffic begins with [Maglev](https://cloud.google.com/blog/products/networki
   * in consistent hashing when the set of backends changes, a connection will likely be sent to the same backend as before. 
   * Maglev hashing adds to this by assigning a preference list of all the lookup table positions to each backend. All backends take turns filling their most-preferred table positions that are still empty until the lookup table is entirely filled in. 
 
-For Googles giant workload software loadbalancers allow for a *"scale-out model"* 
+For Googles giant workload software loadbalancers allow for a *"scale-out model"* which improves availability and reliability and: 
 * capacity of the load balancer can be improved by increasing the number of machines in the system
-  * ECMP forwarding traffic evenly across all machines. 
-* Scale out improves availablity and reliability 
+* ECMP forwarding traffic evenly across all machines 
 
 ![maglev image](https://github.com/twoXes/twoXes/blob/main/img/maglevs.png)
 
