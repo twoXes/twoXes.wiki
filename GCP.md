@@ -21,6 +21,8 @@ For Googles giant workload software loadbalancers allow for a *"scale-out model"
   * ECMP forwarding traffic evenly across all machines. 
 * Scale out improves availablity and reliability 
 
+![maglev image](https://github.com/twoXes/twoXes/blob/main/img/maglevs.png)
+
 How Maglev Works  
 --- 
 
