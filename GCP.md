@@ -3,6 +3,10 @@ GCP Front End is:
 * *Cloud CDN* 
 * Google Cloud Armor 
 
+## Load Balancer
+
+![Global Load Balancer](https://github.com/twoXes/twoXes/blob/main/img/globalLB.png)
+
 GCP traffic begins with [Maglev](https://cloud.google.com/blog/products/networking/google-cloud-networking-in-depth-cloud-load-balancing-deconstructed). The Maglev[paper](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/44824.pdf) describes a software based network load balancer running on linux servers distributing packets evenly via Equal Cost Multi-path algorithm.
 
 * Maglev is a userspace application running on commodity Linux servers. 
