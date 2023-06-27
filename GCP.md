@@ -1,3 +1,8 @@
+GCP Front End is:
+* Cloud Load Balancer 
+* *Cloud CDN* 
+* Google Cloud Armor 
+
 GCP traffic begins with [Maglev](https://cloud.google.com/blog/products/networking/google-cloud-networking-in-depth-cloud-load-balancing-deconstructed). The Maglev[paper](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/44824.pdf) describes a software based network load balancer running on linux servers distributing packets evenly via Equal Cost Multi-path algorithm.
 
 * Maglev is a userspace application running on commodity Linux servers. 
@@ -15,7 +20,6 @@ For Googles giant workload software loadbalancers allow for a *"scale-out model"
 * capacity of the load balancer can be improved by increasing the number of machines in the system
   * ECMP forwarding traffic evenly across all machines. 
 * Scale out improves availablity and reliability 
-
 
 How Maglev Works  
 --- 
@@ -49,6 +53,12 @@ table for future packets with the same 5-tuple.
   * After a backend is selected, the packet thread encapsulates the packet with proper GRE/IP headers and sends it to the attached transmission queue.
   * The muxing module then polls all transmission queues and passes the packets to the NIC.
 
+* Non classic load balancer uses Envoy proxy to add traffic management capabilities, much more advanced. It is transparent to the user, so it is not on their cluster, it is at the cloud load balancer layer. Classic Load Balancer does not use Envoy.
+
+* Cloud Armor and Istio Security do very different things. WAF protects unknown traffic, external traffic attacks, and vulnerabilties. You need WAF (Clour Armor) at the edge and Istio for your internal traffic. 
+
+* Create the policies in terraform - attach the security policy to the K8s BackendConfig. 
+
 Network Endpoint Groups
 ---
 
@@ -61,6 +71,8 @@ As a result, you can deliver lower latency, greater throughput and higher fideli
 Going from instance based load balancing to "service based load balancing."
 
 ## Security 
+
+
 Much of life on GCP begins with the Security Foundations [Blueprint](https://cloud.google.com/architecture/security-foundations) which comes with an example organizational [foundation](https://cloud.google.com/architecture/security-foundations/using-example-terraform).
 
 Buried within 1000s of github repos is the important [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) which are further expounded terraform scripts for creating a secure cloud foundation. This includes [Terraform BluePrints](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints) and further [Terraform Example Foundations](https://github.com/terraform-google-modules/terraform-example-foundation). There are only 3000 sometimes conflicting ways to do things so there is no way to be confused for instance by the [terraform docs samples](https://github.com/terraform-google-modules/terraform-docs-samples). This is often checked against [google policies](https://github.com/GoogleCloudPlatform/policy-library) | [examples](https://github.com/GoogleCloudPlatform/policy-library/tree/master/samples)
