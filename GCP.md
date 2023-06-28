@@ -29,6 +29,8 @@ For Googles giant workload software loadbalancers allow for a *"scale-out model"
 How Maglev Works  
 --- 
 
+![maglev internal](https://github.com/twoXes/twoXes/blob/main/img/maglevInternal.png)
+
 * Every google service has a virtual ip address, served by multiple service endpoints behind Maglev. 
 * Maglev associates each VIP with a set of service endpoints and announces it to the router over BGP
 * Aggregations of the VIP networks are announced to the Internet to make them globally accessible.
@@ -57,6 +59,11 @@ table for future packets with the same 5-tuple.
   * The forwarder maintains one connection table per packet thread to avoid access contention. 
   * After a backend is selected, the packet thread encapsulates the packet with proper GRE/IP headers and sends it to the attached transmission queue.
   * The muxing module then polls all transmission queues and passes the packets to the NIC.
+img
+
+![maglev sre 01](https://github.com/twoXes/twoXes/blob/main/img/maglevSRE01.png)
+
+![maglev sre 02](https://github.com/twoXes/twoXes/blob/main/img/maglevSRE02.png)
 
 * Non classic load balancer uses Envoy proxy to add traffic management capabilities, much more advanced. It is transparent to the user, so it is not on their cluster, it is at the cloud load balancer layer. Classic Load Balancer does not use Envoy.
 
