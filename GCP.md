@@ -97,7 +97,38 @@ A Google Cloud Armor **security policy rule** consists of a match condition and 
 Types of Rules: 
 * IP Address Allow/Deny Rules 
 * Source Geography Rules - allow/deny requests from geographical areas by country code 
-* PreConfigured WAF rules - based on OWASP modsecurity core rule set (CRS)
+* PreConfigured WAF rules - based on [OWASP modsecurity core rule set (CRS)](https://github.com/coreruleset/coreruleset/). The CRS Protects against:
+  * SQL Injection (SQLi)
+  * Cross Site Scripting (XSS)
+  * Local File Inclusion (LFI)
+  * Remote File Inclusion (RFI)
+  * PHP Code Injection
+  * Java Code Injection	HTTPoxy
+  * Shellshock
+  * Unix/Windows Shell Injection
+  * Session Fixation
+  * Scripting/Scanner/Bot Detection
+  * Metadata/Error Leakages
+* Bot Management Rules - recaptcha + 
+* Preconfigured rules for named IP address lists
+
+# Cloud Armor Logging 
+
+Google Cloud Armor [logs](https://cloud.google.com/armor/docs/request-logging#verbose-logging) are part of the Cloud Load Balancing logs.
+
+Cloud Armor log generation is subject to the log sampling rate configured for your load balancer. If you reduce the sampling rate for your load balancer, your Google Cloud Armor requests logs are sampled at that reduced rate.
+
+Using logging, you can view every request evaluated by a Google Cloud Armor security policy and the outcome or action taken.
+
+Google Cloud Armor per-request logs for: 
+* security policy name 
+* match rule priority
+* associated actions 
+are logged as part of logging for external Application Load Balancers and external proxy Network Load Balancers.
+
+Logging for new backend services is disabled by default, so you must enable logging to record complete logging information for Google Cloud Armor.
+
+
 
 ### Cloud Armor Notes 
 
@@ -109,6 +140,8 @@ Types of Rules:
 * If a Google Cloud Armor security policy is associated with any backend service, it can't be deleted. A backend service can be deleted regardless of whether it has an associated security policy.
 * Rule evaluation order is determined by rule priority, from the lowest number to the highest number. 
 * Each Google Cloud Armor security policy has a field fingerprint. The fingerprint is a hash of the contents stored in the policy. when you update a security policy, you must specify the current fingerprint, which you get when you export or describe the policy. The fingerprint protects you from overriding another user's update. If the fingerprint that you provide is out of date, it means that the security policy was updated since you last retrieved the fingerprint. 
+* Cloud Armor [Standard vs Managed Protection Plus](https://cloud.google.com/armor/docs/managed-protection-overview)
+* Cloud Armor [Pricing](https://cloud.google.com/armor/pricing)
 
 # Security
 
