@@ -67,9 +67,6 @@ img
 
 * Non classic load balancer uses Envoy proxy to add traffic management capabilities, much more advanced. It is transparent to the user, so it is not on their cluster, it is at the cloud load balancer layer. Classic Load Balancer does not use Envoy.
 
-* Cloud Armor and Istio Security do very different things. WAF protects unknown traffic, external traffic attacks, and vulnerabilties. You need WAF (Clour Armor) at the edge and Istio for your internal traffic. 
-
-* Create the policies in terraform - attach the security policy to the K8s BackendConfig. 
 
 Network Endpoint Groups
 ---
@@ -82,8 +79,38 @@ As a result, you can deliver lower latency, greater throughput and higher fideli
 
 Going from instance based load balancing to "service based load balancing."
 
-## Security 
+## Cloud Armor
 
+Cloud Armor has Security Policies that protect your application by providing Layer 7 filtering and by scrubbing incoming requests for common web attacks or other Layer 7 attributes to potentially block traffic before it reaches your load-balanced backend services. 
+
+Each security policy is made up of a set of rules that filter traffic based on conditions such as an incoming request's IP address, IP range, region code, or request headers.
+
+Google Cloud Armor security policies enable you to allow, deny, rate-limit, or redirect requests to your backend services at the Google Cloud edge, as close as possible to the source of incoming traffic. This prevents unwelcome traffic from consuming resources or entering your Virtual Private Cloud (VPC) networks.
+
+* In Premium Tier, user traffic directed to an external load balancer enters the PoP closest to the user. It is then load balanced over Google's global network to the closest backend that has sufficient capacity available. 
+* In Standard Tier, user traffic enters Google's network through peering, ISP, or transit networks in the region where you have deployed your Google Cloud resources.
+
+### Security Policy Rules 
+
+A Google Cloud Armor **security policy rule** consists of a match condition and an action to take when that condition is met. Conditions can be as simple as whether the incoming traffic's source IP address matches a specific IP address or CIDR range (also known as IP address allowlist and denylist rules). When an incoming request matches a condition in a security policy rule, Google Cloud Armor allows, denies, or redirects the request, based on whether the rule is an allow rule, a deny rule, or a redirect rule. 
+
+Types of Rules: 
+* IP Address Allow/Deny Rules 
+* Source Geography Rules - allow/deny requests from geographical areas by country code 
+* PreConfigured WAF rules - based on OWASP modsecurity core rule set (CRS)
+
+### Cloud Armor Notes 
+
+* When you use Google Cloud Armor to protect a hybrid deployment or a multicloud architecture, the backends must be internet NEGs.
+* Cloud Armor and Istio Security do very different things. WAF protects unknown traffic, external traffic attacks, and vulnerabilties. You need WAF (Clour Armor) at the edge and Istio for your internal traffic. 
+* Create Cloud Armor policies in terraform - attach the security policy to the K8s BackendConfig. 
+* Edge policies are specific to putting things in a cache at the edge (pop?) that lives in front of the GFE and responds to client requests. 
+* You can associate a Google Cloud Armor security policy with one or more backend services. A backend service can have only one security policy associated with it, but your backend services do not all need to be associated with the same security policy. Security policies can be one-to-many for backend services. 
+* If a Google Cloud Armor security policy is associated with any backend service, it can't be deleted. A backend service can be deleted regardless of whether it has an associated security policy.
+* Rule evaluation order is determined by rule priority, from the lowest number to the highest number. 
+* Each Google Cloud Armor security policy has a field fingerprint. The fingerprint is a hash of the contents stored in the policy. when you update a security policy, you must specify the current fingerprint, which you get when you export or describe the policy. The fingerprint protects you from overriding another user's update. If the fingerprint that you provide is out of date, it means that the security policy was updated since you last retrieved the fingerprint. 
+
+# Security
 
 Much of life on GCP begins with the Security Foundations [Blueprint](https://cloud.google.com/architecture/security-foundations) which comes with an example organizational [foundation](https://cloud.google.com/architecture/security-foundations/using-example-terraform).
 
