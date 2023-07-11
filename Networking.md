@@ -1,4 +1,11 @@
+One of the reasons for the phenomenal growth in networking during the 1980s was the realization that an island consisting of a stand-alone computer made little sense. A few standalone systems were collected together into a network. While this was progress, during the 1990s we have come to realize that this new, bigger island consisting of a single network doesn't make sense either. People are combining multiple networks together into an internetwork, or an internet. An internet is a collection of networks that all use the same protocol suite. 
+
+The easiest way to build an internet is to connect two or more networks with a router.
+
+# Data Layer
+
 NIC
+
 ---
 
 All networks transmit data by breaking whatever is moving across the physical layer (files, print jobs, Web pages, and so forth) into discrete chunks called **frames**. A frame is basically a container for a chunk of data moving across a network.
@@ -19,11 +26,23 @@ The 48bit media access control address (**MAC address**) does the job of unique 
 *  Networks use frames to restrict the amount of data a NIC can send at once, giving all NICs a chance to send data over the network in a reasonable span of time.
 * If it doesn’t already know the MAC address, a NIC may send a broadcast onto the network to ask for it. The MAC address of FF-FF-FF-FF-FF-FF is the broadcast address—if a NIC sends a frame using the broadcast address, every single NIC on the network will process that frame. That broadcast frame’s data will contain a request for a system’s MAC address. The system with the MAC address your system is seeking will read the request in the broadcast packet and respond with its MAC address.
 
+# IP Layer
+
+ICMP
+---
+
+Internet Contorl Message Protocol [RFC 792 for IPv4](https://datatracker.ietf.org/doc/html/rfc792) and [RFC 4443](https://datatracker.ietf.org/doc/html/rfc4443)
+for IPv6 (IMCPv6), is an integral part of the IP protocol, implemented by every IP module. ICMP messages are sent when a datagran cannot reach its destination, when a gateway does not have the buffering capacity to forward a datagram, and when the gateway can direct a host to send traffic on a shorter route. 
+
+* ICMP messages are sent using the IP header. 
+* The first octet of the data portion of the datagram is the ICMP type field 
+
+# Transport Layer
 
 TPC
 ---
 
-TPC is [RFC 793](https://www.rfc-editor.org/rfc/rfc793) 
+TPC/IP [RFC 793](https://www.rfc-editor.org/rfc/rfc793) allows computers of all sizes, from many different computer vendors, running totally different operating systems, to communicate with each other. 
 
 TPC fits in a layered protocol architecture just above basic IP and user or application processes on the other side  
 
@@ -96,6 +115,7 @@ In a p2p network each node typically runs both client and server software. Data 
 
 **Structured p2p network** - a virtual layer that puts nodes in a specific structure giving users easy access to content - example - Kademlia
 
+# Layer 7 
 
 HTTP 3
 ---

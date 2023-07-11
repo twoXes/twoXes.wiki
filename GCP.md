@@ -1,9 +1,42 @@
+# VPC 
+
+Network virtualization requires supporting isolated virtual networks for individual customers with the illusion that VMs in the virtual network are running on their own private IP network.
+
+Virtual version of a physical network implemented in Google by using [Andromeda](https://www.usenix.org/system/files/conference/nsdi18/nsdi18-dalton.pdf). Andromeda is: 
+
+
+Andromeda Control Plane -  a global hierarchy coupled with the overall Cloud cluster management layer
+  * The Andromeda control plane maintains information about where every VM in the network currently runs,and all higher-level product and infrastructure state such as firewalls, load balancers, and routing policy. 
+  * The control plane installs selected subsets of this state in individual servers through a hierarchy of controllers.
+  * A cluster is a collection of colocated machines with uniform network connectivity that share the same hardware failure domain.
+    * For isolation, we run separate control stacks in every cluster.
+
+The control plane is 3 layers:
+* Cluster Management Layer - provisions networking, storage and compute resources for users
+* Fabric Management Layer - high level API for the CM layer to configure virtual networks 
+* Switch Layer - software switches for encapsulation, firewalls, load balancers. Each VM host has a virtual switch that is based on [Open vSwitch](https://www.openvswitch.org/)
+
+
+Andromeda Data Plane - a set of flexible user-space packet processing paths  
+  * The VM host **Fast Path** is the first path in the dataplane hierarchy and targets raw performance over flexibility
+    * High performance, latency-critical flows are processed end to end on the Fast Path.
+  *  Andromeda forwards other flows from the Fast Path to **Hoverboards or Coprocessors** for additional processing. 
+     * On-host software Coprocessors running in per-VM floating threads perform per-packet work that is
+CPU-intensive or without strict latency targets. 
+     * Coprocessors decouple feature growth from Fast Path performance, providing isolation, ease of programming, and scalability
+  * Andromeda sends packets that do not match a flow rule on the VM host to Hoverboards, dedicated gateways that perform virtual network routing. 
+
+![andromeda stack](https://github.com/twoXes/twoXes/blob/main/img/andromeda_stack.jpeg)
+
+# Load Balancer 
+
 GCP Front End is:
 * Cloud Load Balancer 
 * Cloud CDN 
 * Google Cloud Armor 
 
-## Load Balancer
+Load Balancer
+---
 
 ![Global Load Balancer](https://github.com/twoXes/twoXes/blob/main/img/globalLB.png)
 
