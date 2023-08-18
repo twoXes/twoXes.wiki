@@ -161,8 +161,6 @@ are logged as part of logging for external Application Load Balancers and extern
 
 Logging for new backend services is disabled by default, so you must enable logging to record complete logging information for Google Cloud Armor.
 
-
-
 ### Cloud Armor Notes 
 
 * When you use Google Cloud Armor to protect a hybrid deployment or a multicloud architecture, the backends must be internet NEGs.
@@ -175,6 +173,50 @@ Logging for new backend services is disabled by default, so you must enable logg
 * Each Google Cloud Armor security policy has a field fingerprint. The fingerprint is a hash of the contents stored in the policy. when you update a security policy, you must specify the current fingerprint, which you get when you export or describe the policy. The fingerprint protects you from overriding another user's update. If the fingerprint that you provide is out of date, it means that the security policy was updated since you last retrieved the fingerprint. 
 * Cloud Armor [Standard vs Managed Protection Plus](https://cloud.google.com/armor/docs/managed-protection-overview)
 * Cloud Armor [Pricing](https://cloud.google.com/armor/pricing)
+
+# Monitoring 
+
+
+# Logs 
+
+Sinks 
+---
+
+* Sinks control how Cloud Logging routes logs. The sink routes the log entry according to the sinks contained by that resource
+* Why Sinks?   
+  * To store logs that are unlikely to be read but that must be retained for compliance purposes.
+  * To organize your logs in buckets in a format that is useful to you.
+  * To use big-data analysis tools on your logs.
+  * To stream your logs to other applications, other repositories, or third parties.
+* Sinks belong to a given Google Cloud resource: Google Cloud projects, billing accounts, folders, and organizations.
+* You can use combinations of sinks to route logs to multiple destinations.
+* Cloud Logging provides two predefined sinks: Required + Default
+  * All logs that are generated in a resource are automatically processed through these two sinks
+* The routing behavior for each sink is controlled by configuring the inclusion filter and exclusion filters 
+* You usually create sinks at the Google Cloud project levelif
+* If you want to combine and route logs from the resources contained by a Google Cloud organization or folder, you can create aggregated sinks.
+* Aggregated sinks combine/route log entries from resources contained by an organization or folder
+  * Because neither Google Cloud projects nor billing accounts contain child resources, you can't create aggregated sinks for those.
+  * To avoid routing too many log entries and to limit destination charges, configure your aggregated sink filter carefully
+* The Log Router stores the logs temporarily.
+
+GKE has Cloud Operations for GKE pre-installed. 
+
+Cloud Debugger 
+* captures application state at a specific line locationn
+* capture local variables 
+* captures call stack 
+
+Cloud Trace  
+* distributed tracing system
+* collects latency data from apps 
+
+[Terraform Log Export Module](https://registry.terraform.io/modules/terraform-google-modules/log-export/google/latest) -  create log exports at the project, folder, organization, or billing account level. Involves: 
+* the aggregated export
+* a service account (logsink writer)
+* a destination - cloud storage bucket, bigQuery dataset 
+
+
 
 # Security
 
