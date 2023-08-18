@@ -176,11 +176,23 @@ Logging for new backend services is disabled by default, so you must enable logg
 
 # SRE
 
-* SLOs 
+* SLOs - binding target for a collection of SLIs  
+  * SLOs are upper and lower bounds, if you are always hitting the upper bound your probably focused to much on reliability and not enougn on integrating new features. 
+  * SLI - service level indicator 
+    * examples: request latency, batch throughput, failures per request 
 * Monitoring
 * Alerting 
 * Toil Reduction 
 * Simplicity 
+
+SLA is the agreement about what happens if you dont meet your SLO's. SLIs drive SLOs. 
+
+Golden Signals 
+* Latency 
+* Errors   
+* Traffic 
+* Saturation 
+
 
 ## Monitoring 
 
