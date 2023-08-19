@@ -176,10 +176,16 @@ Logging for new backend services is disabled by default, so you must enable logg
 
 # SRE
 
+> The number one source of outages is change: pushing new features, applying security patches, deploying new hardware, and scaling up to meet customer demand will impact that 100% target. Sooner or later, your service will stagnate and your customers will go elsewhere, which is not great for anyone’s bottom line.
+
 * SLOs - binding target for a collection of SLIs  
   * SLOs are upper and lower bounds, if you are always hitting the upper bound your probably focused to much on reliability and not enougn on integrating new features. 
-  * SLI - service level indicator 
-    * examples: request latency, batch throughput, failures per request 
+  * SLI - service level indicator
+  * While many numbers can function as an SLI, we generally recommend treating the SLI as the ratio of two numbers: the number of good events divided by the total number of events.
+  * examples: request latency, batch throughput, failures per request 
+  * example: Number of successful HTTP requests / total HTTP requests (success rate)
+  * example: Number of gRPC calls that completed successfully in < 100 ms / total gRPC procurement-requests
+
 * Monitoring
 * Alerting 
 * Toil Reduction 
@@ -192,6 +198,7 @@ Golden Signals
 * Errors   
 * Traffic 
 * Saturation 
+
 
 
 ## Monitoring 
