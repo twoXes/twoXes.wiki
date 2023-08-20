@@ -174,6 +174,17 @@ Logging for new backend services is disabled by default, so you must enable logg
 * Cloud Armor [Standard vs Managed Protection Plus](https://cloud.google.com/armor/docs/managed-protection-overview)
 * Cloud Armor [Pricing](https://cloud.google.com/armor/pricing)
 
+# GCP SLA
+
+| Product | Uptime | 
+|   ---   |  ---   | 
+| GKE Zonal Cluster (control plane)     | 99.5%  | 
+| GKE Regional Cluster (control plane)  | 99.95% |
+| GKE Autopilot Cluster (control plane)	| 99.95% |
+| GKE Autopilot Pods in Multiple Zones	| 99.9%  | 
+| GCP Cloud Armor                       | [99.99%](https://cloud.google.com/armor/sla) |
+| GCP Operations (logging/monitoring api & alertig) | [99.95](https://cloud.google.com/operations/sla) |  
+
 # SRE
 
 > The number one source of outages is change: pushing new features, applying security patches, deploying new hardware, and scaling up to meet customer demand will impact that 100% target. Sooner or later, your service will stagnate and your customers will go elsewhere, which is not great for anyone’s bottom line.
