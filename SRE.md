@@ -1,3 +1,11 @@
+Four Golden Signals 
+* Latency - amount of time services take to respond to a request.
+  * define a benchmark for good latency rates. 
+  * monitor latency of successful vs failed requests.
+* Traffic - amount of demand for services from end users. 
+* Errors - rate of failed requests. 
+* Saturation - extent to which system resources are being used at any point. 
+
 Downtime 
 
 | Availability | Downtime per year | Downtime per quarter | Downtime per month | Downtime per week | Downtime per day | 
