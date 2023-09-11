@@ -51,3 +51,47 @@ Latency SLI = the proportion of valid requests served faster than a threshold.
 Other Latencys
 * batch processing latency
 * data processing latency 
+
+# Prometheus 
+
+Metrics Types:
+* Gauges - a value that goes up and down, usually known from another source beforehand
+  * have increment and decrement methods, add/subtract methods 
+* Counters - cumulative count over time, only go up never down (except for counter resets which restart at 0)
+  * no methods to decrease value or set an absolute value; only increment (by 1) or add (to increment by numbers other than 1 such as fractions or integers)
+  * `rate()`, `irate()`, `increase()` - functions are what you wrap a counter around to see the rate of increase during a specfic time  window
+  * any decrease in a counter is treated as a reset 
+* Summaries - demonstrate a distribution (you set the quantiles )
+* Histograms -also track the distribution of numeric values but instead of preconfigured quantiles - outputs range buckets 
+  * created by setting the upper bucket limit of the ranges (because all ranges start at zero the lower limit is always zero for each bucket)
+  * `histogram_quantile()` - example `histogram_quantile(0.9, rate(http_request_duration_seconds_bucket[5m]))`
+Selectors: 
+* Instant Vector Selectors - one sample for each time series all aligned at the same instant in time 
+  * staleness markers only for instanct vector selectors  
+  * 5 minute lookback delta (from chosen timestamp)
+  * can offset - timeshift a selector
+* Range Vector Selectors - [1m]
+  * cannnot graph - needs to be fed into a function that condenses it back to an instance vector (example - rate)
+  * can offset 
+
+Label Matchers:  
+* equality matcher = 
+* Inequality matcher !=
+* Regex matcher =~
+* Negative Regex matcher !~ 
+
+Default Scrape Metrics: 
+* Up - prometheus was able to scrape the target successfully: 1, not able to scrape the target: 0  
+  * useful to see if prometheus is scraping all your targets, which is also a very basic health alert 
+* scrape_duration_seconds
+* scrape_samples_scraped
+* scrape_series_added - number of time series added during scrape that were not present in a previos scrape of target (this can identify churn of time series which is expensive)
+
+## PromQL
+
+Calculate Average Latencies cheaply: 
+* rate(http_request_duration_seconds_sum)[5m]
+* rate(http_request_duration_seconds_count)[5m]
+* sum by (path, method) (rate(http_request_duration_seconds_sum[5m]))
+* sum by (path, method) (rate(http_request_duration_seconds_count[5m]))
+
