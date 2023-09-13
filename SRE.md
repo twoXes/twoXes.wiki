@@ -95,3 +95,26 @@ Calculate Average Latencies cheaply:
 * sum by (path, method) (rate(http_request_duration_seconds_sum[5m]))
 * sum by (path, method) (rate(http_request_duration_seconds_count[5m]))
 
+
+# GCP Metrics 
+
+Free Infrastructure Metrics
+* [Certificate Manager](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-certificatemanager)
+* [CloudKMS](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-cloudkms)
+* [CloudTrace](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-cloudtrace)
+* [Compute](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-compute)
+* [GKE](https://cloud.google.com/monitoring/api/metrics_kubernetes#kubernetes-kubernetes)
+* [DNS](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-dns)
+* [Iam](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-iam)
+* [LoadBalancing](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-loadbalancing)
+* [Logging](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-logging)
+* [Cloud Monitoring](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-monitoring)
+* [Networking](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-networking)
+* [Cloud Armor](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-networksecurity)
+* [Cloud Router](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-router)
+* [Cloud Run](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-run)
+* [Cloud Storage](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-storage)
+* [VPC](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-vpc%20access)
+* [VPN](https://cloud.google.com/monitoring/api/metrics_gcp#gcp-vpn)
+
+
