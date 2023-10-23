@@ -176,6 +176,43 @@ Logging for new backend services is disabled by default, so you must enable logg
 
 # GCP Logging Overall
 
+General Log Types:
+* Audit Logs 
+* Cluster Level logs
+* Node Logs
+* Container Logs 
+
+[Log Retention Period](cloud.google.com/logging/quotas)
+
+|Log bucket |  Default retention period | Custom retention | 
+|   ---     |     ---                   | ---              | 
+| _Required |          400 days         | Not configurable |
+| _Default  |          30 days          |  Configurable    |
+| User-defined |       30 days          |  Configurable    | 
+
+Audit Logs:
+* _Required:
+  * Admin Activity
+  * System Event
+* _Default (not turned on by default):
+  * Data Access 
+  * Policy Denied 
+
+Cluster Logs in GCP: 
+* log_id("events") = same as kubectl output 
+
+Node logs in GCP:
+* resource.type = "K8s_node"
+
+Container Logs in GCP:  
+* resource.type = "K8s_container"
+* log_id("stdout")
+* log_id("stderr")
+
+Other Important Log Fields:
+* resource.labels.namespace_name=
+* resource.labels.cluster_name=
+* resource.labels.project_id=
 
 
 # GCP SLA
@@ -193,6 +230,10 @@ Logging for new backend services is disabled by default, so you must enable logg
 
 > The number one source of outages is change: pushing new features, applying security patches, deploying new hardware, and scaling up to meet customer demand will impact that 100% target. Sooner or later, your service will stagnate and your customers will go elsewhere, which is not great for anyone’s bottom line.
 
+g bucket    Default retention period    Custom retention
+_Required   400 days    Not configurable
+_Default    30 days Configurable
+User-defined    30 days Configurable
 * SLOs - binding target for a collection of SLIs  
   * SLOs are upper and lower bounds, if you are always hitting the upper bound your probably focused to much on reliability and not enougn on integrating new features. 
   * SLI - service level indicator
