@@ -174,6 +174,10 @@ Logging for new backend services is disabled by default, so you must enable logg
 * Cloud Armor [Standard vs Managed Protection Plus](https://cloud.google.com/armor/docs/managed-protection-overview)
 * Cloud Armor [Pricing](https://cloud.google.com/armor/pricing)
 
+# GCP Logging Overall
+
+
+
 # GCP SLA
 
 | Product | Uptime | 
